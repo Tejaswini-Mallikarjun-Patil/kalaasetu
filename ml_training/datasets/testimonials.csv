@@ -1,0 +1,1501 @@
+review_id,review_text,rating,product_category,buyer_sentiment,platform
+REV00001,"Good product, took a bit longer to arrive but worth the wait.",4.1,Pottery,Neutral,Etsy
+REV00002,Product was okay but not exactly as shown in images.,1.6,Jewelry,Negative,Instagram
+REV00003,Decent craftsmanship. Could use better packaging.,3.3,Paintings,Neutral,Instagram
+REV00004,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Bamboo Crafts,Positive,Etsy
+REV00005,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Home Decor,Positive,Etsy
+REV00006,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Wooden Crafts,Positive,Amazon
+REV00007,Nice quality for the price. Slightly different shade than photos.,4.1,Pottery,Neutral,Etsy
+REV00008,Decent craftsmanship. Could use better packaging.,3.9,Bamboo Crafts,Neutral,Etsy
+REV00009,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Bags,Positive,WhatsApp
+REV00010,The quality is amazing. You can tell it was made with love and skill.,4.8,Bags,Positive,Amazon
+REV00011,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Paintings,Positive,WhatsApp
+REV00012,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Jewelry,Positive,Etsy
+REV00013,Product was okay but not exactly as shown in images.,1.7,Jewelry,Negative,Etsy
+REV00014,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Bags,Positive,Instagram
+REV00015,My order arrived perfectly. The seller communicated well throughout.,4.8,Pottery,Positive,Etsy
+REV00016,"Good product, took a bit longer to arrive but worth the wait.",3.6,Wooden Crafts,Neutral,Etsy
+REV00017,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Paintings,Positive,Instagram
+REV00018,The colors are vibrant and the material feels premium.,4.4,Jewelry,Positive,WhatsApp
+REV00019,The quality is amazing. You can tell it was made with love and skill.,4.6,Textiles,Positive,WhatsApp
+REV00020,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Jewelry,Positive,Amazon
+REV00021,Nice quality for the price. Slightly different shade than photos.,3.6,Wooden Crafts,Neutral,WhatsApp
+REV00022,Took too long to ship. Quality was acceptable.,2.9,Wooden Crafts,Negative,Amazon
+REV00023,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Jewelry,Positive,Etsy
+REV00024,"Good product, took a bit longer to arrive but worth the wait.",4.0,Paintings,Neutral,Etsy
+REV00025,"Good product, took a bit longer to arrive but worth the wait.",3.3,Artisan Toys,Neutral,Instagram
+REV00026,"Good product, took a bit longer to arrive but worth the wait.",4.1,Jewelry,Neutral,Instagram
+REV00027,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Wooden Crafts,Positive,Amazon
+REV00028,My order arrived perfectly. The seller communicated well throughout.,4.3,Bamboo Crafts,Positive,Instagram
+REV00029,"Good product, took a bit longer to arrive but worth the wait.",4.0,Wooden Crafts,Neutral,Amazon
+REV00030,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Bags,Positive,Amazon
+REV00031,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Crochet,Positive,Etsy
+REV00032,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Crochet,Positive,Instagram
+REV00033,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Pottery,Positive,Instagram
+REV00034,The quality is amazing. You can tell it was made with love and skill.,4.7,Artisan Toys,Positive,Amazon
+REV00035,Nice quality for the price. Slightly different shade than photos.,3.2,Crochet,Neutral,Amazon
+REV00036,My order arrived perfectly. The seller communicated well throughout.,4.9,Bags,Positive,WhatsApp
+REV00037,Overall satisfied. The sizing could have been better described.,3.5,Crochet,Neutral,Instagram
+REV00038,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Pottery,Positive,Amazon
+REV00039,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Bamboo Crafts,Positive,WhatsApp
+REV00040,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Paintings,Positive,Amazon
+REV00041,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Crochet,Positive,Etsy
+REV00042,The quality is amazing. You can tell it was made with love and skill.,4.3,Bags,Positive,Amazon
+REV00043,The colors are vibrant and the material feels premium.,4.7,Paintings,Positive,Etsy
+REV00044,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Home Decor,Positive,Etsy
+REV00045,Overall satisfied. The sizing could have been better described.,4.0,Paintings,Neutral,Etsy
+REV00046,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Paintings,Positive,WhatsApp
+REV00047,Decent craftsmanship. Could use better packaging.,4.0,Home Decor,Neutral,Instagram
+REV00048,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Artisan Toys,Positive,Instagram
+REV00049,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Artisan Toys,Positive,Amazon
+REV00050,The quality is amazing. You can tell it was made with love and skill.,5.0,Paintings,Positive,WhatsApp
+REV00051,Nice quality for the price. Slightly different shade than photos.,4.2,Wooden Crafts,Neutral,Etsy
+REV00052,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Home Decor,Positive,Etsy
+REV00053,Product was okay but not exactly as shown in images.,2.7,Bamboo Crafts,Negative,Amazon
+REV00054,"Good product, took a bit longer to arrive but worth the wait.",3.1,Bamboo Crafts,Neutral,Instagram
+REV00055,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Pottery,Positive,Etsy
+REV00056,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Home Decor,Positive,WhatsApp
+REV00057,The colors are vibrant and the material feels premium.,5.0,Bags,Positive,Amazon
+REV00058,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Paintings,Positive,Amazon
+REV00059,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Artisan Toys,Positive,Instagram
+REV00060,"Good product, took a bit longer to arrive but worth the wait.",3.7,Pottery,Neutral,Etsy
+REV00061,Exceptional craftsmanship. Will definitely order again!,5.0,Textiles,Positive,Instagram
+REV00062,The colors are vibrant and the material feels premium.,4.4,Pottery,Positive,Amazon
+REV00063,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Pottery,Positive,Amazon
+REV00064,Overall satisfied. The sizing could have been better described.,4.2,Textiles,Neutral,Etsy
+REV00065,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Textiles,Positive,WhatsApp
+REV00066,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Paintings,Positive,Amazon
+REV00067,"Good product, took a bit longer to arrive but worth the wait.",3.3,Bags,Neutral,Instagram
+REV00068,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Bags,Positive,Instagram
+REV00069,My order arrived perfectly. The seller communicated well throughout.,4.9,Artisan Toys,Positive,WhatsApp
+REV00070,Exceptional craftsmanship. Will definitely order again!,4.5,Crochet,Positive,Amazon
+REV00071,Exceptional craftsmanship. Will definitely order again!,4.3,Paintings,Positive,WhatsApp
+REV00072,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Paintings,Positive,Etsy
+REV00073,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Paintings,Positive,WhatsApp
+REV00074,Overall satisfied. The sizing could have been better described.,3.4,Paintings,Neutral,Amazon
+REV00075,The quality is amazing. You can tell it was made with love and skill.,4.2,Paintings,Positive,Instagram
+REV00076,Exceptional craftsmanship. Will definitely order again!,4.4,Bags,Positive,Amazon
+REV00077,Decent craftsmanship. Could use better packaging.,3.2,Home Decor,Neutral,Etsy
+REV00078,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Artisan Toys,Positive,Amazon
+REV00079,Decent craftsmanship. Could use better packaging.,3.3,Home Decor,Neutral,WhatsApp
+REV00080,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Home Decor,Positive,Amazon
+REV00081,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Bamboo Crafts,Positive,Instagram
+REV00082,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Artisan Toys,Positive,WhatsApp
+REV00083,The quality is amazing. You can tell it was made with love and skill.,4.4,Bags,Positive,WhatsApp
+REV00084,Nice quality for the price. Slightly different shade than photos.,4.1,Wooden Crafts,Neutral,Amazon
+REV00085,My order arrived perfectly. The seller communicated well throughout.,4.8,Jewelry,Positive,Amazon
+REV00086,The quality is amazing. You can tell it was made with love and skill.,4.3,Textiles,Positive,Amazon
+REV00087,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Artisan Toys,Positive,Instagram
+REV00088,Overall satisfied. The sizing could have been better described.,3.3,Artisan Toys,Neutral,WhatsApp
+REV00089,The colors are vibrant and the material feels premium.,4.3,Artisan Toys,Positive,Amazon
+REV00090,Nice quality for the price. Slightly different shade than photos.,3.9,Jewelry,Neutral,Instagram
+REV00091,My order arrived perfectly. The seller communicated well throughout.,4.9,Crochet,Positive,WhatsApp
+REV00092,Took too long to ship. Quality was acceptable.,2.0,Home Decor,Negative,WhatsApp
+REV00093,The quality is amazing. You can tell it was made with love and skill.,4.8,Textiles,Positive,Etsy
+REV00094,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Paintings,Positive,WhatsApp
+REV00095,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Pottery,Positive,WhatsApp
+REV00096,The quality is amazing. You can tell it was made with love and skill.,4.3,Paintings,Positive,WhatsApp
+REV00097,The quality is amazing. You can tell it was made with love and skill.,4.3,Jewelry,Positive,Instagram
+REV00098,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Crochet,Positive,Etsy
+REV00099,Decent craftsmanship. Could use better packaging.,3.9,Home Decor,Neutral,WhatsApp
+REV00100,Decent craftsmanship. Could use better packaging.,3.6,Jewelry,Neutral,Instagram
+REV00101,Exceptional craftsmanship. Will definitely order again!,4.5,Wooden Crafts,Positive,WhatsApp
+REV00102,Decent craftsmanship. Could use better packaging.,3.2,Bamboo Crafts,Neutral,Instagram
+REV00103,My order arrived perfectly. The seller communicated well throughout.,4.5,Bamboo Crafts,Positive,Instagram
+REV00104,Such unique pieces you can't find anywhere else. Truly handmade.,4.2,Crochet,Positive,Etsy
+REV00105,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Textiles,Positive,Etsy
+REV00106,The colors are vibrant and the material feels premium.,4.4,Textiles,Positive,Etsy
+REV00107,The colors are vibrant and the material feels premium.,4.4,Artisan Toys,Positive,WhatsApp
+REV00108,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Paintings,Positive,WhatsApp
+REV00109,"Good product, took a bit longer to arrive but worth the wait.",3.6,Textiles,Neutral,Amazon
+REV00110,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Paintings,Positive,WhatsApp
+REV00111,My order arrived perfectly. The seller communicated well throughout.,4.3,Bags,Positive,Instagram
+REV00112,My order arrived perfectly. The seller communicated well throughout.,4.4,Jewelry,Positive,Instagram
+REV00113,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Pottery,Positive,Etsy
+REV00114,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Wooden Crafts,Positive,Instagram
+REV00115,The quality is amazing. You can tell it was made with love and skill.,4.5,Artisan Toys,Positive,Etsy
+REV00116,Exceptional craftsmanship. Will definitely order again!,4.5,Bamboo Crafts,Positive,WhatsApp
+REV00117,Overall satisfied. The sizing could have been better described.,3.4,Artisan Toys,Neutral,Etsy
+REV00118,Supporting local artisans through KalaasetuAI has been so rewarding.,5.0,Artisan Toys,Positive,WhatsApp
+REV00119,Exceptional craftsmanship. Will definitely order again!,4.4,Bags,Positive,WhatsApp
+REV00120,"Good product, took a bit longer to arrive but worth the wait.",3.6,Bamboo Crafts,Neutral,Amazon
+REV00121,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Wooden Crafts,Positive,Instagram
+REV00122,The colors are vibrant and the material feels premium.,4.3,Crochet,Positive,Instagram
+REV00123,The colors are vibrant and the material feels premium.,4.3,Pottery,Positive,Etsy
+REV00124,Overall satisfied. The sizing could have been better described.,3.6,Bags,Neutral,Amazon
+REV00125,The quality is amazing. You can tell it was made with love and skill.,4.8,Bamboo Crafts,Positive,WhatsApp
+REV00126,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Textiles,Positive,Instagram
+REV00127,The quality is amazing. You can tell it was made with love and skill.,4.7,Paintings,Positive,WhatsApp
+REV00128,Such unique pieces you can't find anywhere else. Truly handmade.,4.2,Jewelry,Positive,Instagram
+REV00129,My order arrived perfectly. The seller communicated well throughout.,4.2,Jewelry,Positive,Etsy
+REV00130,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Home Decor,Positive,WhatsApp
+REV00131,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Home Decor,Positive,WhatsApp
+REV00132,Exceptional craftsmanship. Will definitely order again!,4.5,Jewelry,Positive,Etsy
+REV00133,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Pottery,Positive,WhatsApp
+REV00134,Decent craftsmanship. Could use better packaging.,4.2,Bags,Neutral,Instagram
+REV00135,My order arrived perfectly. The seller communicated well throughout.,4.9,Pottery,Positive,WhatsApp
+REV00136,Took too long to ship. Quality was acceptable.,2.7,Jewelry,Negative,WhatsApp
+REV00137,Overall satisfied. The sizing could have been better described.,3.9,Artisan Toys,Neutral,Instagram
+REV00138,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Paintings,Positive,Instagram
+REV00139,Exceptional craftsmanship. Will definitely order again!,4.2,Bamboo Crafts,Positive,Etsy
+REV00140,Exceptional craftsmanship. Will definitely order again!,4.9,Paintings,Positive,Etsy
+REV00141,Took too long to ship. Quality was acceptable.,2.5,Bamboo Crafts,Negative,WhatsApp
+REV00142,Exceptional craftsmanship. Will definitely order again!,4.7,Paintings,Positive,Etsy
+REV00143,The quality is amazing. You can tell it was made with love and skill.,4.9,Bamboo Crafts,Positive,Etsy
+REV00144,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Jewelry,Positive,Amazon
+REV00145,My order arrived perfectly. The seller communicated well throughout.,4.6,Jewelry,Positive,Instagram
+REV00146,The colors are vibrant and the material feels premium.,4.2,Paintings,Positive,Amazon
+REV00147,Product was okay but not exactly as shown in images.,1.7,Home Decor,Negative,WhatsApp
+REV00148,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Textiles,Positive,WhatsApp
+REV00149,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Bags,Positive,Amazon
+REV00150,Decent craftsmanship. Could use better packaging.,4.1,Paintings,Neutral,Instagram
+REV00151,Overall satisfied. The sizing could have been better described.,3.6,Wooden Crafts,Neutral,Instagram
+REV00152,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Wooden Crafts,Positive,Amazon
+REV00153,Product was okay but not exactly as shown in images.,1.9,Wooden Crafts,Negative,Etsy
+REV00154,My order arrived perfectly. The seller communicated well throughout.,4.7,Artisan Toys,Positive,Etsy
+REV00155,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Pottery,Positive,Etsy
+REV00156,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Wooden Crafts,Positive,WhatsApp
+REV00157,The colors are vibrant and the material feels premium.,4.6,Paintings,Positive,WhatsApp
+REV00158,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Bags,Positive,Instagram
+REV00159,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Crochet,Positive,Etsy
+REV00160,The quality is amazing. You can tell it was made with love and skill.,4.4,Bags,Positive,Instagram
+REV00161,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Bags,Positive,Etsy
+REV00162,Exceptional craftsmanship. Will definitely order again!,4.8,Textiles,Positive,Etsy
+REV00163,"Good product, took a bit longer to arrive but worth the wait.",4.0,Bamboo Crafts,Neutral,WhatsApp
+REV00164,Product was okay but not exactly as shown in images.,2.6,Wooden Crafts,Negative,Etsy
+REV00165,Exceptional craftsmanship. Will definitely order again!,4.3,Textiles,Positive,WhatsApp
+REV00166,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Pottery,Positive,Instagram
+REV00167,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Crochet,Positive,WhatsApp
+REV00168,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Artisan Toys,Positive,WhatsApp
+REV00169,The quality is amazing. You can tell it was made with love and skill.,4.7,Jewelry,Positive,Etsy
+REV00170,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Paintings,Positive,WhatsApp
+REV00171,Supporting local artisans through KalaasetuAI has been so rewarding.,5.0,Bags,Positive,Amazon
+REV00172,Exceptional craftsmanship. Will definitely order again!,4.9,Paintings,Positive,Instagram
+REV00173,The quality is amazing. You can tell it was made with love and skill.,4.2,Bamboo Crafts,Positive,Amazon
+REV00174,Exceptional craftsmanship. Will definitely order again!,4.7,Bamboo Crafts,Positive,WhatsApp
+REV00175,"Good product, took a bit longer to arrive but worth the wait.",3.5,Wooden Crafts,Neutral,Instagram
+REV00176,Overall satisfied. The sizing could have been better described.,4.0,Textiles,Neutral,WhatsApp
+REV00177,The quality is amazing. You can tell it was made with love and skill.,4.8,Bags,Positive,Etsy
+REV00178,Product was okay but not exactly as shown in images.,2.6,Wooden Crafts,Negative,WhatsApp
+REV00179,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Jewelry,Positive,WhatsApp
+REV00180,Exceptional craftsmanship. Will definitely order again!,4.5,Crochet,Positive,Instagram
+REV00181,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Home Decor,Positive,Instagram
+REV00182,The quality is amazing. You can tell it was made with love and skill.,4.3,Bamboo Crafts,Positive,Amazon
+REV00183,"Good product, took a bit longer to arrive but worth the wait.",3.6,Home Decor,Neutral,WhatsApp
+REV00184,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Textiles,Positive,Instagram
+REV00185,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Bags,Positive,Amazon
+REV00186,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Wooden Crafts,Positive,Instagram
+REV00187,The quality is amazing. You can tell it was made with love and skill.,4.9,Wooden Crafts,Positive,Amazon
+REV00188,My order arrived perfectly. The seller communicated well throughout.,4.5,Home Decor,Positive,Instagram
+REV00189,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Paintings,Positive,WhatsApp
+REV00190,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Wooden Crafts,Positive,Instagram
+REV00191,The quality is amazing. You can tell it was made with love and skill.,4.5,Home Decor,Positive,WhatsApp
+REV00192,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Home Decor,Positive,WhatsApp
+REV00193,Product was okay but not exactly as shown in images.,1.6,Pottery,Negative,Amazon
+REV00194,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Textiles,Positive,Etsy
+REV00195,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Textiles,Positive,Amazon
+REV00196,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Jewelry,Positive,Amazon
+REV00197,The quality is amazing. You can tell it was made with love and skill.,4.8,Paintings,Positive,WhatsApp
+REV00198,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Bamboo Crafts,Positive,Amazon
+REV00199,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Artisan Toys,Positive,WhatsApp
+REV00200,Exceptional craftsmanship. Will definitely order again!,4.8,Pottery,Positive,Instagram
+REV00201,My order arrived perfectly. The seller communicated well throughout.,4.4,Home Decor,Positive,WhatsApp
+REV00202,Decent craftsmanship. Could use better packaging.,3.6,Artisan Toys,Neutral,Instagram
+REV00203,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Pottery,Positive,Amazon
+REV00204,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Artisan Toys,Positive,WhatsApp
+REV00205,The quality is amazing. You can tell it was made with love and skill.,4.8,Wooden Crafts,Positive,Etsy
+REV00206,The colors are vibrant and the material feels premium.,4.4,Textiles,Positive,WhatsApp
+REV00207,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Home Decor,Positive,Amazon
+REV00208,Overall satisfied. The sizing could have been better described.,3.5,Wooden Crafts,Neutral,Etsy
+REV00209,The quality is amazing. You can tell it was made with love and skill.,4.9,Artisan Toys,Positive,WhatsApp
+REV00210,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Crochet,Positive,WhatsApp
+REV00211,The colors are vibrant and the material feels premium.,4.7,Bags,Positive,Instagram
+REV00212,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Home Decor,Positive,Amazon
+REV00213,The colors are vibrant and the material feels premium.,5.0,Pottery,Positive,Instagram
+REV00214,Exceptional craftsmanship. Will definitely order again!,4.9,Home Decor,Positive,Etsy
+REV00215,My order arrived perfectly. The seller communicated well throughout.,4.4,Pottery,Positive,Etsy
+REV00216,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Crochet,Positive,Etsy
+REV00217,The quality is amazing. You can tell it was made with love and skill.,4.2,Wooden Crafts,Positive,Etsy
+REV00218,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Artisan Toys,Positive,WhatsApp
+REV00219,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Home Decor,Positive,Instagram
+REV00220,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Paintings,Positive,Amazon
+REV00221,My order arrived perfectly. The seller communicated well throughout.,4.7,Paintings,Positive,Instagram
+REV00222,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Textiles,Positive,Etsy
+REV00223,The quality is amazing. You can tell it was made with love and skill.,4.3,Jewelry,Positive,Amazon
+REV00224,"Good product, took a bit longer to arrive but worth the wait.",3.2,Bags,Neutral,Etsy
+REV00225,Exceptional craftsmanship. Will definitely order again!,4.9,Textiles,Positive,Etsy
+REV00226,Decent craftsmanship. Could use better packaging.,3.2,Bags,Neutral,Instagram
+REV00227,The quality is amazing. You can tell it was made with love and skill.,4.6,Jewelry,Positive,Instagram
+REV00228,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Textiles,Positive,WhatsApp
+REV00229,My order arrived perfectly. The seller communicated well throughout.,4.5,Bags,Positive,Instagram
+REV00230,The quality is amazing. You can tell it was made with love and skill.,4.4,Bags,Positive,Instagram
+REV00231,My order arrived perfectly. The seller communicated well throughout.,4.8,Jewelry,Positive,WhatsApp
+REV00232,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Artisan Toys,Positive,Etsy
+REV00233,"Good product, took a bit longer to arrive but worth the wait.",3.5,Crochet,Neutral,Amazon
+REV00234,Overall satisfied. The sizing could have been better described.,3.0,Bamboo Crafts,Neutral,Instagram
+REV00235,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Bamboo Crafts,Positive,WhatsApp
+REV00236,Exceptional craftsmanship. Will definitely order again!,4.5,Wooden Crafts,Positive,Instagram
+REV00237,My order arrived perfectly. The seller communicated well throughout.,4.6,Bags,Positive,WhatsApp
+REV00238,My order arrived perfectly. The seller communicated well throughout.,4.5,Artisan Toys,Positive,Instagram
+REV00239,Took too long to ship. Quality was acceptable.,2.5,Pottery,Negative,Instagram
+REV00240,Exceptional craftsmanship. Will definitely order again!,4.5,Artisan Toys,Positive,Instagram
+REV00241,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Paintings,Positive,Instagram
+REV00242,"Good product, took a bit longer to arrive but worth the wait.",3.6,Pottery,Neutral,Instagram
+REV00243,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Crochet,Positive,Etsy
+REV00244,"Good product, took a bit longer to arrive but worth the wait.",3.8,Home Decor,Neutral,Instagram
+REV00245,My order arrived perfectly. The seller communicated well throughout.,4.9,Pottery,Positive,Instagram
+REV00246,Decent craftsmanship. Could use better packaging.,4.0,Bamboo Crafts,Neutral,Instagram
+REV00247,Overall satisfied. The sizing could have been better described.,3.2,Crochet,Neutral,Amazon
+REV00248,"Good product, took a bit longer to arrive but worth the wait.",4.1,Paintings,Neutral,Etsy
+REV00249,The colors are vibrant and the material feels premium.,4.5,Jewelry,Positive,WhatsApp
+REV00250,Product was okay but not exactly as shown in images.,2.0,Wooden Crafts,Negative,Instagram
+REV00251,Took too long to ship. Quality was acceptable.,1.7,Pottery,Negative,WhatsApp
+REV00252,The quality is amazing. You can tell it was made with love and skill.,4.7,Crochet,Positive,Amazon
+REV00253,The colors are vibrant and the material feels premium.,4.3,Pottery,Positive,WhatsApp
+REV00254,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Crochet,Positive,WhatsApp
+REV00255,Nice quality for the price. Slightly different shade than photos.,3.3,Jewelry,Neutral,WhatsApp
+REV00256,The colors are vibrant and the material feels premium.,4.8,Artisan Toys,Positive,WhatsApp
+REV00257,The colors are vibrant and the material feels premium.,4.7,Bags,Positive,Etsy
+REV00258,My order arrived perfectly. The seller communicated well throughout.,4.9,Wooden Crafts,Positive,WhatsApp
+REV00259,Overall satisfied. The sizing could have been better described.,3.4,Bamboo Crafts,Neutral,WhatsApp
+REV00260,The quality is amazing. You can tell it was made with love and skill.,4.2,Wooden Crafts,Positive,WhatsApp
+REV00261,The colors are vibrant and the material feels premium.,4.4,Bamboo Crafts,Positive,Amazon
+REV00262,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Jewelry,Positive,Instagram
+REV00263,My order arrived perfectly. The seller communicated well throughout.,4.9,Bags,Positive,Amazon
+REV00264,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Home Decor,Positive,Amazon
+REV00265,The quality is amazing. You can tell it was made with love and skill.,4.4,Crochet,Positive,Amazon
+REV00266,The quality is amazing. You can tell it was made with love and skill.,4.4,Pottery,Positive,Instagram
+REV00267,The colors are vibrant and the material feels premium.,5.0,Jewelry,Positive,Amazon
+REV00268,The colors are vibrant and the material feels premium.,4.9,Jewelry,Positive,WhatsApp
+REV00269,Exceptional craftsmanship. Will definitely order again!,5.0,Crochet,Positive,Amazon
+REV00270,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Pottery,Positive,WhatsApp
+REV00271,The colors are vibrant and the material feels premium.,4.5,Crochet,Positive,Etsy
+REV00272,My order arrived perfectly. The seller communicated well throughout.,4.9,Bamboo Crafts,Positive,WhatsApp
+REV00273,The colors are vibrant and the material feels premium.,4.8,Bamboo Crafts,Positive,WhatsApp
+REV00274,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Textiles,Positive,Amazon
+REV00275,The quality is amazing. You can tell it was made with love and skill.,4.8,Paintings,Positive,Amazon
+REV00276,The quality is amazing. You can tell it was made with love and skill.,4.6,Crochet,Positive,Instagram
+REV00277,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Crochet,Positive,Etsy
+REV00278,The quality is amazing. You can tell it was made with love and skill.,4.5,Pottery,Positive,Etsy
+REV00279,The quality is amazing. You can tell it was made with love and skill.,4.3,Wooden Crafts,Positive,Amazon
+REV00280,The quality is amazing. You can tell it was made with love and skill.,4.4,Bags,Positive,Amazon
+REV00281,My order arrived perfectly. The seller communicated well throughout.,5.0,Jewelry,Positive,WhatsApp
+REV00282,Exceptional craftsmanship. Will definitely order again!,4.3,Paintings,Positive,Amazon
+REV00283,The colors are vibrant and the material feels premium.,4.6,Wooden Crafts,Positive,WhatsApp
+REV00284,Such unique pieces you can't find anywhere else. Truly handmade.,4.2,Paintings,Positive,Etsy
+REV00285,My order arrived perfectly. The seller communicated well throughout.,4.3,Bamboo Crafts,Positive,Etsy
+REV00286,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Paintings,Positive,Etsy
+REV00287,Exceptional craftsmanship. Will definitely order again!,4.2,Crochet,Positive,Etsy
+REV00288,The colors are vibrant and the material feels premium.,4.7,Home Decor,Positive,WhatsApp
+REV00289,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Crochet,Positive,Instagram
+REV00290,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Crochet,Positive,Instagram
+REV00291,Nice quality for the price. Slightly different shade than photos.,3.5,Home Decor,Neutral,Amazon
+REV00292,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Pottery,Positive,Etsy
+REV00293,My order arrived perfectly. The seller communicated well throughout.,5.0,Paintings,Positive,Amazon
+REV00294,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Artisan Toys,Positive,Amazon
+REV00295,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Pottery,Positive,Etsy
+REV00296,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Home Decor,Positive,Instagram
+REV00297,Overall satisfied. The sizing could have been better described.,3.6,Jewelry,Neutral,Instagram
+REV00298,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Artisan Toys,Positive,Amazon
+REV00299,The quality is amazing. You can tell it was made with love and skill.,4.2,Bamboo Crafts,Positive,Amazon
+REV00300,Nice quality for the price. Slightly different shade than photos.,3.9,Bags,Neutral,Amazon
+REV00301,Product was okay but not exactly as shown in images.,2.5,Home Decor,Negative,WhatsApp
+REV00302,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Textiles,Positive,Etsy
+REV00303,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Paintings,Positive,WhatsApp
+REV00304,"Good product, took a bit longer to arrive but worth the wait.",3.1,Bags,Neutral,Amazon
+REV00305,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Bamboo Crafts,Positive,Amazon
+REV00306,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Bags,Positive,Etsy
+REV00307,Decent craftsmanship. Could use better packaging.,3.8,Artisan Toys,Neutral,WhatsApp
+REV00308,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Artisan Toys,Positive,Amazon
+REV00309,My order arrived perfectly. The seller communicated well throughout.,4.7,Textiles,Positive,Amazon
+REV00310,The colors are vibrant and the material feels premium.,4.4,Pottery,Positive,Instagram
+REV00311,Overall satisfied. The sizing could have been better described.,3.3,Home Decor,Neutral,Amazon
+REV00312,Product was okay but not exactly as shown in images.,2.1,Crochet,Negative,WhatsApp
+REV00313,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Wooden Crafts,Positive,Etsy
+REV00314,Exceptional craftsmanship. Will definitely order again!,5.0,Bamboo Crafts,Positive,Etsy
+REV00315,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Bamboo Crafts,Positive,Amazon
+REV00316,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Bamboo Crafts,Positive,WhatsApp
+REV00317,"Good product, took a bit longer to arrive but worth the wait.",3.0,Bags,Neutral,Instagram
+REV00318,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Bamboo Crafts,Positive,Etsy
+REV00319,Exceptional craftsmanship. Will definitely order again!,4.5,Textiles,Positive,WhatsApp
+REV00320,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Crochet,Positive,Instagram
+REV00321,The colors are vibrant and the material feels premium.,4.2,Bags,Positive,WhatsApp
+REV00322,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Wooden Crafts,Positive,Amazon
+REV00323,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Textiles,Positive,Etsy
+REV00324,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Crochet,Positive,WhatsApp
+REV00325,The quality is amazing. You can tell it was made with love and skill.,4.2,Pottery,Positive,Instagram
+REV00326,My order arrived perfectly. The seller communicated well throughout.,4.5,Paintings,Positive,Instagram
+REV00327,Nice quality for the price. Slightly different shade than photos.,3.6,Pottery,Neutral,Amazon
+REV00328,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Textiles,Positive,Amazon
+REV00329,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Pottery,Positive,WhatsApp
+REV00330,Took too long to ship. Quality was acceptable.,2.4,Home Decor,Negative,Amazon
+REV00331,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Artisan Toys,Positive,Instagram
+REV00332,My order arrived perfectly. The seller communicated well throughout.,4.9,Textiles,Positive,Etsy
+REV00333,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Bamboo Crafts,Positive,Instagram
+REV00334,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Bags,Positive,Amazon
+REV00335,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Wooden Crafts,Positive,Etsy
+REV00336,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Crochet,Positive,Instagram
+REV00337,Nice quality for the price. Slightly different shade than photos.,3.4,Artisan Toys,Neutral,Amazon
+REV00338,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Textiles,Positive,Etsy
+REV00339,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Bamboo Crafts,Positive,Etsy
+REV00340,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Bags,Positive,WhatsApp
+REV00341,My order arrived perfectly. The seller communicated well throughout.,4.2,Crochet,Positive,Instagram
+REV00342,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Bamboo Crafts,Positive,Etsy
+REV00343,The quality is amazing. You can tell it was made with love and skill.,4.7,Jewelry,Positive,Instagram
+REV00344,My order arrived perfectly. The seller communicated well throughout.,4.6,Pottery,Positive,Amazon
+REV00345,Overall satisfied. The sizing could have been better described.,3.4,Home Decor,Neutral,WhatsApp
+REV00346,Product was okay but not exactly as shown in images.,2.2,Pottery,Negative,Instagram
+REV00347,My order arrived perfectly. The seller communicated well throughout.,4.3,Artisan Toys,Positive,WhatsApp
+REV00348,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Wooden Crafts,Positive,Etsy
+REV00349,Product was okay but not exactly as shown in images.,2.2,Bamboo Crafts,Negative,WhatsApp
+REV00350,My order arrived perfectly. The seller communicated well throughout.,4.6,Textiles,Positive,Etsy
+REV00351,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Wooden Crafts,Positive,Amazon
+REV00352,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Jewelry,Positive,Amazon
+REV00353,Exceptional craftsmanship. Will definitely order again!,5.0,Bags,Positive,Instagram
+REV00354,The quality is amazing. You can tell it was made with love and skill.,4.3,Wooden Crafts,Positive,Instagram
+REV00355,The colors are vibrant and the material feels premium.,4.6,Textiles,Positive,Etsy
+REV00356,The colors are vibrant and the material feels premium.,4.5,Pottery,Positive,Etsy
+REV00357,"Good product, took a bit longer to arrive but worth the wait.",3.9,Pottery,Neutral,Amazon
+REV00358,Product was okay but not exactly as shown in images.,2.8,Textiles,Negative,WhatsApp
+REV00359,The colors are vibrant and the material feels premium.,4.9,Textiles,Positive,Instagram
+REV00360,The colors are vibrant and the material feels premium.,4.6,Pottery,Positive,Instagram
+REV00361,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Artisan Toys,Positive,Etsy
+REV00362,The quality is amazing. You can tell it was made with love and skill.,4.9,Bags,Positive,WhatsApp
+REV00363,Nice quality for the price. Slightly different shade than photos.,4.2,Artisan Toys,Neutral,Instagram
+REV00364,My order arrived perfectly. The seller communicated well throughout.,4.3,Crochet,Positive,Amazon
+REV00365,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Jewelry,Positive,Amazon
+REV00366,Took too long to ship. Quality was acceptable.,1.9,Artisan Toys,Negative,WhatsApp
+REV00367,Took too long to ship. Quality was acceptable.,1.9,Jewelry,Negative,WhatsApp
+REV00368,My order arrived perfectly. The seller communicated well throughout.,4.4,Bamboo Crafts,Positive,Etsy
+REV00369,The colors are vibrant and the material feels premium.,4.2,Wooden Crafts,Positive,Amazon
+REV00370,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Wooden Crafts,Positive,Instagram
+REV00371,The colors are vibrant and the material feels premium.,4.5,Wooden Crafts,Positive,Amazon
+REV00372,"Good product, took a bit longer to arrive but worth the wait.",3.2,Bags,Neutral,Amazon
+REV00373,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Bags,Positive,WhatsApp
+REV00374,"Good product, took a bit longer to arrive but worth the wait.",3.7,Textiles,Neutral,Amazon
+REV00375,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Paintings,Positive,Amazon
+REV00376,The quality is amazing. You can tell it was made with love and skill.,4.9,Crochet,Positive,WhatsApp
+REV00377,The colors are vibrant and the material feels premium.,4.4,Artisan Toys,Positive,WhatsApp
+REV00378,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Home Decor,Positive,Etsy
+REV00379,Exceptional craftsmanship. Will definitely order again!,4.9,Crochet,Positive,Instagram
+REV00380,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Pottery,Positive,Etsy
+REV00381,The quality is amazing. You can tell it was made with love and skill.,4.5,Artisan Toys,Positive,Amazon
+REV00382,Product was okay but not exactly as shown in images.,2.5,Paintings,Negative,Etsy
+REV00383,Nice quality for the price. Slightly different shade than photos.,3.4,Jewelry,Neutral,Etsy
+REV00384,Such unique pieces you can't find anywhere else. Truly handmade.,4.2,Jewelry,Positive,Instagram
+REV00385,My order arrived perfectly. The seller communicated well throughout.,4.6,Jewelry,Positive,Amazon
+REV00386,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Bags,Positive,Instagram
+REV00387,The colors are vibrant and the material feels premium.,5.0,Crochet,Positive,Instagram
+REV00388,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Crochet,Positive,Etsy
+REV00389,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Crochet,Positive,WhatsApp
+REV00390,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Wooden Crafts,Positive,Instagram
+REV00391,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Paintings,Positive,Amazon
+REV00392,"Good product, took a bit longer to arrive but worth the wait.",3.2,Home Decor,Neutral,WhatsApp
+REV00393,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Crochet,Positive,WhatsApp
+REV00394,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Jewelry,Positive,Etsy
+REV00395,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Textiles,Positive,Amazon
+REV00396,Overall satisfied. The sizing could have been better described.,3.9,Paintings,Neutral,Instagram
+REV00397,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Pottery,Positive,Instagram
+REV00398,Supporting local artisans through KalaasetuAI has been so rewarding.,5.0,Bamboo Crafts,Positive,WhatsApp
+REV00399,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Crochet,Positive,Instagram
+REV00400,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Bags,Positive,Instagram
+REV00401,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Bamboo Crafts,Positive,Instagram
+REV00402,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Paintings,Positive,Etsy
+REV00403,The quality is amazing. You can tell it was made with love and skill.,4.8,Wooden Crafts,Positive,Amazon
+REV00404,The quality is amazing. You can tell it was made with love and skill.,4.3,Paintings,Positive,Etsy
+REV00405,"Good product, took a bit longer to arrive but worth the wait.",4.0,Bamboo Crafts,Neutral,Etsy
+REV00406,Product was okay but not exactly as shown in images.,1.8,Paintings,Negative,Instagram
+REV00407,My order arrived perfectly. The seller communicated well throughout.,5.0,Jewelry,Positive,WhatsApp
+REV00408,Decent craftsmanship. Could use better packaging.,3.6,Bags,Neutral,Instagram
+REV00409,Exceptional craftsmanship. Will definitely order again!,4.3,Pottery,Positive,Etsy
+REV00410,The quality is amazing. You can tell it was made with love and skill.,4.8,Bamboo Crafts,Positive,Etsy
+REV00411,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Wooden Crafts,Positive,Instagram
+REV00412,Took too long to ship. Quality was acceptable.,2.3,Bamboo Crafts,Negative,Amazon
+REV00413,The colors are vibrant and the material feels premium.,4.9,Paintings,Positive,Instagram
+REV00414,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Textiles,Positive,Amazon
+REV00415,My order arrived perfectly. The seller communicated well throughout.,4.8,Wooden Crafts,Positive,Amazon
+REV00416,"Good product, took a bit longer to arrive but worth the wait.",3.8,Bags,Neutral,Etsy
+REV00417,The colors are vibrant and the material feels premium.,4.6,Crochet,Positive,WhatsApp
+REV00418,The colors are vibrant and the material feels premium.,4.9,Bags,Positive,WhatsApp
+REV00419,My order arrived perfectly. The seller communicated well throughout.,4.3,Bamboo Crafts,Positive,Instagram
+REV00420,Took too long to ship. Quality was acceptable.,2.2,Bags,Negative,WhatsApp
+REV00421,Exceptional craftsmanship. Will definitely order again!,4.6,Textiles,Positive,Instagram
+REV00422,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Home Decor,Positive,Instagram
+REV00423,Took too long to ship. Quality was acceptable.,2.3,Bamboo Crafts,Negative,Amazon
+REV00424,The colors are vibrant and the material feels premium.,4.7,Home Decor,Positive,Etsy
+REV00425,The quality is amazing. You can tell it was made with love and skill.,4.7,Textiles,Positive,Etsy
+REV00426,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Home Decor,Positive,Amazon
+REV00427,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Jewelry,Positive,Etsy
+REV00428,My order arrived perfectly. The seller communicated well throughout.,4.3,Bamboo Crafts,Positive,Instagram
+REV00429,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Textiles,Positive,Etsy
+REV00430,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Bags,Positive,Etsy
+REV00431,Exceptional craftsmanship. Will definitely order again!,4.4,Home Decor,Positive,Etsy
+REV00432,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Crochet,Positive,Etsy
+REV00433,Decent craftsmanship. Could use better packaging.,3.2,Bamboo Crafts,Neutral,WhatsApp
+REV00434,My order arrived perfectly. The seller communicated well throughout.,4.2,Paintings,Positive,Amazon
+REV00435,Decent craftsmanship. Could use better packaging.,3.4,Paintings,Neutral,Instagram
+REV00436,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Bamboo Crafts,Positive,Etsy
+REV00437,Product was okay but not exactly as shown in images.,2.7,Paintings,Negative,Etsy
+REV00438,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Artisan Toys,Positive,Instagram
+REV00439,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Home Decor,Positive,Etsy
+REV00440,The quality is amazing. You can tell it was made with love and skill.,4.9,Wooden Crafts,Positive,WhatsApp
+REV00441,Exceptional craftsmanship. Will definitely order again!,4.5,Jewelry,Positive,Instagram
+REV00442,The quality is amazing. You can tell it was made with love and skill.,4.9,Crochet,Positive,Amazon
+REV00443,Product was okay but not exactly as shown in images.,1.8,Crochet,Negative,Etsy
+REV00444,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Pottery,Positive,Amazon
+REV00445,The quality is amazing. You can tell it was made with love and skill.,4.5,Bamboo Crafts,Positive,Amazon
+REV00446,The colors are vibrant and the material feels premium.,4.7,Textiles,Positive,Etsy
+REV00447,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Jewelry,Positive,Amazon
+REV00448,Decent craftsmanship. Could use better packaging.,3.8,Crochet,Neutral,Instagram
+REV00449,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Crochet,Positive,Amazon
+REV00450,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Pottery,Positive,Amazon
+REV00451,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Textiles,Positive,Instagram
+REV00452,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Artisan Toys,Positive,WhatsApp
+REV00453,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Paintings,Positive,Amazon
+REV00454,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Wooden Crafts,Positive,Instagram
+REV00455,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Wooden Crafts,Positive,WhatsApp
+REV00456,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Jewelry,Positive,WhatsApp
+REV00457,Decent craftsmanship. Could use better packaging.,4.0,Paintings,Neutral,Etsy
+REV00458,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Wooden Crafts,Positive,WhatsApp
+REV00459,The colors are vibrant and the material feels premium.,4.3,Artisan Toys,Positive,Amazon
+REV00460,"Good product, took a bit longer to arrive but worth the wait.",3.9,Pottery,Neutral,WhatsApp
+REV00461,Decent craftsmanship. Could use better packaging.,3.3,Crochet,Neutral,WhatsApp
+REV00462,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Paintings,Positive,Instagram
+REV00463,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Bamboo Crafts,Positive,Etsy
+REV00464,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Wooden Crafts,Positive,WhatsApp
+REV00465,Decent craftsmanship. Could use better packaging.,3.8,Wooden Crafts,Neutral,WhatsApp
+REV00466,Took too long to ship. Quality was acceptable.,2.8,Pottery,Negative,Instagram
+REV00467,The quality is amazing. You can tell it was made with love and skill.,4.6,Paintings,Positive,WhatsApp
+REV00468,Exceptional craftsmanship. Will definitely order again!,4.8,Paintings,Positive,WhatsApp
+REV00469,Exceptional craftsmanship. Will definitely order again!,4.6,Artisan Toys,Positive,Instagram
+REV00470,The quality is amazing. You can tell it was made with love and skill.,4.8,Paintings,Positive,Instagram
+REV00471,Took too long to ship. Quality was acceptable.,2.7,Wooden Crafts,Negative,Amazon
+REV00472,"Good product, took a bit longer to arrive but worth the wait.",4.0,Crochet,Neutral,Etsy
+REV00473,Overall satisfied. The sizing could have been better described.,3.9,Crochet,Neutral,Instagram
+REV00474,Took too long to ship. Quality was acceptable.,1.7,Jewelry,Negative,Amazon
+REV00475,My order arrived perfectly. The seller communicated well throughout.,4.3,Crochet,Positive,Instagram
+REV00476,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Paintings,Positive,WhatsApp
+REV00477,Such unique pieces you can't find anywhere else. Truly handmade.,4.2,Bamboo Crafts,Positive,Instagram
+REV00478,Decent craftsmanship. Could use better packaging.,3.7,Wooden Crafts,Neutral,Instagram
+REV00479,The quality is amazing. You can tell it was made with love and skill.,4.8,Wooden Crafts,Positive,Etsy
+REV00480,Nice quality for the price. Slightly different shade than photos.,4.2,Textiles,Neutral,Amazon
+REV00481,"Good product, took a bit longer to arrive but worth the wait.",3.2,Crochet,Neutral,WhatsApp
+REV00482,Decent craftsmanship. Could use better packaging.,3.5,Crochet,Neutral,Instagram
+REV00483,"Good product, took a bit longer to arrive but worth the wait.",3.6,Bags,Neutral,Amazon
+REV00484,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Artisan Toys,Positive,Etsy
+REV00485,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Bags,Positive,Amazon
+REV00486,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Wooden Crafts,Positive,Amazon
+REV00487,The quality is amazing. You can tell it was made with love and skill.,4.6,Textiles,Positive,Instagram
+REV00488,My order arrived perfectly. The seller communicated well throughout.,4.2,Bags,Positive,Amazon
+REV00489,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Pottery,Positive,Amazon
+REV00490,The quality is amazing. You can tell it was made with love and skill.,4.2,Pottery,Positive,Instagram
+REV00491,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Bamboo Crafts,Positive,Etsy
+REV00492,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Textiles,Positive,Etsy
+REV00493,Exceptional craftsmanship. Will definitely order again!,4.8,Pottery,Positive,Amazon
+REV00494,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Pottery,Positive,WhatsApp
+REV00495,Exceptional craftsmanship. Will definitely order again!,4.7,Textiles,Positive,Amazon
+REV00496,Took too long to ship. Quality was acceptable.,1.6,Paintings,Negative,Etsy
+REV00497,Exceptional craftsmanship. Will definitely order again!,4.7,Artisan Toys,Positive,WhatsApp
+REV00498,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Crochet,Positive,Etsy
+REV00499,The quality is amazing. You can tell it was made with love and skill.,4.8,Wooden Crafts,Positive,Instagram
+REV00500,The colors are vibrant and the material feels premium.,4.4,Textiles,Positive,Instagram
+REV00501,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Textiles,Positive,Etsy
+REV00502,Decent craftsmanship. Could use better packaging.,3.7,Home Decor,Neutral,WhatsApp
+REV00503,The quality is amazing. You can tell it was made with love and skill.,4.9,Artisan Toys,Positive,Instagram
+REV00504,Took too long to ship. Quality was acceptable.,2.7,Pottery,Negative,Instagram
+REV00505,Overall satisfied. The sizing could have been better described.,3.5,Artisan Toys,Neutral,Instagram
+REV00506,Nice quality for the price. Slightly different shade than photos.,3.9,Pottery,Neutral,Instagram
+REV00507,The colors are vibrant and the material feels premium.,4.4,Home Decor,Positive,Etsy
+REV00508,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Textiles,Positive,Etsy
+REV00509,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Jewelry,Positive,Amazon
+REV00510,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Pottery,Positive,Instagram
+REV00511,Took too long to ship. Quality was acceptable.,2.7,Jewelry,Negative,WhatsApp
+REV00512,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Paintings,Positive,WhatsApp
+REV00513,The quality is amazing. You can tell it was made with love and skill.,4.6,Artisan Toys,Positive,Amazon
+REV00514,My order arrived perfectly. The seller communicated well throughout.,4.7,Home Decor,Positive,WhatsApp
+REV00515,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Wooden Crafts,Positive,Instagram
+REV00516,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Pottery,Positive,Etsy
+REV00517,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Bags,Positive,Amazon
+REV00518,Overall satisfied. The sizing could have been better described.,3.3,Artisan Toys,Neutral,Instagram
+REV00519,Decent craftsmanship. Could use better packaging.,4.0,Paintings,Neutral,Instagram
+REV00520,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Bags,Positive,Amazon
+REV00521,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Wooden Crafts,Positive,Amazon
+REV00522,Took too long to ship. Quality was acceptable.,2.8,Textiles,Negative,Etsy
+REV00523,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Bags,Positive,Amazon
+REV00524,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Pottery,Positive,Amazon
+REV00525,My order arrived perfectly. The seller communicated well throughout.,4.7,Jewelry,Positive,Amazon
+REV00526,My order arrived perfectly. The seller communicated well throughout.,4.6,Home Decor,Positive,WhatsApp
+REV00527,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Textiles,Positive,WhatsApp
+REV00528,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Paintings,Positive,Amazon
+REV00529,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Bags,Positive,Instagram
+REV00530,The quality is amazing. You can tell it was made with love and skill.,5.0,Bamboo Crafts,Positive,Instagram
+REV00531,Took too long to ship. Quality was acceptable.,1.6,Artisan Toys,Negative,Etsy
+REV00532,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Home Decor,Positive,Amazon
+REV00533,My order arrived perfectly. The seller communicated well throughout.,4.3,Jewelry,Positive,Amazon
+REV00534,Took too long to ship. Quality was acceptable.,2.8,Artisan Toys,Negative,WhatsApp
+REV00535,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Crochet,Positive,WhatsApp
+REV00536,Product was okay but not exactly as shown in images.,1.6,Home Decor,Negative,Etsy
+REV00537,My order arrived perfectly. The seller communicated well throughout.,4.4,Bamboo Crafts,Positive,Instagram
+REV00538,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Bamboo Crafts,Positive,WhatsApp
+REV00539,Overall satisfied. The sizing could have been better described.,3.1,Pottery,Neutral,Amazon
+REV00540,Product was okay but not exactly as shown in images.,3.0,Artisan Toys,Negative,Etsy
+REV00541,My order arrived perfectly. The seller communicated well throughout.,4.3,Crochet,Positive,Amazon
+REV00542,The quality is amazing. You can tell it was made with love and skill.,4.3,Jewelry,Positive,Etsy
+REV00543,The quality is amazing. You can tell it was made with love and skill.,4.5,Crochet,Positive,Amazon
+REV00544,The colors are vibrant and the material feels premium.,5.0,Jewelry,Positive,Instagram
+REV00545,The quality is amazing. You can tell it was made with love and skill.,4.7,Jewelry,Positive,WhatsApp
+REV00546,Exceptional craftsmanship. Will definitely order again!,4.7,Artisan Toys,Positive,Etsy
+REV00547,Exceptional craftsmanship. Will definitely order again!,4.4,Pottery,Positive,Etsy
+REV00548,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Wooden Crafts,Positive,Etsy
+REV00549,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Jewelry,Positive,Instagram
+REV00550,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Pottery,Positive,Amazon
+REV00551,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Home Decor,Positive,Amazon
+REV00552,Decent craftsmanship. Could use better packaging.,3.2,Crochet,Neutral,WhatsApp
+REV00553,"Good product, took a bit longer to arrive but worth the wait.",4.1,Paintings,Neutral,Amazon
+REV00554,Product was okay but not exactly as shown in images.,1.7,Crochet,Negative,WhatsApp
+REV00555,The colors are vibrant and the material feels premium.,4.8,Wooden Crafts,Positive,Instagram
+REV00556,The colors are vibrant and the material feels premium.,5.0,Jewelry,Positive,Amazon
+REV00557,Overall satisfied. The sizing could have been better described.,4.0,Textiles,Neutral,Etsy
+REV00558,The colors are vibrant and the material feels premium.,4.4,Wooden Crafts,Positive,Amazon
+REV00559,Product was okay but not exactly as shown in images.,2.0,Crochet,Negative,Etsy
+REV00560,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Bamboo Crafts,Positive,Instagram
+REV00561,The quality is amazing. You can tell it was made with love and skill.,4.9,Artisan Toys,Positive,Instagram
+REV00562,"Good product, took a bit longer to arrive but worth the wait.",3.6,Bags,Neutral,Etsy
+REV00563,"Good product, took a bit longer to arrive but worth the wait.",3.1,Crochet,Neutral,Etsy
+REV00564,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Artisan Toys,Positive,WhatsApp
+REV00565,My order arrived perfectly. The seller communicated well throughout.,5.0,Textiles,Positive,Etsy
+REV00566,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Crochet,Positive,Amazon
+REV00567,Exceptional craftsmanship. Will definitely order again!,4.6,Jewelry,Positive,Amazon
+REV00568,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Textiles,Positive,Etsy
+REV00569,The quality is amazing. You can tell it was made with love and skill.,4.6,Bags,Positive,Amazon
+REV00570,The colors are vibrant and the material feels premium.,4.7,Home Decor,Positive,WhatsApp
+REV00571,My order arrived perfectly. The seller communicated well throughout.,4.8,Paintings,Positive,Amazon
+REV00572,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Wooden Crafts,Positive,Amazon
+REV00573,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Bags,Positive,WhatsApp
+REV00574,Overall satisfied. The sizing could have been better described.,3.3,Crochet,Neutral,Etsy
+REV00575,My order arrived perfectly. The seller communicated well throughout.,4.4,Paintings,Positive,Instagram
+REV00576,The quality is amazing. You can tell it was made with love and skill.,4.7,Pottery,Positive,Etsy
+REV00577,Nice quality for the price. Slightly different shade than photos.,3.2,Jewelry,Neutral,Instagram
+REV00578,Overall satisfied. The sizing could have been better described.,3.7,Pottery,Neutral,Etsy
+REV00579,My order arrived perfectly. The seller communicated well throughout.,4.6,Bags,Positive,WhatsApp
+REV00580,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Bamboo Crafts,Positive,Etsy
+REV00581,Decent craftsmanship. Could use better packaging.,3.0,Artisan Toys,Neutral,Amazon
+REV00582,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Pottery,Positive,Instagram
+REV00583,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Textiles,Positive,WhatsApp
+REV00584,The colors are vibrant and the material feels premium.,4.3,Crochet,Positive,Instagram
+REV00585,The colors are vibrant and the material feels premium.,4.8,Crochet,Positive,WhatsApp
+REV00586,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Paintings,Positive,WhatsApp
+REV00587,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Pottery,Positive,WhatsApp
+REV00588,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Jewelry,Positive,WhatsApp
+REV00589,My order arrived perfectly. The seller communicated well throughout.,4.3,Paintings,Positive,Amazon
+REV00590,The quality is amazing. You can tell it was made with love and skill.,4.8,Jewelry,Positive,Amazon
+REV00591,The quality is amazing. You can tell it was made with love and skill.,4.3,Paintings,Positive,Etsy
+REV00592,The quality is amazing. You can tell it was made with love and skill.,4.4,Wooden Crafts,Positive,Amazon
+REV00593,My order arrived perfectly. The seller communicated well throughout.,4.8,Bamboo Crafts,Positive,Instagram
+REV00594,The colors are vibrant and the material feels premium.,4.9,Paintings,Positive,Amazon
+REV00595,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Jewelry,Positive,Amazon
+REV00596,Exceptional craftsmanship. Will definitely order again!,4.8,Paintings,Positive,Amazon
+REV00597,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Jewelry,Positive,Amazon
+REV00598,Decent craftsmanship. Could use better packaging.,3.2,Crochet,Neutral,Amazon
+REV00599,My order arrived perfectly. The seller communicated well throughout.,4.4,Jewelry,Positive,WhatsApp
+REV00600,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Wooden Crafts,Positive,Instagram
+REV00601,The quality is amazing. You can tell it was made with love and skill.,4.6,Home Decor,Positive,Amazon
+REV00602,My order arrived perfectly. The seller communicated well throughout.,4.5,Crochet,Positive,Instagram
+REV00603,Decent craftsmanship. Could use better packaging.,3.5,Jewelry,Neutral,Amazon
+REV00604,The quality is amazing. You can tell it was made with love and skill.,4.3,Jewelry,Positive,Amazon
+REV00605,Overall satisfied. The sizing could have been better described.,3.2,Bags,Neutral,Amazon
+REV00606,My order arrived perfectly. The seller communicated well throughout.,4.5,Artisan Toys,Positive,Amazon
+REV00607,The quality is amazing. You can tell it was made with love and skill.,4.6,Paintings,Positive,WhatsApp
+REV00608,The quality is amazing. You can tell it was made with love and skill.,4.4,Bamboo Crafts,Positive,Amazon
+REV00609,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Home Decor,Positive,Etsy
+REV00610,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Paintings,Positive,WhatsApp
+REV00611,My order arrived perfectly. The seller communicated well throughout.,4.8,Wooden Crafts,Positive,Instagram
+REV00612,Exceptional craftsmanship. Will definitely order again!,4.4,Artisan Toys,Positive,Etsy
+REV00613,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Bags,Positive,Instagram
+REV00614,The colors are vibrant and the material feels premium.,4.5,Paintings,Positive,Amazon
+REV00615,"Good product, took a bit longer to arrive but worth the wait.",3.7,Wooden Crafts,Neutral,WhatsApp
+REV00616,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Bamboo Crafts,Positive,WhatsApp
+REV00617,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Bags,Positive,WhatsApp
+REV00618,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Bamboo Crafts,Positive,Etsy
+REV00619,Exceptional craftsmanship. Will definitely order again!,4.2,Paintings,Positive,Amazon
+REV00620,The quality is amazing. You can tell it was made with love and skill.,4.9,Paintings,Positive,Etsy
+REV00621,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Bags,Positive,Etsy
+REV00622,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Jewelry,Positive,Etsy
+REV00623,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Jewelry,Positive,Instagram
+REV00624,The colors are vibrant and the material feels premium.,4.8,Artisan Toys,Positive,Amazon
+REV00625,The colors are vibrant and the material feels premium.,5.0,Artisan Toys,Positive,WhatsApp
+REV00626,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Bamboo Crafts,Positive,Etsy
+REV00627,My order arrived perfectly. The seller communicated well throughout.,4.3,Artisan Toys,Positive,Instagram
+REV00628,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Textiles,Positive,Amazon
+REV00629,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Wooden Crafts,Positive,Amazon
+REV00630,Exceptional craftsmanship. Will definitely order again!,4.3,Crochet,Positive,Etsy
+REV00631,Exceptional craftsmanship. Will definitely order again!,4.3,Textiles,Positive,WhatsApp
+REV00632,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Jewelry,Positive,Instagram
+REV00633,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Bags,Positive,Etsy
+REV00634,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Paintings,Positive,WhatsApp
+REV00635,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Home Decor,Positive,Instagram
+REV00636,The quality is amazing. You can tell it was made with love and skill.,4.7,Crochet,Positive,Etsy
+REV00637,Exceptional craftsmanship. Will definitely order again!,4.7,Paintings,Positive,Instagram
+REV00638,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Pottery,Positive,Instagram
+REV00639,The quality is amazing. You can tell it was made with love and skill.,4.5,Jewelry,Positive,WhatsApp
+REV00640,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Home Decor,Positive,Instagram
+REV00641,"Good product, took a bit longer to arrive but worth the wait.",4.1,Home Decor,Neutral,Amazon
+REV00642,Exceptional craftsmanship. Will definitely order again!,5.0,Home Decor,Positive,Amazon
+REV00643,Overall satisfied. The sizing could have been better described.,3.4,Pottery,Neutral,Instagram
+REV00644,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Jewelry,Positive,Etsy
+REV00645,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Bamboo Crafts,Positive,WhatsApp
+REV00646,Took too long to ship. Quality was acceptable.,1.6,Wooden Crafts,Negative,WhatsApp
+REV00647,Exceptional craftsmanship. Will definitely order again!,4.4,Jewelry,Positive,WhatsApp
+REV00648,The quality is amazing. You can tell it was made with love and skill.,4.4,Pottery,Positive,Amazon
+REV00649,"Good product, took a bit longer to arrive but worth the wait.",3.1,Jewelry,Neutral,Amazon
+REV00650,The colors are vibrant and the material feels premium.,4.4,Bags,Positive,Etsy
+REV00651,Took too long to ship. Quality was acceptable.,2.2,Bamboo Crafts,Negative,WhatsApp
+REV00652,Overall satisfied. The sizing could have been better described.,3.6,Textiles,Neutral,Etsy
+REV00653,My order arrived perfectly. The seller communicated well throughout.,4.9,Home Decor,Positive,Etsy
+REV00654,Exceptional craftsmanship. Will definitely order again!,4.2,Bags,Positive,WhatsApp
+REV00655,My order arrived perfectly. The seller communicated well throughout.,4.3,Jewelry,Positive,Instagram
+REV00656,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Paintings,Positive,Amazon
+REV00657,The quality is amazing. You can tell it was made with love and skill.,4.8,Paintings,Positive,Amazon
+REV00658,The quality is amazing. You can tell it was made with love and skill.,4.9,Wooden Crafts,Positive,Etsy
+REV00659,Exceptional craftsmanship. Will definitely order again!,4.3,Textiles,Positive,Etsy
+REV00660,The colors are vibrant and the material feels premium.,4.7,Bags,Positive,WhatsApp
+REV00661,The colors are vibrant and the material feels premium.,4.4,Jewelry,Positive,Instagram
+REV00662,The quality is amazing. You can tell it was made with love and skill.,4.7,Artisan Toys,Positive,Etsy
+REV00663,Nice quality for the price. Slightly different shade than photos.,4.0,Bags,Neutral,Etsy
+REV00664,Exceptional craftsmanship. Will definitely order again!,4.9,Jewelry,Positive,Amazon
+REV00665,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Bamboo Crafts,Positive,Amazon
+REV00666,Product was okay but not exactly as shown in images.,2.3,Home Decor,Negative,WhatsApp
+REV00667,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Bags,Positive,Amazon
+REV00668,My order arrived perfectly. The seller communicated well throughout.,4.9,Wooden Crafts,Positive,Instagram
+REV00669,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Home Decor,Positive,WhatsApp
+REV00670,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Textiles,Positive,Instagram
+REV00671,Such unique pieces you can't find anywhere else. Truly handmade.,4.2,Crochet,Positive,Instagram
+REV00672,Exceptional craftsmanship. Will definitely order again!,4.6,Pottery,Positive,WhatsApp
+REV00673,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Paintings,Positive,Amazon
+REV00674,Overall satisfied. The sizing could have been better described.,4.2,Crochet,Neutral,Amazon
+REV00675,My order arrived perfectly. The seller communicated well throughout.,4.5,Paintings,Positive,Amazon
+REV00676,The colors are vibrant and the material feels premium.,4.8,Jewelry,Positive,Amazon
+REV00677,The quality is amazing. You can tell it was made with love and skill.,4.3,Bamboo Crafts,Positive,Instagram
+REV00678,My order arrived perfectly. The seller communicated well throughout.,4.2,Bags,Positive,Amazon
+REV00679,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Wooden Crafts,Positive,Amazon
+REV00680,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Paintings,Positive,Etsy
+REV00681,The colors are vibrant and the material feels premium.,4.8,Paintings,Positive,Instagram
+REV00682,The colors are vibrant and the material feels premium.,4.3,Home Decor,Positive,Amazon
+REV00683,Exceptional craftsmanship. Will definitely order again!,4.8,Jewelry,Positive,WhatsApp
+REV00684,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Pottery,Positive,Etsy
+REV00685,The colors are vibrant and the material feels premium.,4.4,Crochet,Positive,Etsy
+REV00686,Nice quality for the price. Slightly different shade than photos.,4.1,Jewelry,Neutral,WhatsApp
+REV00687,Exceptional craftsmanship. Will definitely order again!,4.7,Artisan Toys,Positive,Etsy
+REV00688,The quality is amazing. You can tell it was made with love and skill.,4.5,Home Decor,Positive,WhatsApp
+REV00689,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Bags,Positive,Etsy
+REV00690,"Good product, took a bit longer to arrive but worth the wait.",3.4,Bamboo Crafts,Neutral,Etsy
+REV00691,Nice quality for the price. Slightly different shade than photos.,3.1,Bamboo Crafts,Neutral,WhatsApp
+REV00692,Exceptional craftsmanship. Will definitely order again!,4.6,Paintings,Positive,Instagram
+REV00693,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Home Decor,Positive,Etsy
+REV00694,Overall satisfied. The sizing could have been better described.,3.3,Pottery,Neutral,Etsy
+REV00695,The colors are vibrant and the material feels premium.,4.4,Pottery,Positive,WhatsApp
+REV00696,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Crochet,Positive,Instagram
+REV00697,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Jewelry,Positive,Etsy
+REV00698,The quality is amazing. You can tell it was made with love and skill.,4.3,Paintings,Positive,Instagram
+REV00699,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Bags,Positive,Instagram
+REV00700,Took too long to ship. Quality was acceptable.,1.9,Crochet,Negative,Amazon
+REV00701,Exceptional craftsmanship. Will definitely order again!,4.9,Paintings,Positive,Amazon
+REV00702,Overall satisfied. The sizing could have been better described.,3.9,Wooden Crafts,Neutral,Amazon
+REV00703,Decent craftsmanship. Could use better packaging.,4.1,Artisan Toys,Neutral,Instagram
+REV00704,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Wooden Crafts,Positive,Amazon
+REV00705,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Bamboo Crafts,Positive,Amazon
+REV00706,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Jewelry,Positive,Amazon
+REV00707,The colors are vibrant and the material feels premium.,4.7,Bags,Positive,Etsy
+REV00708,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Pottery,Positive,WhatsApp
+REV00709,The colors are vibrant and the material feels premium.,4.3,Jewelry,Positive,Amazon
+REV00710,Took too long to ship. Quality was acceptable.,3.0,Paintings,Negative,WhatsApp
+REV00711,"Good product, took a bit longer to arrive but worth the wait.",3.2,Bamboo Crafts,Neutral,WhatsApp
+REV00712,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Pottery,Positive,Amazon
+REV00713,Nice quality for the price. Slightly different shade than photos.,4.2,Bamboo Crafts,Neutral,WhatsApp
+REV00714,Product was okay but not exactly as shown in images.,2.9,Bags,Negative,Instagram
+REV00715,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Jewelry,Positive,Instagram
+REV00716,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Textiles,Positive,Etsy
+REV00717,The quality is amazing. You can tell it was made with love and skill.,4.7,Textiles,Positive,Instagram
+REV00718,My order arrived perfectly. The seller communicated well throughout.,4.4,Wooden Crafts,Positive,Instagram
+REV00719,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Bags,Positive,Amazon
+REV00720,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Artisan Toys,Positive,Etsy
+REV00721,Decent craftsmanship. Could use better packaging.,3.5,Artisan Toys,Neutral,WhatsApp
+REV00722,My order arrived perfectly. The seller communicated well throughout.,4.5,Paintings,Positive,Instagram
+REV00723,Nice quality for the price. Slightly different shade than photos.,3.1,Wooden Crafts,Neutral,Instagram
+REV00724,The colors are vibrant and the material feels premium.,4.7,Crochet,Positive,Instagram
+REV00725,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Paintings,Positive,Instagram
+REV00726,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Crochet,Positive,Etsy
+REV00727,Decent craftsmanship. Could use better packaging.,4.0,Bamboo Crafts,Neutral,Amazon
+REV00728,My order arrived perfectly. The seller communicated well throughout.,4.6,Jewelry,Positive,Etsy
+REV00729,Nice quality for the price. Slightly different shade than photos.,3.4,Artisan Toys,Neutral,WhatsApp
+REV00730,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Paintings,Positive,WhatsApp
+REV00731,Decent craftsmanship. Could use better packaging.,3.4,Bamboo Crafts,Neutral,Instagram
+REV00732,"Good product, took a bit longer to arrive but worth the wait.",3.3,Crochet,Neutral,WhatsApp
+REV00733,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Bags,Positive,Amazon
+REV00734,The colors are vibrant and the material feels premium.,4.4,Bamboo Crafts,Positive,Instagram
+REV00735,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Crochet,Positive,Etsy
+REV00736,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Wooden Crafts,Positive,Instagram
+REV00737,Decent craftsmanship. Could use better packaging.,3.6,Bamboo Crafts,Neutral,WhatsApp
+REV00738,Exceptional craftsmanship. Will definitely order again!,4.9,Textiles,Positive,Etsy
+REV00739,The quality is amazing. You can tell it was made with love and skill.,4.7,Paintings,Positive,Etsy
+REV00740,The quality is amazing. You can tell it was made with love and skill.,4.2,Wooden Crafts,Positive,Instagram
+REV00741,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Bamboo Crafts,Positive,Etsy
+REV00742,Overall satisfied. The sizing could have been better described.,3.1,Pottery,Neutral,WhatsApp
+REV00743,The colors are vibrant and the material feels premium.,4.9,Jewelry,Positive,Instagram
+REV00744,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Textiles,Positive,Etsy
+REV00745,Exceptional craftsmanship. Will definitely order again!,4.3,Pottery,Positive,Amazon
+REV00746,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Jewelry,Positive,WhatsApp
+REV00747,The colors are vibrant and the material feels premium.,4.2,Crochet,Positive,Instagram
+REV00748,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Bamboo Crafts,Positive,WhatsApp
+REV00749,The colors are vibrant and the material feels premium.,4.8,Jewelry,Positive,Amazon
+REV00750,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Wooden Crafts,Positive,Amazon
+REV00751,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Paintings,Positive,Etsy
+REV00752,My order arrived perfectly. The seller communicated well throughout.,4.7,Textiles,Positive,Instagram
+REV00753,The quality is amazing. You can tell it was made with love and skill.,4.5,Artisan Toys,Positive,Etsy
+REV00754,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Bags,Positive,Etsy
+REV00755,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Jewelry,Positive,Amazon
+REV00756,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Pottery,Positive,Etsy
+REV00757,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Wooden Crafts,Positive,Etsy
+REV00758,"Good product, took a bit longer to arrive but worth the wait.",3.6,Wooden Crafts,Neutral,WhatsApp
+REV00759,Nice quality for the price. Slightly different shade than photos.,3.1,Paintings,Neutral,Instagram
+REV00760,Decent craftsmanship. Could use better packaging.,3.5,Crochet,Neutral,Instagram
+REV00761,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Crochet,Positive,Etsy
+REV00762,The colors are vibrant and the material feels premium.,4.5,Wooden Crafts,Positive,Instagram
+REV00763,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Crochet,Positive,WhatsApp
+REV00764,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Paintings,Positive,WhatsApp
+REV00765,Exceptional craftsmanship. Will definitely order again!,4.3,Bags,Positive,Instagram
+REV00766,"Good product, took a bit longer to arrive but worth the wait.",3.5,Textiles,Neutral,Instagram
+REV00767,The colors are vibrant and the material feels premium.,4.5,Jewelry,Positive,Instagram
+REV00768,Nice quality for the price. Slightly different shade than photos.,4.1,Jewelry,Neutral,Etsy
+REV00769,The colors are vibrant and the material feels premium.,4.4,Home Decor,Positive,Amazon
+REV00770,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Jewelry,Positive,Etsy
+REV00771,Decent craftsmanship. Could use better packaging.,3.0,Home Decor,Neutral,Amazon
+REV00772,The quality is amazing. You can tell it was made with love and skill.,4.9,Paintings,Positive,WhatsApp
+REV00773,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Textiles,Positive,Etsy
+REV00774,The colors are vibrant and the material feels premium.,4.9,Paintings,Positive,Amazon
+REV00775,Exceptional craftsmanship. Will definitely order again!,5.0,Wooden Crafts,Positive,Amazon
+REV00776,Exceptional craftsmanship. Will definitely order again!,4.8,Artisan Toys,Positive,WhatsApp
+REV00777,My order arrived perfectly. The seller communicated well throughout.,4.5,Home Decor,Positive,WhatsApp
+REV00778,My order arrived perfectly. The seller communicated well throughout.,4.3,Artisan Toys,Positive,Instagram
+REV00779,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Wooden Crafts,Positive,Etsy
+REV00780,Decent craftsmanship. Could use better packaging.,3.8,Wooden Crafts,Neutral,Instagram
+REV00781,Nice quality for the price. Slightly different shade than photos.,3.4,Paintings,Neutral,Etsy
+REV00782,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Bamboo Crafts,Positive,Etsy
+REV00783,"Good product, took a bit longer to arrive but worth the wait.",3.9,Bamboo Crafts,Neutral,Instagram
+REV00784,The quality is amazing. You can tell it was made with love and skill.,4.7,Home Decor,Positive,WhatsApp
+REV00785,Nice quality for the price. Slightly different shade than photos.,3.7,Textiles,Neutral,Instagram
+REV00786,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Bamboo Crafts,Positive,Etsy
+REV00787,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Textiles,Positive,Etsy
+REV00788,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Wooden Crafts,Positive,WhatsApp
+REV00789,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Bags,Positive,Etsy
+REV00790,The colors are vibrant and the material feels premium.,4.7,Bamboo Crafts,Positive,Amazon
+REV00791,The colors are vibrant and the material feels premium.,4.6,Crochet,Positive,Amazon
+REV00792,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Bags,Positive,WhatsApp
+REV00793,Exceptional craftsmanship. Will definitely order again!,4.9,Home Decor,Positive,Amazon
+REV00794,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Bags,Positive,Etsy
+REV00795,"Good product, took a bit longer to arrive but worth the wait.",4.0,Crochet,Neutral,Etsy
+REV00796,Decent craftsmanship. Could use better packaging.,3.7,Wooden Crafts,Neutral,Etsy
+REV00797,The colors are vibrant and the material feels premium.,4.4,Artisan Toys,Positive,Instagram
+REV00798,My order arrived perfectly. The seller communicated well throughout.,4.7,Wooden Crafts,Positive,Instagram
+REV00799,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Textiles,Positive,Amazon
+REV00800,My order arrived perfectly. The seller communicated well throughout.,4.6,Textiles,Positive,Instagram
+REV00801,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Jewelry,Positive,Amazon
+REV00802,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Bamboo Crafts,Positive,Instagram
+REV00803,Exceptional craftsmanship. Will definitely order again!,4.2,Home Decor,Positive,WhatsApp
+REV00804,The quality is amazing. You can tell it was made with love and skill.,4.3,Pottery,Positive,Etsy
+REV00805,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Jewelry,Positive,Amazon
+REV00806,The colors are vibrant and the material feels premium.,4.8,Home Decor,Positive,Amazon
+REV00807,The colors are vibrant and the material feels premium.,4.9,Wooden Crafts,Positive,Amazon
+REV00808,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Home Decor,Positive,Instagram
+REV00809,Overall satisfied. The sizing could have been better described.,3.9,Jewelry,Neutral,Etsy
+REV00810,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Jewelry,Positive,WhatsApp
+REV00811,Overall satisfied. The sizing could have been better described.,3.8,Textiles,Neutral,Amazon
+REV00812,Exceptional craftsmanship. Will definitely order again!,4.5,Pottery,Positive,Etsy
+REV00813,My order arrived perfectly. The seller communicated well throughout.,5.0,Artisan Toys,Positive,WhatsApp
+REV00814,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Home Decor,Positive,Etsy
+REV00815,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Textiles,Positive,Amazon
+REV00816,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Home Decor,Positive,Instagram
+REV00817,The colors are vibrant and the material feels premium.,4.3,Textiles,Positive,Etsy
+REV00818,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Jewelry,Positive,Etsy
+REV00819,The quality is amazing. You can tell it was made with love and skill.,4.8,Bamboo Crafts,Positive,Etsy
+REV00820,Nice quality for the price. Slightly different shade than photos.,3.1,Wooden Crafts,Neutral,WhatsApp
+REV00821,Nice quality for the price. Slightly different shade than photos.,4.1,Bags,Neutral,Etsy
+REV00822,Decent craftsmanship. Could use better packaging.,4.1,Wooden Crafts,Neutral,Amazon
+REV00823,My order arrived perfectly. The seller communicated well throughout.,4.3,Pottery,Positive,Amazon
+REV00824,The quality is amazing. You can tell it was made with love and skill.,4.2,Pottery,Positive,WhatsApp
+REV00825,Decent craftsmanship. Could use better packaging.,3.9,Textiles,Neutral,WhatsApp
+REV00826,Nice quality for the price. Slightly different shade than photos.,3.6,Wooden Crafts,Neutral,Etsy
+REV00827,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Pottery,Positive,WhatsApp
+REV00828,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Jewelry,Positive,Instagram
+REV00829,"Good product, took a bit longer to arrive but worth the wait.",3.5,Pottery,Neutral,Amazon
+REV00830,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Home Decor,Positive,Etsy
+REV00831,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Crochet,Positive,Etsy
+REV00832,Exceptional craftsmanship. Will definitely order again!,4.9,Wooden Crafts,Positive,Instagram
+REV00833,Took too long to ship. Quality was acceptable.,2.6,Crochet,Negative,Instagram
+REV00834,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Pottery,Positive,Amazon
+REV00835,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Paintings,Positive,WhatsApp
+REV00836,The colors are vibrant and the material feels premium.,4.3,Bags,Positive,Instagram
+REV00837,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Jewelry,Positive,Amazon
+REV00838,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Crochet,Positive,Etsy
+REV00839,The colors are vibrant and the material feels premium.,4.8,Wooden Crafts,Positive,Etsy
+REV00840,Decent craftsmanship. Could use better packaging.,3.6,Pottery,Neutral,WhatsApp
+REV00841,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Textiles,Positive,Amazon
+REV00842,Exceptional craftsmanship. Will definitely order again!,4.9,Pottery,Positive,WhatsApp
+REV00843,Exceptional craftsmanship. Will definitely order again!,4.5,Artisan Toys,Positive,WhatsApp
+REV00844,My order arrived perfectly. The seller communicated well throughout.,4.3,Bags,Positive,Etsy
+REV00845,The colors are vibrant and the material feels premium.,4.7,Home Decor,Positive,Etsy
+REV00846,Decent craftsmanship. Could use better packaging.,3.0,Paintings,Neutral,Instagram
+REV00847,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Bamboo Crafts,Positive,Instagram
+REV00848,My order arrived perfectly. The seller communicated well throughout.,4.6,Paintings,Positive,Amazon
+REV00849,The colors are vibrant and the material feels premium.,4.3,Bags,Positive,WhatsApp
+REV00850,Took too long to ship. Quality was acceptable.,2.0,Bags,Negative,Etsy
+REV00851,Product was okay but not exactly as shown in images.,2.5,Jewelry,Negative,Instagram
+REV00852,The quality is amazing. You can tell it was made with love and skill.,4.8,Bamboo Crafts,Positive,WhatsApp
+REV00853,Decent craftsmanship. Could use better packaging.,3.7,Bags,Neutral,Instagram
+REV00854,The quality is amazing. You can tell it was made with love and skill.,5.0,Bags,Positive,Etsy
+REV00855,Exceptional craftsmanship. Will definitely order again!,5.0,Pottery,Positive,WhatsApp
+REV00856,My order arrived perfectly. The seller communicated well throughout.,4.3,Jewelry,Positive,Amazon
+REV00857,The quality is amazing. You can tell it was made with love and skill.,4.8,Pottery,Positive,Instagram
+REV00858,Exceptional craftsmanship. Will definitely order again!,4.9,Artisan Toys,Positive,Etsy
+REV00859,The colors are vibrant and the material feels premium.,4.4,Home Decor,Positive,Etsy
+REV00860,My order arrived perfectly. The seller communicated well throughout.,4.8,Paintings,Positive,WhatsApp
+REV00861,"Good product, took a bit longer to arrive but worth the wait.",3.5,Jewelry,Neutral,WhatsApp
+REV00862,My order arrived perfectly. The seller communicated well throughout.,4.9,Pottery,Positive,Etsy
+REV00863,The quality is amazing. You can tell it was made with love and skill.,4.5,Bamboo Crafts,Positive,Etsy
+REV00864,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Pottery,Positive,Etsy
+REV00865,Product was okay but not exactly as shown in images.,2.7,Pottery,Negative,WhatsApp
+REV00866,Supporting local artisans through KalaasetuAI has been so rewarding.,5.0,Bags,Positive,Etsy
+REV00867,The colors are vibrant and the material feels premium.,4.2,Wooden Crafts,Positive,Instagram
+REV00868,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Pottery,Positive,Instagram
+REV00869,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Jewelry,Positive,Etsy
+REV00870,The colors are vibrant and the material feels premium.,4.7,Wooden Crafts,Positive,Instagram
+REV00871,My order arrived perfectly. The seller communicated well throughout.,4.2,Pottery,Positive,Instagram
+REV00872,My order arrived perfectly. The seller communicated well throughout.,4.4,Bamboo Crafts,Positive,Amazon
+REV00873,"Good product, took a bit longer to arrive but worth the wait.",3.8,Jewelry,Neutral,WhatsApp
+REV00874,The colors are vibrant and the material feels premium.,4.5,Crochet,Positive,Etsy
+REV00875,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Bamboo Crafts,Positive,Etsy
+REV00876,The quality is amazing. You can tell it was made with love and skill.,4.4,Bamboo Crafts,Positive,WhatsApp
+REV00877,The quality is amazing. You can tell it was made with love and skill.,4.7,Paintings,Positive,Instagram
+REV00878,Decent craftsmanship. Could use better packaging.,4.1,Artisan Toys,Neutral,WhatsApp
+REV00879,My order arrived perfectly. The seller communicated well throughout.,5.0,Textiles,Positive,Etsy
+REV00880,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Home Decor,Positive,Amazon
+REV00881,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Artisan Toys,Positive,Instagram
+REV00882,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Bags,Positive,Instagram
+REV00883,Exceptional craftsmanship. Will definitely order again!,4.8,Home Decor,Positive,Amazon
+REV00884,The colors are vibrant and the material feels premium.,4.2,Home Decor,Positive,Amazon
+REV00885,Overall satisfied. The sizing could have been better described.,3.1,Jewelry,Neutral,Amazon
+REV00886,Product was okay but not exactly as shown in images.,2.5,Jewelry,Negative,Amazon
+REV00887,Decent craftsmanship. Could use better packaging.,4.2,Wooden Crafts,Neutral,Amazon
+REV00888,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Paintings,Positive,Amazon
+REV00889,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Artisan Toys,Positive,Etsy
+REV00890,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Crochet,Positive,Instagram
+REV00891,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Pottery,Positive,Instagram
+REV00892,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Crochet,Positive,Instagram
+REV00893,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Crochet,Positive,Instagram
+REV00894,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Textiles,Positive,Amazon
+REV00895,Supporting local artisans through KalaasetuAI has been so rewarding.,5.0,Home Decor,Positive,Amazon
+REV00896,Product was okay but not exactly as shown in images.,2.3,Home Decor,Negative,Instagram
+REV00897,The colors are vibrant and the material feels premium.,4.2,Wooden Crafts,Positive,Amazon
+REV00898,The colors are vibrant and the material feels premium.,4.7,Bags,Positive,Instagram
+REV00899,My order arrived perfectly. The seller communicated well throughout.,4.4,Artisan Toys,Positive,Etsy
+REV00900,The quality is amazing. You can tell it was made with love and skill.,4.4,Wooden Crafts,Positive,Etsy
+REV00901,Nice quality for the price. Slightly different shade than photos.,3.8,Paintings,Neutral,Etsy
+REV00902,My order arrived perfectly. The seller communicated well throughout.,4.6,Textiles,Positive,Amazon
+REV00903,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Pottery,Positive,Amazon
+REV00904,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Wooden Crafts,Positive,Amazon
+REV00905,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Artisan Toys,Positive,WhatsApp
+REV00906,Decent craftsmanship. Could use better packaging.,3.9,Bags,Neutral,WhatsApp
+REV00907,My order arrived perfectly. The seller communicated well throughout.,4.7,Pottery,Positive,Instagram
+REV00908,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Bamboo Crafts,Positive,Amazon
+REV00909,The colors are vibrant and the material feels premium.,4.9,Textiles,Positive,Amazon
+REV00910,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Paintings,Positive,Amazon
+REV00911,The quality is amazing. You can tell it was made with love and skill.,4.4,Wooden Crafts,Positive,Amazon
+REV00912,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Jewelry,Positive,Instagram
+REV00913,Took too long to ship. Quality was acceptable.,2.6,Bamboo Crafts,Negative,WhatsApp
+REV00914,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Textiles,Positive,WhatsApp
+REV00915,My order arrived perfectly. The seller communicated well throughout.,4.3,Wooden Crafts,Positive,Etsy
+REV00916,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Bags,Positive,Etsy
+REV00917,Exceptional craftsmanship. Will definitely order again!,4.7,Home Decor,Positive,Amazon
+REV00918,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Jewelry,Positive,Amazon
+REV00919,Took too long to ship. Quality was acceptable.,2.2,Crochet,Negative,Amazon
+REV00920,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Paintings,Positive,Amazon
+REV00921,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Wooden Crafts,Positive,Instagram
+REV00922,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Bags,Positive,Amazon
+REV00923,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Crochet,Positive,Etsy
+REV00924,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Textiles,Positive,Amazon
+REV00925,Overall satisfied. The sizing could have been better described.,3.5,Artisan Toys,Neutral,WhatsApp
+REV00926,The quality is amazing. You can tell it was made with love and skill.,4.2,Pottery,Positive,Instagram
+REV00927,Exceptional craftsmanship. Will definitely order again!,4.3,Textiles,Positive,WhatsApp
+REV00928,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Jewelry,Positive,Etsy
+REV00929,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Paintings,Positive,Instagram
+REV00930,The colors are vibrant and the material feels premium.,4.9,Bags,Positive,Amazon
+REV00931,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Crochet,Positive,Instagram
+REV00932,The quality is amazing. You can tell it was made with love and skill.,4.6,Jewelry,Positive,Etsy
+REV00933,Exceptional craftsmanship. Will definitely order again!,4.9,Jewelry,Positive,Etsy
+REV00934,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Bamboo Crafts,Positive,WhatsApp
+REV00935,My order arrived perfectly. The seller communicated well throughout.,4.9,Textiles,Positive,WhatsApp
+REV00936,My order arrived perfectly. The seller communicated well throughout.,5.0,Crochet,Positive,WhatsApp
+REV00937,Such unique pieces you can't find anywhere else. Truly handmade.,4.2,Paintings,Positive,Instagram
+REV00938,The quality is amazing. You can tell it was made with love and skill.,4.8,Crochet,Positive,Etsy
+REV00939,Exceptional craftsmanship. Will definitely order again!,4.2,Bamboo Crafts,Positive,Amazon
+REV00940,"Good product, took a bit longer to arrive but worth the wait.",3.6,Bamboo Crafts,Neutral,WhatsApp
+REV00941,Exceptional craftsmanship. Will definitely order again!,4.7,Paintings,Positive,WhatsApp
+REV00942,The colors are vibrant and the material feels premium.,4.9,Bags,Positive,Amazon
+REV00943,The quality is amazing. You can tell it was made with love and skill.,4.9,Textiles,Positive,WhatsApp
+REV00944,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Pottery,Positive,Instagram
+REV00945,Exceptional craftsmanship. Will definitely order again!,4.6,Pottery,Positive,Amazon
+REV00946,Took too long to ship. Quality was acceptable.,2.7,Home Decor,Negative,Amazon
+REV00947,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Paintings,Positive,Amazon
+REV00948,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Artisan Toys,Positive,Etsy
+REV00949,Overall satisfied. The sizing could have been better described.,3.3,Bags,Neutral,WhatsApp
+REV00950,Overall satisfied. The sizing could have been better described.,3.2,Jewelry,Neutral,Etsy
+REV00951,Took too long to ship. Quality was acceptable.,1.8,Paintings,Negative,Instagram
+REV00952,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Paintings,Positive,Instagram
+REV00953,The quality is amazing. You can tell it was made with love and skill.,4.9,Bags,Positive,Etsy
+REV00954,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Pottery,Positive,Etsy
+REV00955,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Pottery,Positive,Etsy
+REV00956,The colors are vibrant and the material feels premium.,4.4,Textiles,Positive,Instagram
+REV00957,The colors are vibrant and the material feels premium.,4.8,Textiles,Positive,Instagram
+REV00958,The colors are vibrant and the material feels premium.,4.5,Pottery,Positive,Etsy
+REV00959,Overall satisfied. The sizing could have been better described.,3.6,Wooden Crafts,Neutral,Amazon
+REV00960,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Textiles,Positive,Amazon
+REV00961,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Bamboo Crafts,Positive,Etsy
+REV00962,The colors are vibrant and the material feels premium.,4.6,Artisan Toys,Positive,Instagram
+REV00963,The colors are vibrant and the material feels premium.,4.4,Wooden Crafts,Positive,Amazon
+REV00964,The quality is amazing. You can tell it was made with love and skill.,4.3,Jewelry,Positive,WhatsApp
+REV00965,Product was okay but not exactly as shown in images.,2.8,Bags,Negative,WhatsApp
+REV00966,The quality is amazing. You can tell it was made with love and skill.,4.6,Paintings,Positive,Instagram
+REV00967,Overall satisfied. The sizing could have been better described.,3.5,Home Decor,Neutral,Amazon
+REV00968,My order arrived perfectly. The seller communicated well throughout.,5.0,Crochet,Positive,Amazon
+REV00969,The quality is amazing. You can tell it was made with love and skill.,4.9,Bamboo Crafts,Positive,Amazon
+REV00970,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Bamboo Crafts,Positive,Instagram
+REV00971,"Good product, took a bit longer to arrive but worth the wait.",3.9,Paintings,Neutral,Amazon
+REV00972,The colors are vibrant and the material feels premium.,4.6,Crochet,Positive,Etsy
+REV00973,Exceptional craftsmanship. Will definitely order again!,4.9,Home Decor,Positive,Amazon
+REV00974,The quality is amazing. You can tell it was made with love and skill.,4.6,Artisan Toys,Positive,Amazon
+REV00975,Nice quality for the price. Slightly different shade than photos.,3.9,Pottery,Neutral,Instagram
+REV00976,Took too long to ship. Quality was acceptable.,1.9,Pottery,Negative,Etsy
+REV00977,Exceptional craftsmanship. Will definitely order again!,4.5,Crochet,Positive,Amazon
+REV00978,Took too long to ship. Quality was acceptable.,2.3,Artisan Toys,Negative,WhatsApp
+REV00979,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Paintings,Positive,Instagram
+REV00980,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Jewelry,Positive,WhatsApp
+REV00981,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Paintings,Positive,WhatsApp
+REV00982,Exceptional craftsmanship. Will definitely order again!,4.3,Artisan Toys,Positive,Amazon
+REV00983,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Home Decor,Positive,Instagram
+REV00984,The colors are vibrant and the material feels premium.,4.5,Artisan Toys,Positive,Instagram
+REV00985,The quality is amazing. You can tell it was made with love and skill.,4.3,Textiles,Positive,Amazon
+REV00986,The quality is amazing. You can tell it was made with love and skill.,4.4,Artisan Toys,Positive,Etsy
+REV00987,My order arrived perfectly. The seller communicated well throughout.,4.4,Crochet,Positive,Amazon
+REV00988,Decent craftsmanship. Could use better packaging.,3.2,Textiles,Neutral,Instagram
+REV00989,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Jewelry,Positive,Amazon
+REV00990,The quality is amazing. You can tell it was made with love and skill.,4.9,Home Decor,Positive,WhatsApp
+REV00991,My order arrived perfectly. The seller communicated well throughout.,4.2,Pottery,Positive,WhatsApp
+REV00992,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Textiles,Positive,Etsy
+REV00993,Nice quality for the price. Slightly different shade than photos.,3.0,Wooden Crafts,Neutral,Instagram
+REV00994,Exceptional craftsmanship. Will definitely order again!,4.6,Jewelry,Positive,WhatsApp
+REV00995,The colors are vibrant and the material feels premium.,4.5,Pottery,Positive,WhatsApp
+REV00996,Nice quality for the price. Slightly different shade than photos.,3.9,Bags,Neutral,Etsy
+REV00997,"Good product, took a bit longer to arrive but worth the wait.",3.2,Home Decor,Neutral,Etsy
+REV00998,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Wooden Crafts,Positive,Amazon
+REV00999,Exceptional craftsmanship. Will definitely order again!,4.5,Home Decor,Positive,Amazon
+REV01000,Exceptional craftsmanship. Will definitely order again!,5.0,Bags,Positive,Amazon
+REV01001,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Paintings,Positive,Etsy
+REV01002,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Artisan Toys,Positive,Instagram
+REV01003,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Pottery,Positive,WhatsApp
+REV01004,The colors are vibrant and the material feels premium.,4.3,Crochet,Positive,Amazon
+REV01005,The colors are vibrant and the material feels premium.,4.8,Home Decor,Positive,Etsy
+REV01006,Nice quality for the price. Slightly different shade than photos.,3.3,Paintings,Neutral,Instagram
+REV01007,The colors are vibrant and the material feels premium.,4.7,Bags,Positive,Etsy
+REV01008,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Bags,Positive,Instagram
+REV01009,The colors are vibrant and the material feels premium.,4.7,Paintings,Positive,WhatsApp
+REV01010,My order arrived perfectly. The seller communicated well throughout.,4.4,Home Decor,Positive,Instagram
+REV01011,"Good product, took a bit longer to arrive but worth the wait.",3.9,Paintings,Neutral,Etsy
+REV01012,"Good product, took a bit longer to arrive but worth the wait.",3.1,Jewelry,Neutral,Amazon
+REV01013,The quality is amazing. You can tell it was made with love and skill.,4.3,Artisan Toys,Positive,Amazon
+REV01014,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Paintings,Positive,Etsy
+REV01015,"Good product, took a bit longer to arrive but worth the wait.",4.1,Artisan Toys,Neutral,Instagram
+REV01016,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Bags,Positive,Etsy
+REV01017,The colors are vibrant and the material feels premium.,4.7,Pottery,Positive,Amazon
+REV01018,Exceptional craftsmanship. Will definitely order again!,4.4,Pottery,Positive,WhatsApp
+REV01019,Nice quality for the price. Slightly different shade than photos.,3.7,Pottery,Neutral,Amazon
+REV01020,Took too long to ship. Quality was acceptable.,1.8,Paintings,Negative,Instagram
+REV01021,Exceptional craftsmanship. Will definitely order again!,5.0,Jewelry,Positive,Etsy
+REV01022,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Textiles,Positive,WhatsApp
+REV01023,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Textiles,Positive,Amazon
+REV01024,The colors are vibrant and the material feels premium.,5.0,Jewelry,Positive,Amazon
+REV01025,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Crochet,Positive,Amazon
+REV01026,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Bags,Positive,WhatsApp
+REV01027,The colors are vibrant and the material feels premium.,4.4,Pottery,Positive,WhatsApp
+REV01028,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Bamboo Crafts,Positive,WhatsApp
+REV01029,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Artisan Toys,Positive,Instagram
+REV01030,My order arrived perfectly. The seller communicated well throughout.,4.6,Pottery,Positive,Amazon
+REV01031,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Wooden Crafts,Positive,Instagram
+REV01032,The quality is amazing. You can tell it was made with love and skill.,4.9,Jewelry,Positive,Instagram
+REV01033,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Home Decor,Positive,Etsy
+REV01034,My order arrived perfectly. The seller communicated well throughout.,4.7,Crochet,Positive,Etsy
+REV01035,My order arrived perfectly. The seller communicated well throughout.,4.9,Crochet,Positive,Instagram
+REV01036,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Home Decor,Positive,WhatsApp
+REV01037,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Paintings,Positive,Amazon
+REV01038,Exceptional craftsmanship. Will definitely order again!,4.5,Textiles,Positive,Instagram
+REV01039,My order arrived perfectly. The seller communicated well throughout.,4.8,Paintings,Positive,WhatsApp
+REV01040,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Wooden Crafts,Positive,WhatsApp
+REV01041,Decent craftsmanship. Could use better packaging.,3.2,Bags,Neutral,Instagram
+REV01042,The quality is amazing. You can tell it was made with love and skill.,4.7,Crochet,Positive,WhatsApp
+REV01043,Exceptional craftsmanship. Will definitely order again!,4.3,Pottery,Positive,WhatsApp
+REV01044,The colors are vibrant and the material feels premium.,4.9,Bags,Positive,Amazon
+REV01045,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Wooden Crafts,Positive,Instagram
+REV01046,The quality is amazing. You can tell it was made with love and skill.,4.5,Textiles,Positive,Etsy
+REV01047,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Paintings,Positive,Etsy
+REV01048,The colors are vibrant and the material feels premium.,4.3,Textiles,Positive,Instagram
+REV01049,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Pottery,Positive,Instagram
+REV01050,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Bags,Positive,Etsy
+REV01051,Decent craftsmanship. Could use better packaging.,4.1,Artisan Toys,Neutral,Etsy
+REV01052,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Paintings,Positive,Etsy
+REV01053,My order arrived perfectly. The seller communicated well throughout.,4.8,Home Decor,Positive,Etsy
+REV01054,The quality is amazing. You can tell it was made with love and skill.,4.7,Home Decor,Positive,WhatsApp
+REV01055,Supporting local artisans through KalaasetuAI has been so rewarding.,4.6,Pottery,Positive,Instagram
+REV01056,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Textiles,Positive,WhatsApp
+REV01057,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Textiles,Positive,Amazon
+REV01058,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Paintings,Positive,Etsy
+REV01059,My order arrived perfectly. The seller communicated well throughout.,4.3,Home Decor,Positive,WhatsApp
+REV01060,The quality is amazing. You can tell it was made with love and skill.,4.8,Pottery,Positive,Instagram
+REV01061,My order arrived perfectly. The seller communicated well throughout.,4.5,Wooden Crafts,Positive,Amazon
+REV01062,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Wooden Crafts,Positive,WhatsApp
+REV01063,The colors are vibrant and the material feels premium.,4.9,Bags,Positive,Instagram
+REV01064,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Home Decor,Positive,Amazon
+REV01065,Exceptional craftsmanship. Will definitely order again!,4.3,Paintings,Positive,Instagram
+REV01066,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Wooden Crafts,Positive,Amazon
+REV01067,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Bamboo Crafts,Positive,WhatsApp
+REV01068,Overall satisfied. The sizing could have been better described.,3.9,Wooden Crafts,Neutral,WhatsApp
+REV01069,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Jewelry,Positive,Instagram
+REV01070,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Artisan Toys,Positive,Amazon
+REV01071,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Pottery,Positive,Etsy
+REV01072,Nice quality for the price. Slightly different shade than photos.,3.5,Paintings,Neutral,WhatsApp
+REV01073,My order arrived perfectly. The seller communicated well throughout.,4.4,Bags,Positive,WhatsApp
+REV01074,The colors are vibrant and the material feels premium.,4.4,Paintings,Positive,WhatsApp
+REV01075,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Home Decor,Positive,Etsy
+REV01076,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Textiles,Positive,Instagram
+REV01077,Took too long to ship. Quality was acceptable.,1.9,Wooden Crafts,Negative,Etsy
+REV01078,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Wooden Crafts,Positive,Etsy
+REV01079,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Pottery,Positive,Amazon
+REV01080,The colors are vibrant and the material feels premium.,4.4,Textiles,Positive,Etsy
+REV01081,The colors are vibrant and the material feels premium.,4.5,Wooden Crafts,Positive,Etsy
+REV01082,Exceptional craftsmanship. Will definitely order again!,4.3,Artisan Toys,Positive,Instagram
+REV01083,My order arrived perfectly. The seller communicated well throughout.,4.7,Pottery,Positive,WhatsApp
+REV01084,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Paintings,Positive,Instagram
+REV01085,Overall satisfied. The sizing could have been better described.,4.2,Textiles,Neutral,Etsy
+REV01086,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Pottery,Positive,Amazon
+REV01087,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Pottery,Positive,Instagram
+REV01088,Nice quality for the price. Slightly different shade than photos.,4.1,Paintings,Neutral,WhatsApp
+REV01089,"Good product, took a bit longer to arrive but worth the wait.",3.3,Textiles,Neutral,Instagram
+REV01090,Decent craftsmanship. Could use better packaging.,3.5,Artisan Toys,Neutral,WhatsApp
+REV01091,The quality is amazing. You can tell it was made with love and skill.,4.5,Wooden Crafts,Positive,Etsy
+REV01092,Exceptional craftsmanship. Will definitely order again!,4.7,Bamboo Crafts,Positive,Amazon
+REV01093,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Wooden Crafts,Positive,Etsy
+REV01094,The colors are vibrant and the material feels premium.,4.8,Bags,Positive,Amazon
+REV01095,My order arrived perfectly. The seller communicated well throughout.,4.4,Home Decor,Positive,Instagram
+REV01096,Exceptional craftsmanship. Will definitely order again!,5.0,Bags,Positive,Amazon
+REV01097,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Paintings,Positive,Etsy
+REV01098,Decent craftsmanship. Could use better packaging.,3.4,Bamboo Crafts,Neutral,WhatsApp
+REV01099,The quality is amazing. You can tell it was made with love and skill.,4.4,Paintings,Positive,Amazon
+REV01100,My order arrived perfectly. The seller communicated well throughout.,4.6,Bamboo Crafts,Positive,Etsy
+REV01101,My order arrived perfectly. The seller communicated well throughout.,4.2,Jewelry,Positive,WhatsApp
+REV01102,Exceptional craftsmanship. Will definitely order again!,4.2,Artisan Toys,Positive,Instagram
+REV01103,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Pottery,Positive,Etsy
+REV01104,The colors are vibrant and the material feels premium.,5.0,Bamboo Crafts,Positive,Etsy
+REV01105,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Textiles,Positive,Amazon
+REV01106,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Bags,Positive,WhatsApp
+REV01107,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Bags,Positive,Amazon
+REV01108,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Bamboo Crafts,Positive,Instagram
+REV01109,Product was okay but not exactly as shown in images.,1.6,Bags,Negative,Etsy
+REV01110,Took too long to ship. Quality was acceptable.,2.1,Paintings,Negative,Etsy
+REV01111,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Crochet,Positive,Instagram
+REV01112,Nice quality for the price. Slightly different shade than photos.,3.1,Pottery,Neutral,Amazon
+REV01113,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Bags,Positive,Instagram
+REV01114,"Good product, took a bit longer to arrive but worth the wait.",4.2,Textiles,Neutral,Instagram
+REV01115,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Wooden Crafts,Positive,WhatsApp
+REV01116,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Bamboo Crafts,Positive,Amazon
+REV01117,My order arrived perfectly. The seller communicated well throughout.,5.0,Pottery,Positive,Etsy
+REV01118,The quality is amazing. You can tell it was made with love and skill.,4.5,Crochet,Positive,WhatsApp
+REV01119,Exceptional craftsmanship. Will definitely order again!,4.8,Home Decor,Positive,Instagram
+REV01120,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Textiles,Positive,Etsy
+REV01121,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Wooden Crafts,Positive,Etsy
+REV01122,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Paintings,Positive,Amazon
+REV01123,The colors are vibrant and the material feels premium.,5.0,Pottery,Positive,Etsy
+REV01124,The colors are vibrant and the material feels premium.,4.4,Wooden Crafts,Positive,Etsy
+REV01125,Decent craftsmanship. Could use better packaging.,3.5,Home Decor,Neutral,Instagram
+REV01126,Exceptional craftsmanship. Will definitely order again!,4.3,Home Decor,Positive,Amazon
+REV01127,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Crochet,Positive,WhatsApp
+REV01128,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Pottery,Positive,WhatsApp
+REV01129,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Artisan Toys,Positive,Etsy
+REV01130,Product was okay but not exactly as shown in images.,1.8,Crochet,Negative,WhatsApp
+REV01131,My order arrived perfectly. The seller communicated well throughout.,4.5,Wooden Crafts,Positive,Instagram
+REV01132,Product was okay but not exactly as shown in images.,2.8,Bamboo Crafts,Negative,WhatsApp
+REV01133,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Home Decor,Positive,Instagram
+REV01134,"Good product, took a bit longer to arrive but worth the wait.",3.6,Artisan Toys,Neutral,Amazon
+REV01135,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Paintings,Positive,Amazon
+REV01136,The colors are vibrant and the material feels premium.,4.8,Wooden Crafts,Positive,Etsy
+REV01137,"Good product, took a bit longer to arrive but worth the wait.",3.7,Bags,Neutral,WhatsApp
+REV01138,The quality is amazing. You can tell it was made with love and skill.,4.7,Bags,Positive,WhatsApp
+REV01139,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Wooden Crafts,Positive,Etsy
+REV01140,My order arrived perfectly. The seller communicated well throughout.,4.9,Artisan Toys,Positive,Instagram
+REV01141,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Wooden Crafts,Positive,Etsy
+REV01142,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Wooden Crafts,Positive,Amazon
+REV01143,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Pottery,Positive,Amazon
+REV01144,Exceptional craftsmanship. Will definitely order again!,5.0,Bamboo Crafts,Positive,Amazon
+REV01145,Overall satisfied. The sizing could have been better described.,3.8,Home Decor,Neutral,WhatsApp
+REV01146,Exceptional craftsmanship. Will definitely order again!,4.4,Home Decor,Positive,WhatsApp
+REV01147,"Good product, took a bit longer to arrive but worth the wait.",4.0,Pottery,Neutral,Amazon
+REV01148,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Bamboo Crafts,Positive,WhatsApp
+REV01149,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Paintings,Positive,Amazon
+REV01150,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Bags,Positive,Amazon
+REV01151,"Good product, took a bit longer to arrive but worth the wait.",4.0,Pottery,Neutral,Amazon
+REV01152,My order arrived perfectly. The seller communicated well throughout.,4.9,Textiles,Positive,WhatsApp
+REV01153,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Bags,Positive,Etsy
+REV01154,The quality is amazing. You can tell it was made with love and skill.,4.3,Crochet,Positive,Etsy
+REV01155,Exceptional craftsmanship. Will definitely order again!,4.8,Home Decor,Positive,Instagram
+REV01156,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Home Decor,Positive,Instagram
+REV01157,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Artisan Toys,Positive,Etsy
+REV01158,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Jewelry,Positive,Instagram
+REV01159,Nice quality for the price. Slightly different shade than photos.,3.9,Textiles,Neutral,Etsy
+REV01160,Exceptional craftsmanship. Will definitely order again!,4.2,Artisan Toys,Positive,Amazon
+REV01161,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Home Decor,Positive,Instagram
+REV01162,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Wooden Crafts,Positive,Instagram
+REV01163,My order arrived perfectly. The seller communicated well throughout.,4.4,Bamboo Crafts,Positive,Instagram
+REV01164,The colors are vibrant and the material feels premium.,4.8,Paintings,Positive,Amazon
+REV01165,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Bamboo Crafts,Positive,Instagram
+REV01166,Overall satisfied. The sizing could have been better described.,3.3,Home Decor,Neutral,Etsy
+REV01167,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Artisan Toys,Positive,Instagram
+REV01168,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Home Decor,Positive,WhatsApp
+REV01169,Exceptional craftsmanship. Will definitely order again!,4.3,Paintings,Positive,WhatsApp
+REV01170,Overall satisfied. The sizing could have been better described.,3.2,Paintings,Neutral,Etsy
+REV01171,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Wooden Crafts,Positive,Amazon
+REV01172,My order arrived perfectly. The seller communicated well throughout.,4.4,Textiles,Positive,Amazon
+REV01173,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Wooden Crafts,Positive,Amazon
+REV01174,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Jewelry,Positive,Amazon
+REV01175,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Artisan Toys,Positive,WhatsApp
+REV01176,Exceptional craftsmanship. Will definitely order again!,5.0,Bamboo Crafts,Positive,Amazon
+REV01177,The quality is amazing. You can tell it was made with love and skill.,4.8,Pottery,Positive,WhatsApp
+REV01178,"Good product, took a bit longer to arrive but worth the wait.",3.3,Artisan Toys,Neutral,Etsy
+REV01179,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Artisan Toys,Positive,Amazon
+REV01180,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Bamboo Crafts,Positive,WhatsApp
+REV01181,The quality is amazing. You can tell it was made with love and skill.,4.4,Crochet,Positive,Instagram
+REV01182,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Bags,Positive,WhatsApp
+REV01183,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Crochet,Positive,Amazon
+REV01184,My order arrived perfectly. The seller communicated well throughout.,4.9,Wooden Crafts,Positive,Amazon
+REV01185,The quality is amazing. You can tell it was made with love and skill.,4.7,Jewelry,Positive,Etsy
+REV01186,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Textiles,Positive,WhatsApp
+REV01187,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Bamboo Crafts,Positive,Instagram
+REV01188,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Jewelry,Positive,Etsy
+REV01189,The colors are vibrant and the material feels premium.,4.9,Wooden Crafts,Positive,Amazon
+REV01190,My order arrived perfectly. The seller communicated well throughout.,4.3,Artisan Toys,Positive,Instagram
+REV01191,"Good product, took a bit longer to arrive but worth the wait.",3.3,Bags,Neutral,Instagram
+REV01192,The colors are vibrant and the material feels premium.,4.8,Bamboo Crafts,Positive,Etsy
+REV01193,The colors are vibrant and the material feels premium.,4.5,Textiles,Positive,Amazon
+REV01194,Overall satisfied. The sizing could have been better described.,3.2,Bags,Neutral,WhatsApp
+REV01195,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Textiles,Positive,Etsy
+REV01196,Decent craftsmanship. Could use better packaging.,3.9,Home Decor,Neutral,Instagram
+REV01197,Decent craftsmanship. Could use better packaging.,3.6,Wooden Crafts,Neutral,WhatsApp
+REV01198,Took too long to ship. Quality was acceptable.,2.1,Pottery,Negative,WhatsApp
+REV01199,Exceptional craftsmanship. Will definitely order again!,4.6,Bamboo Crafts,Positive,Amazon
+REV01200,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Pottery,Positive,WhatsApp
+REV01201,My order arrived perfectly. The seller communicated well throughout.,4.8,Bamboo Crafts,Positive,WhatsApp
+REV01202,My order arrived perfectly. The seller communicated well throughout.,4.8,Home Decor,Positive,WhatsApp
+REV01203,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Textiles,Positive,WhatsApp
+REV01204,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Jewelry,Positive,WhatsApp
+REV01205,Overall satisfied. The sizing could have been better described.,4.1,Wooden Crafts,Neutral,WhatsApp
+REV01206,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Bags,Positive,Instagram
+REV01207,The colors are vibrant and the material feels premium.,4.9,Jewelry,Positive,Amazon
+REV01208,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Pottery,Positive,WhatsApp
+REV01209,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Paintings,Positive,Instagram
+REV01210,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Bags,Positive,Instagram
+REV01211,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Artisan Toys,Positive,WhatsApp
+REV01212,Decent craftsmanship. Could use better packaging.,3.0,Textiles,Neutral,Instagram
+REV01213,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Textiles,Positive,WhatsApp
+REV01214,Supporting local artisans through KalaasetuAI has been so rewarding.,5.0,Textiles,Positive,WhatsApp
+REV01215,The colors are vibrant and the material feels premium.,4.9,Bags,Positive,Instagram
+REV01216,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Jewelry,Positive,Amazon
+REV01217,The quality is amazing. You can tell it was made with love and skill.,4.2,Paintings,Positive,Amazon
+REV01218,Nice quality for the price. Slightly different shade than photos.,3.3,Bags,Neutral,Instagram
+REV01219,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Pottery,Positive,Instagram
+REV01220,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Bags,Positive,Etsy
+REV01221,Overall satisfied. The sizing could have been better described.,3.7,Bags,Neutral,Amazon
+REV01222,Nice quality for the price. Slightly different shade than photos.,3.9,Jewelry,Neutral,WhatsApp
+REV01223,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Bamboo Crafts,Positive,WhatsApp
+REV01224,The colors are vibrant and the material feels premium.,4.8,Bags,Positive,Instagram
+REV01225,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Bamboo Crafts,Positive,Instagram
+REV01226,Exceptional craftsmanship. Will definitely order again!,4.3,Bags,Positive,Instagram
+REV01227,The quality is amazing. You can tell it was made with love and skill.,4.8,Home Decor,Positive,WhatsApp
+REV01228,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Jewelry,Positive,Amazon
+REV01229,Exceptional craftsmanship. Will definitely order again!,4.5,Bags,Positive,Etsy
+REV01230,My order arrived perfectly. The seller communicated well throughout.,4.5,Jewelry,Positive,Amazon
+REV01231,Exceptional craftsmanship. Will definitely order again!,4.7,Paintings,Positive,WhatsApp
+REV01232,Exceptional craftsmanship. Will definitely order again!,4.3,Paintings,Positive,WhatsApp
+REV01233,The colors are vibrant and the material feels premium.,4.3,Textiles,Positive,Etsy
+REV01234,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Paintings,Positive,Etsy
+REV01235,Exceptional craftsmanship. Will definitely order again!,5.0,Artisan Toys,Positive,Instagram
+REV01236,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Crochet,Positive,Amazon
+REV01237,Overall satisfied. The sizing could have been better described.,3.5,Jewelry,Neutral,Amazon
+REV01238,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Textiles,Positive,WhatsApp
+REV01239,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.5,Crochet,Positive,Etsy
+REV01240,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Wooden Crafts,Positive,Etsy
+REV01241,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Paintings,Positive,Etsy
+REV01242,"Good product, took a bit longer to arrive but worth the wait.",4.2,Textiles,Neutral,Amazon
+REV01243,My order arrived perfectly. The seller communicated well throughout.,4.6,Textiles,Positive,Instagram
+REV01244,The quality is amazing. You can tell it was made with love and skill.,4.4,Home Decor,Positive,Amazon
+REV01245,Product was okay but not exactly as shown in images.,1.8,Textiles,Negative,Etsy
+REV01246,The colors are vibrant and the material feels premium.,4.8,Pottery,Positive,WhatsApp
+REV01247,"Good product, took a bit longer to arrive but worth the wait.",3.1,Home Decor,Neutral,Amazon
+REV01248,The colors are vibrant and the material feels premium.,4.6,Textiles,Positive,Etsy
+REV01249,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Home Decor,Positive,Etsy
+REV01250,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Bags,Positive,Amazon
+REV01251,My order arrived perfectly. The seller communicated well throughout.,4.3,Wooden Crafts,Positive,Etsy
+REV01252,My order arrived perfectly. The seller communicated well throughout.,4.4,Crochet,Positive,Amazon
+REV01253,Exceptional craftsmanship. Will definitely order again!,4.6,Textiles,Positive,Instagram
+REV01254,Exceptional craftsmanship. Will definitely order again!,4.5,Artisan Toys,Positive,Etsy
+REV01255,The colors are vibrant and the material feels premium.,4.9,Paintings,Positive,Etsy
+REV01256,Nice quality for the price. Slightly different shade than photos.,3.2,Home Decor,Neutral,WhatsApp
+REV01257,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Bags,Positive,WhatsApp
+REV01258,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Textiles,Positive,Etsy
+REV01259,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Paintings,Positive,Etsy
+REV01260,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Pottery,Positive,Amazon
+REV01261,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Bags,Positive,WhatsApp
+REV01262,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Home Decor,Positive,Instagram
+REV01263,My order arrived perfectly. The seller communicated well throughout.,4.6,Bamboo Crafts,Positive,Amazon
+REV01264,The quality is amazing. You can tell it was made with love and skill.,4.8,Wooden Crafts,Positive,Etsy
+REV01265,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Wooden Crafts,Positive,Amazon
+REV01266,Decent craftsmanship. Could use better packaging.,3.0,Wooden Crafts,Neutral,Etsy
+REV01267,Exceptional craftsmanship. Will definitely order again!,4.9,Pottery,Positive,WhatsApp
+REV01268,My order arrived perfectly. The seller communicated well throughout.,4.4,Paintings,Positive,Etsy
+REV01269,"Good product, took a bit longer to arrive but worth the wait.",3.1,Jewelry,Neutral,Instagram
+REV01270,My order arrived perfectly. The seller communicated well throughout.,4.8,Pottery,Positive,WhatsApp
+REV01271,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Bags,Positive,Etsy
+REV01272,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Wooden Crafts,Positive,Amazon
+REV01273,The colors are vibrant and the material feels premium.,4.9,Wooden Crafts,Positive,Instagram
+REV01274,The colors are vibrant and the material feels premium.,5.0,Bamboo Crafts,Positive,Etsy
+REV01275,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Bamboo Crafts,Positive,WhatsApp
+REV01276,Overall satisfied. The sizing could have been better described.,3.1,Textiles,Neutral,Etsy
+REV01277,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Jewelry,Positive,Instagram
+REV01278,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Artisan Toys,Positive,Etsy
+REV01279,The quality is amazing. You can tell it was made with love and skill.,4.7,Crochet,Positive,Amazon
+REV01280,Supporting local artisans through KalaasetuAI has been so rewarding.,4.9,Home Decor,Positive,Amazon
+REV01281,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Bags,Positive,Amazon
+REV01282,Overall satisfied. The sizing could have been better described.,3.4,Paintings,Neutral,Amazon
+REV01283,Exceptional craftsmanship. Will definitely order again!,4.7,Pottery,Positive,Instagram
+REV01284,My order arrived perfectly. The seller communicated well throughout.,4.5,Wooden Crafts,Positive,Instagram
+REV01285,Decent craftsmanship. Could use better packaging.,3.4,Home Decor,Neutral,Instagram
+REV01286,The quality is amazing. You can tell it was made with love and skill.,4.5,Wooden Crafts,Positive,WhatsApp
+REV01287,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Artisan Toys,Positive,Instagram
+REV01288,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Crochet,Positive,Instagram
+REV01289,The colors are vibrant and the material feels premium.,4.2,Paintings,Positive,Amazon
+REV01290,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Wooden Crafts,Positive,Instagram
+REV01291,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Pottery,Positive,Amazon
+REV01292,Exceptional craftsmanship. Will definitely order again!,4.2,Wooden Crafts,Positive,WhatsApp
+REV01293,Nice quality for the price. Slightly different shade than photos.,3.5,Textiles,Neutral,WhatsApp
+REV01294,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Paintings,Positive,WhatsApp
+REV01295,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Bamboo Crafts,Positive,WhatsApp
+REV01296,Exceptional craftsmanship. Will definitely order again!,4.4,Paintings,Positive,Amazon
+REV01297,Took too long to ship. Quality was acceptable.,2.2,Crochet,Negative,Instagram
+REV01298,Exceptional craftsmanship. Will definitely order again!,4.5,Bamboo Crafts,Positive,Instagram
+REV01299,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Bamboo Crafts,Positive,Instagram
+REV01300,Supporting local artisans through KalaasetuAI has been so rewarding.,5.0,Textiles,Positive,Amazon
+REV01301,Exceptional craftsmanship. Will definitely order again!,4.9,Crochet,Positive,WhatsApp
+REV01302,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Pottery,Positive,Amazon
+REV01303,"Good product, took a bit longer to arrive but worth the wait.",3.1,Paintings,Neutral,Amazon
+REV01304,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Home Decor,Positive,Amazon
+REV01305,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Wooden Crafts,Positive,Etsy
+REV01306,Nice quality for the price. Slightly different shade than photos.,3.1,Wooden Crafts,Neutral,WhatsApp
+REV01307,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Bamboo Crafts,Positive,WhatsApp
+REV01308,Exceptional craftsmanship. Will definitely order again!,4.8,Home Decor,Positive,Amazon
+REV01309,Exceptional craftsmanship. Will definitely order again!,4.4,Artisan Toys,Positive,Instagram
+REV01310,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Textiles,Positive,Amazon
+REV01311,My order arrived perfectly. The seller communicated well throughout.,4.4,Artisan Toys,Positive,Etsy
+REV01312,The colors are vibrant and the material feels premium.,4.9,Pottery,Positive,Amazon
+REV01313,My order arrived perfectly. The seller communicated well throughout.,4.4,Bamboo Crafts,Positive,Instagram
+REV01314,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Crochet,Positive,Amazon
+REV01315,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Paintings,Positive,Etsy
+REV01316,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Jewelry,Positive,WhatsApp
+REV01317,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Artisan Toys,Positive,Amazon
+REV01318,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Textiles,Positive,Etsy
+REV01319,Exceptional craftsmanship. Will definitely order again!,4.8,Crochet,Positive,Instagram
+REV01320,The quality is amazing. You can tell it was made with love and skill.,4.3,Bags,Positive,Instagram
+REV01321,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Paintings,Positive,Amazon
+REV01322,"Good product, took a bit longer to arrive but worth the wait.",3.9,Artisan Toys,Neutral,Etsy
+REV01323,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Wooden Crafts,Positive,WhatsApp
+REV01324,The colors are vibrant and the material feels premium.,4.3,Artisan Toys,Positive,Etsy
+REV01325,Supporting local artisans through KalaasetuAI has been so rewarding.,5.0,Artisan Toys,Positive,WhatsApp
+REV01326,The colors are vibrant and the material feels premium.,4.6,Pottery,Positive,Amazon
+REV01327,Exceptional craftsmanship. Will definitely order again!,4.4,Wooden Crafts,Positive,Etsy
+REV01328,Nice quality for the price. Slightly different shade than photos.,3.7,Wooden Crafts,Neutral,Instagram
+REV01329,The colors are vibrant and the material feels premium.,4.8,Textiles,Positive,Amazon
+REV01330,The quality is amazing. You can tell it was made with love and skill.,4.6,Pottery,Positive,Instagram
+REV01331,Exceptional craftsmanship. Will definitely order again!,4.5,Wooden Crafts,Positive,Instagram
+REV01332,The colors are vibrant and the material feels premium.,4.9,Paintings,Positive,Etsy
+REV01333,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Jewelry,Positive,Etsy
+REV01334,Decent craftsmanship. Could use better packaging.,3.5,Bags,Neutral,WhatsApp
+REV01335,Nice quality for the price. Slightly different shade than photos.,3.4,Crochet,Neutral,Etsy
+REV01336,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Jewelry,Positive,Amazon
+REV01337,Nice quality for the price. Slightly different shade than photos.,3.0,Crochet,Neutral,Instagram
+REV01338,The colors are vibrant and the material feels premium.,4.5,Textiles,Positive,Etsy
+REV01339,My order arrived perfectly. The seller communicated well throughout.,4.3,Wooden Crafts,Positive,Etsy
+REV01340,Exceptional craftsmanship. Will definitely order again!,4.7,Bags,Positive,Instagram
+REV01341,My order arrived perfectly. The seller communicated well throughout.,4.9,Bamboo Crafts,Positive,Amazon
+REV01342,My order arrived perfectly. The seller communicated well throughout.,4.9,Pottery,Positive,Etsy
+REV01343,Exceptional craftsmanship. Will definitely order again!,4.6,Bamboo Crafts,Positive,WhatsApp
+REV01344,The colors are vibrant and the material feels premium.,4.9,Bags,Positive,WhatsApp
+REV01345,Such unique pieces you can't find anywhere else. Truly handmade.,4.8,Pottery,Positive,Amazon
+REV01346,"Good product, took a bit longer to arrive but worth the wait.",3.7,Home Decor,Neutral,WhatsApp
+REV01347,The quality is amazing. You can tell it was made with love and skill.,4.9,Home Decor,Positive,Etsy
+REV01348,Exceptional craftsmanship. Will definitely order again!,4.8,Artisan Toys,Positive,Instagram
+REV01349,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.6,Home Decor,Positive,Instagram
+REV01350,The quality is amazing. You can tell it was made with love and skill.,4.6,Paintings,Positive,Amazon
+REV01351,The quality is amazing. You can tell it was made with love and skill.,4.9,Pottery,Positive,Amazon
+REV01352,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.4,Crochet,Positive,WhatsApp
+REV01353,Exceptional craftsmanship. Will definitely order again!,5.0,Bags,Positive,Etsy
+REV01354,The quality is amazing. You can tell it was made with love and skill.,4.9,Textiles,Positive,Etsy
+REV01355,My order arrived perfectly. The seller communicated well throughout.,4.3,Paintings,Positive,WhatsApp
+REV01356,The colors are vibrant and the material feels premium.,4.5,Bamboo Crafts,Positive,Etsy
+REV01357,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Textiles,Positive,Amazon
+REV01358,Such unique pieces you can't find anywhere else. Truly handmade.,4.2,Textiles,Positive,Amazon
+REV01359,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Home Decor,Positive,WhatsApp
+REV01360,Nice quality for the price. Slightly different shade than photos.,4.2,Textiles,Neutral,Etsy
+REV01361,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Pottery,Positive,WhatsApp
+REV01362,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Bags,Positive,Amazon
+REV01363,Overall satisfied. The sizing could have been better described.,3.9,Crochet,Neutral,WhatsApp
+REV01364,The quality is amazing. You can tell it was made with love and skill.,4.7,Bamboo Crafts,Positive,Instagram
+REV01365,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Crochet,Positive,WhatsApp
+REV01366,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.5,Jewelry,Positive,Amazon
+REV01367,The quality is amazing. You can tell it was made with love and skill.,4.4,Textiles,Positive,WhatsApp
+REV01368,Exceptional craftsmanship. Will definitely order again!,4.9,Paintings,Positive,WhatsApp
+REV01369,My order arrived perfectly. The seller communicated well throughout.,4.5,Home Decor,Positive,Etsy
+REV01370,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Bags,Positive,Amazon
+REV01371,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Bamboo Crafts,Positive,Etsy
+REV01372,Supporting local artisans through KalaasetuAI has been so rewarding.,4.2,Textiles,Positive,WhatsApp
+REV01373,"Good product, took a bit longer to arrive but worth the wait.",3.5,Home Decor,Neutral,Amazon
+REV01374,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Artisan Toys,Positive,Amazon
+REV01375,The quality is amazing. You can tell it was made with love and skill.,5.0,Crochet,Positive,Etsy
+REV01376,Such unique pieces you can't find anywhere else. Truly handmade.,4.5,Jewelry,Positive,WhatsApp
+REV01377,The quality is amazing. You can tell it was made with love and skill.,4.8,Artisan Toys,Positive,Instagram
+REV01378,My order arrived perfectly. The seller communicated well throughout.,4.7,Artisan Toys,Positive,Instagram
+REV01379,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Jewelry,Positive,Instagram
+REV01380,The colors are vibrant and the material feels premium.,4.6,Artisan Toys,Positive,WhatsApp
+REV01381,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Textiles,Positive,Amazon
+REV01382,My order arrived perfectly. The seller communicated well throughout.,4.4,Jewelry,Positive,Amazon
+REV01383,Product was okay but not exactly as shown in images.,2.6,Artisan Toys,Negative,Instagram
+REV01384,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Artisan Toys,Positive,Etsy
+REV01385,My order arrived perfectly. The seller communicated well throughout.,4.3,Home Decor,Positive,Etsy
+REV01386,The quality is amazing. You can tell it was made with love and skill.,4.9,Bamboo Crafts,Positive,Etsy
+REV01387,The colors are vibrant and the material feels premium.,5.0,Bags,Positive,Etsy
+REV01388,The quality is amazing. You can tell it was made with love and skill.,4.5,Jewelry,Positive,Etsy
+REV01389,My order arrived perfectly. The seller communicated well throughout.,4.7,Bamboo Crafts,Positive,WhatsApp
+REV01390,The colors are vibrant and the material feels premium.,4.8,Crochet,Positive,Instagram
+REV01391,My order arrived perfectly. The seller communicated well throughout.,4.7,Wooden Crafts,Positive,WhatsApp
+REV01392,Decent craftsmanship. Could use better packaging.,3.2,Bamboo Crafts,Neutral,Etsy
+REV01393,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Paintings,Positive,Instagram
+REV01394,My order arrived perfectly. The seller communicated well throughout.,4.3,Artisan Toys,Positive,WhatsApp
+REV01395,Overall satisfied. The sizing could have been better described.,3.7,Textiles,Neutral,Instagram
+REV01396,Product was okay but not exactly as shown in images.,1.6,Pottery,Negative,Amazon
+REV01397,Overall satisfied. The sizing could have been better described.,3.6,Paintings,Neutral,Etsy
+REV01398,Exceptional craftsmanship. Will definitely order again!,4.9,Home Decor,Positive,Amazon
+REV01399,My order arrived perfectly. The seller communicated well throughout.,5.0,Bags,Positive,Instagram
+REV01400,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.2,Pottery,Positive,Instagram
+REV01401,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Home Decor,Positive,Amazon
+REV01402,Exceptional craftsmanship. Will definitely order again!,4.7,Home Decor,Positive,WhatsApp
+REV01403,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Artisan Toys,Positive,Etsy
+REV01404,Supporting local artisans through KalaasetuAI has been so rewarding.,4.4,Jewelry,Positive,Etsy
+REV01405,Such unique pieces you can't find anywhere else. Truly handmade.,4.6,Paintings,Positive,Amazon
+REV01406,My order arrived perfectly. The seller communicated well throughout.,4.7,Wooden Crafts,Positive,WhatsApp
+REV01407,"Good product, took a bit longer to arrive but worth the wait.",3.0,Jewelry,Neutral,Etsy
+REV01408,Overall satisfied. The sizing could have been better described.,3.7,Pottery,Neutral,WhatsApp
+REV01409,Overall satisfied. The sizing could have been better described.,3.6,Jewelry,Neutral,WhatsApp
+REV01410,Supporting local artisans through KalaasetuAI has been so rewarding.,4.5,Crochet,Positive,Etsy
+REV01411,Took too long to ship. Quality was acceptable.,1.7,Bags,Negative,Instagram
+REV01412,Exceptional craftsmanship. Will definitely order again!,4.2,Wooden Crafts,Positive,Amazon
+REV01413,Such unique pieces you can't find anywhere else. Truly handmade.,4.3,Crochet,Positive,Amazon
+REV01414,The quality is amazing. You can tell it was made with love and skill.,4.2,Wooden Crafts,Positive,WhatsApp
+REV01415,Decent craftsmanship. Could use better packaging.,3.2,Home Decor,Neutral,WhatsApp
+REV01416,Absolutely love this product! Beautifully handcrafted and exactly as described.,5.0,Textiles,Positive,Etsy
+REV01417,Nice quality for the price. Slightly different shade than photos.,3.2,Paintings,Neutral,Instagram
+REV01418,The colors are vibrant and the material feels premium.,4.3,Crochet,Positive,WhatsApp
+REV01419,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Wooden Crafts,Positive,WhatsApp
+REV01420,My order arrived perfectly. The seller communicated well throughout.,4.9,Bags,Positive,WhatsApp
+REV01421,Product was okay but not exactly as shown in images.,2.1,Textiles,Negative,Amazon
+REV01422,Overall satisfied. The sizing could have been better described.,3.2,Crochet,Neutral,Etsy
+REV01423,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Bags,Positive,Instagram
+REV01424,"Good product, took a bit longer to arrive but worth the wait.",3.6,Home Decor,Neutral,WhatsApp
+REV01425,Decent craftsmanship. Could use better packaging.,3.4,Paintings,Neutral,Etsy
+REV01426,My order arrived perfectly. The seller communicated well throughout.,4.6,Paintings,Positive,WhatsApp
+REV01427,Overall satisfied. The sizing could have been better described.,3.7,Paintings,Neutral,WhatsApp
+REV01428,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Wooden Crafts,Positive,Etsy
+REV01429,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Pottery,Positive,Etsy
+REV01430,My order arrived perfectly. The seller communicated well throughout.,4.9,Paintings,Positive,Etsy
+REV01431,Took too long to ship. Quality was acceptable.,2.7,Bamboo Crafts,Negative,Instagram
+REV01432,Exceptional craftsmanship. Will definitely order again!,4.5,Bamboo Crafts,Positive,Instagram
+REV01433,Took too long to ship. Quality was acceptable.,2.9,Paintings,Negative,Instagram
+REV01434,Such unique pieces you can't find anywhere else. Truly handmade.,5.0,Textiles,Positive,Etsy
+REV01435,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Pottery,Positive,Amazon
+REV01436,The quality is amazing. You can tell it was made with love and skill.,4.3,Artisan Toys,Positive,Etsy
+REV01437,Exceptional craftsmanship. Will definitely order again!,4.7,Bags,Positive,Instagram
+REV01438,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Pottery,Positive,Instagram
+REV01439,Took too long to ship. Quality was acceptable.,2.3,Pottery,Negative,Amazon
+REV01440,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.8,Wooden Crafts,Positive,Etsy
+REV01441,The quality is amazing. You can tell it was made with love and skill.,4.6,Wooden Crafts,Positive,Etsy
+REV01442,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Bags,Positive,Amazon
+REV01443,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Textiles,Positive,Etsy
+REV01444,Supporting local artisans through KalaasetuAI has been so rewarding.,4.7,Home Decor,Positive,WhatsApp
+REV01445,Exceptional craftsmanship. Will definitely order again!,4.4,Paintings,Positive,Instagram
+REV01446,The colors are vibrant and the material feels premium.,4.8,Home Decor,Positive,Instagram
+REV01447,My order arrived perfectly. The seller communicated well throughout.,4.4,Jewelry,Positive,Amazon
+REV01448,My order arrived perfectly. The seller communicated well throughout.,4.4,Jewelry,Positive,Amazon
+REV01449,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Home Decor,Positive,Amazon
+REV01450,My order arrived perfectly. The seller communicated well throughout.,5.0,Jewelry,Positive,Etsy
+REV01451,My order arrived perfectly. The seller communicated well throughout.,4.2,Bags,Positive,Etsy
+REV01452,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.9,Crochet,Positive,WhatsApp
+REV01453,Exceptional craftsmanship. Will definitely order again!,4.5,Crochet,Positive,Instagram
+REV01454,Nice quality for the price. Slightly different shade than photos.,3.9,Artisan Toys,Neutral,Amazon
+REV01455,The quality is amazing. You can tell it was made with love and skill.,4.9,Jewelry,Positive,Amazon
+REV01456,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Home Decor,Positive,Amazon
+REV01457,Such unique pieces you can't find anywhere else. Truly handmade.,4.7,Home Decor,Positive,Amazon
+REV01458,Overall satisfied. The sizing could have been better described.,3.7,Artisan Toys,Neutral,Amazon
+REV01459,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.9,Home Decor,Positive,WhatsApp
+REV01460,Exceptional craftsmanship. Will definitely order again!,4.3,Jewelry,Positive,Amazon
+REV01461,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.2,Crochet,Positive,WhatsApp
+REV01462,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Crochet,Positive,WhatsApp
+REV01463,The colors are vibrant and the material feels premium.,4.7,Textiles,Positive,WhatsApp
+REV01464,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Jewelry,Positive,Amazon
+REV01465,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.7,Bags,Positive,Etsy
+REV01466,Perfect gift! Arrived quickly and the packaging was eco-friendly.,5.0,Wooden Crafts,Positive,WhatsApp
+REV01467,Supporting local artisans through KalaasetuAI has been so rewarding.,4.8,Home Decor,Positive,Instagram
+REV01468,The quality is amazing. You can tell it was made with love and skill.,4.5,Paintings,Positive,Instagram
+REV01469,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Artisan Toys,Positive,Instagram
+REV01470,My order arrived perfectly. The seller communicated well throughout.,4.4,Wooden Crafts,Positive,Instagram
+REV01471,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.3,Artisan Toys,Positive,Instagram
+REV01472,My order arrived perfectly. The seller communicated well throughout.,4.3,Jewelry,Positive,Amazon
+REV01473,My order arrived perfectly. The seller communicated well throughout.,4.7,Artisan Toys,Positive,Etsy
+REV01474,Exceptional craftsmanship. Will definitely order again!,4.6,Jewelry,Positive,Amazon
+REV01475,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Artisan Toys,Positive,Instagram
+REV01476,The colors are vibrant and the material feels premium.,5.0,Home Decor,Positive,Instagram
+REV01477,Such unique pieces you can't find anywhere else. Truly handmade.,4.4,Bags,Positive,WhatsApp
+REV01478,Exceptional craftsmanship. Will definitely order again!,4.3,Bamboo Crafts,Positive,Amazon
+REV01479,My order arrived perfectly. The seller communicated well throughout.,4.7,Jewelry,Positive,Etsy
+REV01480,Decent craftsmanship. Could use better packaging.,3.9,Crochet,Neutral,Amazon
+REV01481,Exceptional craftsmanship. Will definitely order again!,4.3,Bags,Positive,Amazon
+REV01482,The colors are vibrant and the material feels premium.,4.8,Bags,Positive,Instagram
+REV01483,My order arrived perfectly. The seller communicated well throughout.,4.3,Paintings,Positive,Etsy
+REV01484,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.8,Home Decor,Positive,Amazon
+REV01485,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.7,Artisan Toys,Positive,WhatsApp
+REV01486,Exceptional craftsmanship. Will definitely order again!,4.6,Paintings,Positive,Amazon
+REV01487,Exceptional craftsmanship. Will definitely order again!,4.9,Crochet,Positive,WhatsApp
+REV01488,Absolutely love this product! Beautifully handcrafted and exactly as described.,4.6,Crochet,Positive,Amazon
+REV01489,Took too long to ship. Quality was acceptable.,2.6,Textiles,Negative,Amazon
+REV01490,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.4,Paintings,Positive,Amazon
+REV01491,Exceptional craftsmanship. Will definitely order again!,4.8,Bags,Positive,Amazon
+REV01492,Supporting local artisans through KalaasetuAI has been so rewarding.,4.3,Textiles,Positive,Instagram
+REV01493,The quality is amazing. You can tell it was made with love and skill.,4.4,Home Decor,Positive,Instagram
+REV01494,Such unique pieces you can't find anywhere else. Truly handmade.,4.9,Jewelry,Positive,Instagram
+REV01495,Perfect gift! Arrived quickly and the packaging was eco-friendly.,4.3,Jewelry,Positive,WhatsApp
+REV01496,Decent craftsmanship. Could use better packaging.,3.4,Textiles,Neutral,Amazon
+REV01497,The colors are vibrant and the material feels premium.,4.9,Bamboo Crafts,Positive,Etsy
+REV01498,The colors are vibrant and the material feels premium.,4.3,Home Decor,Positive,Etsy
+REV01499,The colors are vibrant and the material feels premium.,5.0,Wooden Crafts,Positive,Etsy
+REV01500,Overall satisfied. The sizing could have been better described.,3.8,Wooden Crafts,Neutral,Etsy

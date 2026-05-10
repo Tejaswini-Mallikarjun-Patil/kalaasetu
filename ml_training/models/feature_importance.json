@@ -1,0 +1,18 @@
+{
+  "price_model_features": {
+    "category_enc": 90.37947271738376,
+    "material_enc": 3.5916158945548196,
+    "eco_friendly": 2.760155580700108,
+    "handmade": 0.2125449936221198,
+    "estimated_making_hours": 1.7997096950833618,
+    "target_buyer_enc": 1.256501118655828
+  },
+  "demand_model_features": {
+    "category_enc": 3679,
+    "material_enc": 3777,
+    "eco_friendly": 988,
+    "handmade": 391,
+    "estimated_making_hours": 12061,
+    "target_buyer_enc": 3915
+  }
+}

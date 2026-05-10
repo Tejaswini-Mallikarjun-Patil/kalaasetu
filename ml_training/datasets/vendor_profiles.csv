@@ -1,0 +1,2001 @@
+vendor_id,vendor_name,artisan_type,city,state,years_experience,languages,products_sold,average_rating,eco_specialization,preferred_platform,onboarding_completion
+VEN0001,Vijaya Lakshmi,Paintings,Bagalkot,Karnataka,22,English|Kannada|Hindi,207,4.6,,Local Market,62
+VEN0002,Rekha Nair,Bamboo Crafts,Gadag,Uttar Pradesh,7,Kannada|Marathi,126,4.6,Bamboo Crafts,Instagram,80
+VEN0003,Saraswati Patil,Bags,Bagalkot,Gujarat,12,Telugu|Hindi,98,4.5,,Etsy,93
+VEN0004,Saraswati Patil,Artisan Toys,Gadag,Tamil Nadu,27,Bengali|English|Hindi,269,4.9,Artisan Toys,Flipkart,91
+VEN0005,Manjula Reddy,Jewelry,Hyderabad,Maharashtra,1,Telugu|Bengali,251,4.3,,Amazon,89
+VEN0006,Sunita Sharma,Artisan Toys,Kolkata,Uttar Pradesh,8,Kannada|Tamil|Telugu,313,4.8,Artisan Toys,Instagram,60
+VEN0007,Vijaya Lakshmi,Artisan Toys,Hyderabad,Rajasthan,23,Marathi|Hindi|Kannada,417,4.4,,Amazon,87
+VEN0008,Kamala Menon,Artisan Toys,Kalaburagi,Uttar Pradesh,11,English|Marathi,388,3.9,,Amazon,83
+VEN0009,Lakshmi Bai,Paintings,Bagalkot,Uttar Pradesh,9,Hindi|Telugu|Kannada,254,5.0,Paintings,Instagram,65
+VEN0010,Bhavana Devi,Wooden Crafts,Bellary,Tamil Nadu,22,Tamil,30,4.0,,Etsy,100
+VEN0011,Savitri Devi,Textiles,Kalaburagi,Uttar Pradesh,16,Marathi|Bengali|Kannada,301,4.6,Textiles,Meesho,79
+VEN0012,Meera Kumari,Bamboo Crafts,Lucknow,Gujarat,3,English|Tamil|Bengali,43,4.2,,Etsy,69
+VEN0013,Priya Gowda,Textiles,Kalaburagi,Uttar Pradesh,20,Marathi|Tamil|Hindi,141,4.8,Textiles,Local Market,87
+VEN0014,Usha Devi,Jewelry,Tumkur,West Bengal,30,Kannada|Hindi|Bengali,411,4.6,,Meesho,99
+VEN0015,Savitri Devi,Pottery,Hubli,Madhya Pradesh,7,English,465,3.9,,Local Market,71
+VEN0016,Bhavana Devi,Home Decor,Chennai,Tamil Nadu,30,Hindi|English,77,4.6,Home Decor,Instagram,85
+VEN0017,Savitri Devi,Pottery,Bangalore,Madhya Pradesh,30,English,482,4.6,Pottery,Meesho,99
+VEN0018,Meera Kumari,Crochet,Tumkur,Karnataka,13,Marathi|Kannada,257,4.7,Crochet,WhatsApp,88
+VEN0019,Meera Kumari,Jewelry,Hyderabad,Karnataka,23,Marathi|Bengali|Tamil,304,4.0,,Meesho,86
+VEN0020,Kamala Menon,Textiles,Bhubaneswar,Odisha,26,Hindi,339,4.5,,Instagram,81
+VEN0021,Savitri Devi,Jewelry,Tumkur,Rajasthan,29,Kannada|Tamil,138,4.3,Jewelry,Meesho,97
+VEN0022,Usha Devi,Bamboo Crafts,Bangalore,Madhya Pradesh,18,Marathi|Telugu,456,4.4,,Local Market,65
+VEN0023,Bhavana Devi,Jewelry,Mangalore,Telangana,7,Marathi,381,4.9,,Flipkart,63
+VEN0024,Saraswati Patil,Paintings,Kalaburagi,Maharashtra,30,Kannada|Marathi|English,124,4.5,Paintings,Local Market,73
+VEN0025,Savitri Devi,Wooden Crafts,Jaipur,West Bengal,15,Telugu,71,3.9,,Meesho,70
+VEN0026,Sunita Sharma,Bags,Bellary,Maharashtra,26,Kannada|Bengali,19,4.6,Bags,WhatsApp,65
+VEN0027,Meera Kumari,Paintings,Mangalore,Tamil Nadu,13,Marathi,289,3.8,Paintings,Meesho,86
+VEN0028,Priya Gowda,Textiles,Bidar,Maharashtra,21,Marathi|Kannada,96,4.5,Textiles,Local Market,84
+VEN0029,Meera Kumari,Bamboo Crafts,Bhubaneswar,Odisha,9,Bengali|Telugu,382,3.8,,Flipkart,83
+VEN0030,Priya Gowda,Paintings,Mangalore,Telangana,13,Tamil|Kannada,245,4.3,Paintings,Instagram,91
+VEN0031,Radha Devi,Crochet,Raichur,Maharashtra,28,Telugu|Kannada,320,4.5,,Amazon,97
+VEN0032,Usha Devi,Paintings,Gadag,Karnataka,17,Kannada|Telugu|Hindi,302,4.1,,Local Market,70
+VEN0033,Sunita Sharma,Bags,Kolkata,Karnataka,10,English|Hindi,36,4.4,Bags,Local Market,60
+VEN0034,Saraswati Patil,Paintings,Gadag,West Bengal,7,English|Bengali|Telugu,285,4.7,,Etsy,65
+VEN0035,Meera Kumari,Jewelry,Mysore,Telangana,11,Marathi,40,4.9,,Amazon,97
+VEN0036,Asha Kumari,Home Decor,Bellary,Tamil Nadu,29,English|Marathi,179,4.5,Home Decor,Flipkart,89
+VEN0037,Manjula Reddy,Home Decor,Kalaburagi,Rajasthan,5,Bengali|Telugu,198,4.6,,Local Market,71
+VEN0038,Meera Kumari,Crochet,Bidar,Gujarat,28,Tamil,105,4.7,,Meesho,60
+VEN0039,Rekha Nair,Pottery,Jaipur,Odisha,1,Tamil|Kannada,424,4.2,Pottery,Etsy,72
+VEN0040,Geeta Ben,Home Decor,Ahmedabad,Madhya Pradesh,17,Tamil|Telugu|Marathi,17,4.8,,Local Market,92
+VEN0041,Lakshmi Bai,Bags,Mysore,Gujarat,25,Hindi|Kannada|Tamil,132,4.3,Bags,WhatsApp,76
+VEN0042,Saraswati Patil,Home Decor,Kalaburagi,Rajasthan,23,Tamil|Hindi|Marathi,168,4.6,,Flipkart,95
+VEN0043,Asha Kumari,Textiles,Bellary,West Bengal,30,English,429,4.6,,WhatsApp,74
+VEN0044,Usha Devi,Paintings,Lucknow,Tamil Nadu,24,Marathi|Telugu|English,10,4.8,,Flipkart,64
+VEN0045,Sangeetha Rao,Bags,Kolkata,Gujarat,29,Tamil,325,4.6,,Etsy,75
+VEN0046,Usha Devi,Jewelry,Ahmedabad,Rajasthan,30,Telugu|Tamil,14,5.0,,Local Market,97
+VEN0047,Anitha Kumar,Wooden Crafts,Hyderabad,Uttar Pradesh,8,Kannada,47,4.7,,Amazon,83
+VEN0048,Parvati Yadav,Pottery,Ahmedabad,Odisha,26,Bengali,424,4.1,,Amazon,99
+VEN0049,Meera Kumari,Pottery,Kalaburagi,Telangana,13,Telugu,444,4.2,,Amazon,93
+VEN0050,Sangeetha Rao,Bamboo Crafts,Bagalkot,West Bengal,27,Tamil|Marathi,79,4.8,,Amazon,94
+VEN0051,Rekha Nair,Crochet,Tumkur,West Bengal,18,Kannada|Hindi|Marathi,400,4.4,,Meesho,64
+VEN0052,Radha Devi,Artisan Toys,Ahmedabad,Uttar Pradesh,9,Tamil|Kannada|English,154,4.4,,Meesho,60
+VEN0053,Shanta Bai,Wooden Crafts,Kalaburagi,Gujarat,20,English|Bengali,441,4.2,,WhatsApp,92
+VEN0054,Bhavana Devi,Jewelry,Bagalkot,Rajasthan,18,Marathi,468,4.1,Jewelry,Etsy,90
+VEN0055,Shanta Bai,Pottery,Raichur,Madhya Pradesh,7,Tamil,227,4.7,Pottery,Local Market,65
+VEN0056,Savitri Devi,Bamboo Crafts,Bellary,Odisha,2,Kannada|English,492,3.9,Bamboo Crafts,Instagram,75
+VEN0057,Anitha Kumar,Home Decor,Mangalore,Rajasthan,9,Kannada|Telugu|Marathi,147,4.3,Home Decor,Instagram,78
+VEN0058,Sunita Sharma,Home Decor,Kalaburagi,Uttar Pradesh,3,Hindi|Bengali,387,5.0,,Instagram,87
+VEN0059,Meera Kumari,Crochet,Kalaburagi,Gujarat,9,Tamil,49,4.9,,Meesho,79
+VEN0060,Parvati Yadav,Paintings,Mysore,West Bengal,15,Kannada|English,177,3.8,Paintings,Instagram,93
+VEN0061,Radha Devi,Wooden Crafts,Bhubaneswar,Karnataka,11,Telugu|English,170,3.9,,Meesho,67
+VEN0062,Anitha Kumar,Artisan Toys,Chennai,Karnataka,17,Tamil|Kannada,440,5.0,,Etsy,90
+VEN0063,Sunita Sharma,Paintings,Dharwad,West Bengal,4,Tamil|Hindi|English,30,4.1,,Local Market,72
+VEN0064,Sunita Sharma,Bags,Dharwad,Karnataka,10,English,353,5.0,,Flipkart,82
+VEN0065,Priya Gowda,Textiles,Bellary,Karnataka,25,Bengali,492,4.9,,WhatsApp,80
+VEN0066,Vijaya Lakshmi,Jewelry,Bidar,Karnataka,5,Hindi,137,4.5,,Instagram,68
+VEN0067,Rekha Nair,Jewelry,Bidar,Madhya Pradesh,14,Tamil|English,321,4.0,,Meesho,78
+VEN0068,Parvati Yadav,Textiles,Tumkur,Rajasthan,8,Marathi,229,4.3,Textiles,Instagram,85
+VEN0069,Saraswati Patil,Pottery,Dharwad,Tamil Nadu,15,Hindi|Kannada,326,4.7,,WhatsApp,87
+VEN0070,Anitha Kumar,Jewelry,Bagalkot,Uttar Pradesh,22,Telugu|English,23,4.8,,Amazon,82
+VEN0071,Usha Devi,Wooden Crafts,Mangalore,Gujarat,24,Hindi|English|Kannada,458,4.7,,Etsy,85
+VEN0072,Anitha Kumar,Textiles,Hyderabad,Uttar Pradesh,11,Kannada,340,4.4,Textiles,WhatsApp,68
+VEN0073,Shanta Bai,Wooden Crafts,Kolkata,Rajasthan,3,Hindi|Marathi,406,4.7,,WhatsApp,91
+VEN0074,Shanta Bai,Crochet,Varanasi,West Bengal,27,Kannada|Hindi|Marathi,221,3.8,,Local Market,71
+VEN0075,Kamala Menon,Pottery,Hubli,Uttar Pradesh,14,Telugu|English,78,4.5,,Flipkart,83
+VEN0076,Kamala Menon,Paintings,Jaipur,Tamil Nadu,29,English|Marathi|Bengali,375,4.0,,Meesho,96
+VEN0077,Vijaya Lakshmi,Paintings,Varanasi,Karnataka,12,Bengali|Tamil|Hindi,470,3.9,,Flipkart,74
+VEN0078,Savitri Devi,Artisan Toys,Hubli,Tamil Nadu,25,Tamil,192,4.8,,Local Market,65
+VEN0079,Bhavana Devi,Crochet,Bellary,Madhya Pradesh,3,Hindi|Bengali|Kannada,104,4.2,,Amazon,84
+VEN0080,Anitha Kumar,Wooden Crafts,Kalaburagi,Madhya Pradesh,19,Tamil|Bengali|Marathi,116,4.6,Wooden Crafts,Local Market,88
+VEN0081,Meera Kumari,Home Decor,Dharwad,Rajasthan,23,Marathi,15,4.2,Home Decor,Flipkart,85
+VEN0082,Meera Kumari,Artisan Toys,Chennai,West Bengal,18,English,171,4.3,,Etsy,88
+VEN0083,Priya Gowda,Pottery,Kolkata,Telangana,25,Telugu,360,4.4,,Local Market,65
+VEN0084,Kamala Menon,Pottery,Jaipur,Tamil Nadu,14,Marathi|Bengali|Tamil,500,4.7,Pottery,Local Market,69
+VEN0085,Lakshmi Bai,Pottery,Kolkata,Karnataka,28,Kannada|Telugu,135,4.2,Pottery,WhatsApp,67
+VEN0086,Shanta Bai,Pottery,Hubli,Uttar Pradesh,1,Hindi|Tamil,28,5.0,,Meesho,74
+VEN0087,Usha Devi,Crochet,Chennai,Tamil Nadu,1,Kannada,119,4.0,,Local Market,75
+VEN0088,Rekha Nair,Crochet,Bellary,West Bengal,21,Telugu,243,4.1,,WhatsApp,91
+VEN0089,Priya Gowda,Crochet,Dharwad,Madhya Pradesh,29,English|Tamil,182,4.2,Crochet,WhatsApp,85
+VEN0090,Asha Kumari,Jewelry,Jaipur,West Bengal,27,Telugu|Hindi,37,4.5,,Amazon,87
+VEN0091,Usha Devi,Bags,Mysore,Gujarat,20,Telugu|Kannada,492,4.5,,Instagram,70
+VEN0092,Anitha Kumar,Paintings,Bhubaneswar,Tamil Nadu,28,Marathi|Kannada|Hindi,161,3.8,Paintings,WhatsApp,83
+VEN0093,Sunita Sharma,Wooden Crafts,Dharwad,Gujarat,17,Bengali|English,484,4.1,,Flipkart,70
+VEN0094,Bhavana Devi,Home Decor,Dharwad,Telangana,10,Marathi|Bengali|Tamil,409,4.8,Home Decor,Instagram,99
+VEN0095,Priya Gowda,Textiles,Varanasi,Odisha,24,Kannada|Tamil,187,4.1,,Flipkart,63
+VEN0096,Savitri Devi,Artisan Toys,Varanasi,West Bengal,17,Kannada|Marathi|Bengali,354,4.0,Artisan Toys,Flipkart,69
+VEN0097,Saraswati Patil,Pottery,Mysore,Gujarat,10,Bengali|Tamil|Kannada,339,4.3,,Meesho,92
+VEN0098,Geeta Ben,Bags,Dharwad,Telangana,27,Telugu|Tamil,307,4.4,,Etsy,86
+VEN0099,Shanta Bai,Jewelry,Bagalkot,Maharashtra,9,Telugu,114,4.1,Jewelry,Flipkart,93
+VEN0100,Usha Devi,Textiles,Bidar,Rajasthan,1,Tamil,464,4.1,Textiles,Amazon,80
+VEN0101,Manjula Reddy,Wooden Crafts,Bellary,Karnataka,8,Kannada|English|Marathi,85,4.4,,Amazon,90
+VEN0102,Savitri Devi,Jewelry,Kolkata,West Bengal,19,Bengali|Marathi,391,4.6,Jewelry,Etsy,87
+VEN0103,Asha Kumari,Paintings,Tumkur,Maharashtra,29,Marathi|Hindi,216,4.8,,Meesho,96
+VEN0104,Manjula Reddy,Home Decor,Hubli,Tamil Nadu,4,Kannada|Marathi,122,4.9,,WhatsApp,68
+VEN0105,Parvati Yadav,Textiles,Chennai,Rajasthan,5,Bengali|Hindi|Kannada,452,4.4,Textiles,Instagram,82
+VEN0106,Shanta Bai,Wooden Crafts,Hubli,Rajasthan,9,Tamil,438,4.7,Wooden Crafts,Flipkart,67
+VEN0107,Geeta Ben,Jewelry,Tumkur,Gujarat,5,English|Bengali|Marathi,190,4.0,,Meesho,92
+VEN0108,Bhavana Devi,Wooden Crafts,Mysore,Rajasthan,25,Marathi|Tamil,285,3.8,,Instagram,98
+VEN0109,Rekha Nair,Crochet,Mysore,Gujarat,19,Hindi|Bengali|Kannada,41,4.4,Crochet,Local Market,86
+VEN0110,Parvati Yadav,Artisan Toys,Bellary,Gujarat,14,Tamil|English|Bengali,492,4.8,Artisan Toys,Instagram,81
+VEN0111,Shanta Bai,Bamboo Crafts,Bellary,Rajasthan,5,Kannada|Telugu|Tamil,89,3.8,Bamboo Crafts,Flipkart,91
+VEN0112,Priya Gowda,Jewelry,Hubli,Rajasthan,21,Bengali|Marathi|Tamil,485,4.0,Jewelry,Meesho,82
+VEN0113,Bhavana Devi,Home Decor,Hubli,Uttar Pradesh,3,Marathi,443,4.0,,Flipkart,85
+VEN0114,Parvati Yadav,Pottery,Raichur,Odisha,10,Tamil|Telugu,39,4.6,,Meesho,81
+VEN0115,Sangeetha Rao,Crochet,Varanasi,Rajasthan,23,Bengali|Kannada|Telugu,144,4.1,,Flipkart,81
+VEN0116,Radha Devi,Home Decor,Bidar,Madhya Pradesh,28,Telugu,498,4.5,,Instagram,90
+VEN0117,Sunita Sharma,Pottery,Mysore,Rajasthan,11,Kannada|English|Tamil,98,4.3,,Local Market,69
+VEN0118,Sangeetha Rao,Bamboo Crafts,Chennai,Odisha,27,Telugu|Hindi,85,4.7,,Instagram,98
+VEN0119,Vijaya Lakshmi,Bamboo Crafts,Mysore,Tamil Nadu,28,Bengali|Kannada|Telugu,343,3.8,Bamboo Crafts,WhatsApp,67
+VEN0120,Anitha Kumar,Bamboo Crafts,Tumkur,Karnataka,2,Marathi|Telugu,387,4.9,,Instagram,70
+VEN0121,Rekha Nair,Bamboo Crafts,Chennai,Karnataka,3,English|Kannada|Marathi,250,3.9,Bamboo Crafts,Amazon,61
+VEN0122,Asha Kumari,Bags,Varanasi,Maharashtra,6,Hindi|Tamil|English,395,4.1,,Instagram,84
+VEN0123,Vijaya Lakshmi,Pottery,Mangalore,West Bengal,13,Telugu|Tamil|Kannada,327,3.9,Pottery,WhatsApp,77
+VEN0124,Vijaya Lakshmi,Home Decor,Jaipur,Odisha,13,Telugu,46,4.4,,Meesho,65
+VEN0125,Saraswati Patil,Paintings,Raichur,Tamil Nadu,24,Kannada|Hindi|Telugu,300,4.2,,Amazon,71
+VEN0126,Priya Gowda,Bamboo Crafts,Mysore,Odisha,13,Tamil|Kannada,416,4.1,,WhatsApp,80
+VEN0127,Bhavana Devi,Paintings,Bellary,Odisha,5,Telugu|Bengali|Kannada,129,4.5,Paintings,Meesho,85
+VEN0128,Lakshmi Bai,Textiles,Mangalore,Telangana,21,Marathi|English|Hindi,17,3.9,,Local Market,92
+VEN0129,Anitha Kumar,Jewelry,Varanasi,Karnataka,29,Hindi,261,4.8,Jewelry,Meesho,70
+VEN0130,Bhavana Devi,Pottery,Hubli,Telangana,20,Telugu,267,4.8,,Flipkart,95
+VEN0131,Lakshmi Bai,Wooden Crafts,Bangalore,Gujarat,11,Kannada,67,4.2,,Amazon,67
+VEN0132,Kavitha Nair,Paintings,Mysore,Odisha,27,Marathi|Bengali,386,4.4,Paintings,Etsy,76
+VEN0133,Radha Devi,Crochet,Bangalore,Maharashtra,20,Kannada|Tamil|Marathi,28,4.2,Crochet,Flipkart,94
+VEN0134,Anitha Kumar,Paintings,Bagalkot,West Bengal,25,Hindi|Tamil,291,4.2,,WhatsApp,86
+VEN0135,Rekha Nair,Textiles,Raichur,Gujarat,10,Kannada|Telugu,247,4.2,,Instagram,84
+VEN0136,Priya Gowda,Crochet,Bellary,Gujarat,25,Tamil|Bengali|Hindi,398,4.5,,Instagram,86
+VEN0137,Shanta Bai,Home Decor,Lucknow,Odisha,9,Telugu|English,59,4.2,Home Decor,Etsy,65
+VEN0138,Usha Devi,Bags,Mangalore,Odisha,13,Tamil|Telugu,302,4.3,,Flipkart,86
+VEN0139,Saraswati Patil,Wooden Crafts,Gadag,Madhya Pradesh,10,Marathi|Bengali|Kannada,9,4.3,,Amazon,90
+VEN0140,Parvati Yadav,Home Decor,Bellary,West Bengal,23,Marathi|Hindi|Telugu,493,3.8,,Etsy,63
+VEN0141,Parvati Yadav,Textiles,Kalaburagi,Gujarat,17,Kannada|Bengali,449,4.4,,Etsy,100
+VEN0142,Sunita Sharma,Home Decor,Hyderabad,Madhya Pradesh,13,Marathi|Kannada|Bengali,325,4.5,Home Decor,Amazon,74
+VEN0143,Kavitha Nair,Crochet,Bagalkot,Madhya Pradesh,11,Bengali,278,4.8,,Amazon,67
+VEN0144,Savitri Devi,Artisan Toys,Dharwad,Uttar Pradesh,1,Tamil|Bengali|Telugu,395,4.2,Artisan Toys,Local Market,90
+VEN0145,Bhavana Devi,Bags,Mangalore,Telangana,1,Bengali|Telugu,375,4.2,Bags,Etsy,82
+VEN0146,Geeta Ben,Pottery,Bidar,Karnataka,20,Hindi,359,4.6,,Flipkart,73
+VEN0147,Lakshmi Bai,Paintings,Mangalore,Maharashtra,10,Kannada,490,4.5,Paintings,Local Market,63
+VEN0148,Shanta Bai,Bags,Bellary,Telangana,5,Tamil|Bengali,308,3.8,,Amazon,62
+VEN0149,Anitha Kumar,Bags,Bidar,Maharashtra,30,Bengali|Hindi,249,3.9,,Etsy,69
+VEN0150,Anitha Kumar,Jewelry,Dharwad,Gujarat,29,Hindi|English,21,4.8,Jewelry,WhatsApp,62
+VEN0151,Rekha Nair,Textiles,Bhubaneswar,West Bengal,12,English,144,4.6,,Flipkart,65
+VEN0152,Kamala Menon,Bamboo Crafts,Hubli,Madhya Pradesh,22,Marathi|English|Hindi,205,4.3,,Local Market,60
+VEN0153,Anitha Kumar,Paintings,Bellary,Karnataka,4,Bengali|Kannada|Tamil,308,4.3,Paintings,Meesho,71
+VEN0154,Bhavana Devi,Bags,Dharwad,Tamil Nadu,22,Marathi|Tamil,33,4.8,,Amazon,65
+VEN0155,Sangeetha Rao,Home Decor,Tumkur,Odisha,22,Hindi|English,76,4.5,,WhatsApp,80
+VEN0156,Bhavana Devi,Paintings,Ahmedabad,Maharashtra,28,Hindi|Bengali|Tamil,100,4.4,Paintings,Instagram,96
+VEN0157,Vijaya Lakshmi,Textiles,Kolkata,Telangana,10,Telugu|English|Bengali,284,4.4,,Etsy,90
+VEN0158,Usha Devi,Paintings,Jaipur,West Bengal,16,Telugu|Marathi|Bengali,239,4.2,Paintings,Local Market,65
+VEN0159,Priya Gowda,Bags,Mysore,Rajasthan,23,English,210,4.6,,Flipkart,74
+VEN0160,Priya Gowda,Artisan Toys,Raichur,Maharashtra,11,Kannada|English,53,4.5,,Etsy,76
+VEN0161,Priya Gowda,Crochet,Ahmedabad,Odisha,9,Marathi,130,4.1,,Instagram,64
+VEN0162,Sangeetha Rao,Home Decor,Bellary,Karnataka,22,Kannada|Hindi,477,4.6,Home Decor,WhatsApp,95
+VEN0163,Saraswati Patil,Bamboo Crafts,Bhubaneswar,West Bengal,22,Marathi|Hindi,183,4.2,Bamboo Crafts,Flipkart,84
+VEN0164,Kavitha Nair,Artisan Toys,Bidar,Karnataka,30,Marathi|Tamil,387,4.1,,Amazon,67
+VEN0165,Geeta Ben,Pottery,Dharwad,Uttar Pradesh,19,English,102,4.9,,Meesho,69
+VEN0166,Parvati Yadav,Bags,Kalaburagi,West Bengal,19,Bengali,450,4.1,Bags,Meesho,83
+VEN0167,Radha Devi,Pottery,Gadag,Madhya Pradesh,7,Telugu,291,4.5,,Amazon,79
+VEN0168,Kavitha Nair,Wooden Crafts,Bidar,Rajasthan,8,Telugu,489,4.9,,Local Market,79
+VEN0169,Asha Kumari,Bags,Hubli,Madhya Pradesh,30,Bengali,29,4.8,Bags,Etsy,92
+VEN0170,Sunita Sharma,Artisan Toys,Raichur,Rajasthan,30,English|Marathi|Tamil,460,3.8,,Meesho,81
+VEN0171,Sunita Sharma,Crochet,Hyderabad,Karnataka,23,Bengali,214,4.0,,Local Market,69
+VEN0172,Manjula Reddy,Crochet,Varanasi,Gujarat,18,Bengali|Kannada|Hindi,265,4.9,,WhatsApp,65
+VEN0173,Kavitha Nair,Bamboo Crafts,Kolkata,Maharashtra,4,Marathi|Tamil,196,4.2,,Etsy,84
+VEN0174,Shanta Bai,Crochet,Jaipur,West Bengal,6,Marathi,443,3.9,Crochet,Flipkart,92
+VEN0175,Asha Kumari,Jewelry,Dharwad,Maharashtra,14,Bengali,289,4.5,,Etsy,90
+VEN0176,Anitha Kumar,Pottery,Hubli,Rajasthan,1,Telugu,495,4.7,,Meesho,90
+VEN0177,Sunita Sharma,Artisan Toys,Lucknow,West Bengal,9,Hindi|English|Kannada,423,4.2,,Meesho,60
+VEN0178,Usha Devi,Artisan Toys,Raichur,Telangana,4,English|Kannada,324,4.1,,Flipkart,63
+VEN0179,Sunita Sharma,Home Decor,Lucknow,Rajasthan,7,Hindi,135,4.1,Home Decor,Flipkart,75
+VEN0180,Rekha Nair,Home Decor,Dharwad,Karnataka,20,Marathi|Telugu|Bengali,340,4.4,,Meesho,67
+VEN0181,Priya Gowda,Jewelry,Hubli,Rajasthan,17,Marathi|Tamil|Telugu,424,4.1,,Amazon,86
+VEN0182,Lakshmi Bai,Bamboo Crafts,Jaipur,Maharashtra,10,Bengali|Hindi|English,481,4.6,,Etsy,88
+VEN0183,Geeta Ben,Wooden Crafts,Bangalore,Madhya Pradesh,24,English|Tamil,23,4.8,Wooden Crafts,Local Market,93
+VEN0184,Kavitha Nair,Bags,Gadag,Tamil Nadu,24,Bengali,108,4.5,,Flipkart,91
+VEN0185,Radha Devi,Bags,Kalaburagi,Maharashtra,10,Hindi,313,4.0,,Local Market,92
+VEN0186,Geeta Ben,Paintings,Lucknow,Rajasthan,19,Telugu|English,217,4.1,,Flipkart,81
+VEN0187,Priya Gowda,Jewelry,Mysore,Gujarat,9,English|Kannada|Hindi,291,4.9,,Amazon,68
+VEN0188,Kavitha Nair,Wooden Crafts,Dharwad,Maharashtra,15,Hindi,430,4.3,,Amazon,89
+VEN0189,Shanta Bai,Bags,Varanasi,Telangana,9,English,423,4.5,,Instagram,71
+VEN0190,Sangeetha Rao,Bags,Hyderabad,West Bengal,9,Kannada|Bengali,176,4.3,,Amazon,81
+VEN0191,Meera Kumari,Crochet,Lucknow,Tamil Nadu,28,English|Hindi|Marathi,199,4.8,,Etsy,86
+VEN0192,Priya Gowda,Artisan Toys,Kolkata,Tamil Nadu,13,English,13,4.2,,Instagram,81
+VEN0193,Asha Kumari,Home Decor,Lucknow,Gujarat,20,Hindi|Marathi,486,3.9,,Meesho,79
+VEN0194,Priya Gowda,Jewelry,Mangalore,Odisha,1,Hindi,37,3.8,,Etsy,93
+VEN0195,Usha Devi,Home Decor,Bidar,Maharashtra,18,Hindi|English|Tamil,387,5.0,,Etsy,68
+VEN0196,Rekha Nair,Pottery,Varanasi,Gujarat,18,Hindi|Tamil|Telugu,218,4.7,Pottery,Amazon,99
+VEN0197,Parvati Yadav,Paintings,Mangalore,Uttar Pradesh,20,English|Telugu|Tamil,209,4.4,,Flipkart,89
+VEN0198,Sunita Sharma,Textiles,Varanasi,Gujarat,18,Bengali|English|Kannada,377,4.4,,Instagram,62
+VEN0199,Priya Gowda,Jewelry,Bellary,Tamil Nadu,10,Kannada|Tamil|Telugu,150,4.0,Jewelry,Instagram,100
+VEN0200,Shanta Bai,Jewelry,Bagalkot,West Bengal,14,Telugu|Marathi|Kannada,153,4.9,,WhatsApp,86
+VEN0201,Meera Kumari,Jewelry,Hyderabad,Maharashtra,10,Hindi|English|Kannada,278,4.3,,Amazon,66
+VEN0202,Shanta Bai,Pottery,Dharwad,Maharashtra,29,Hindi|Kannada|Marathi,345,3.9,Pottery,Etsy,100
+VEN0203,Manjula Reddy,Jewelry,Hubli,Uttar Pradesh,9,Hindi|Telugu|English,369,4.6,,Local Market,80
+VEN0204,Meera Kumari,Bags,Bidar,Telangana,18,Hindi|Marathi,442,4.1,,Flipkart,100
+VEN0205,Sunita Sharma,Pottery,Bellary,Tamil Nadu,3,Kannada|Tamil|Bengali,156,4.1,,Instagram,91
+VEN0206,Anitha Kumar,Bags,Kolkata,Maharashtra,5,Marathi,346,4.5,,Etsy,83
+VEN0207,Meera Kumari,Textiles,Mysore,Karnataka,22,Hindi,70,4.0,,Meesho,84
+VEN0208,Saraswati Patil,Jewelry,Bidar,Maharashtra,24,Tamil|Kannada,287,4.1,,Local Market,96
+VEN0209,Geeta Ben,Wooden Crafts,Kolkata,Tamil Nadu,25,Telugu|Kannada,260,4.9,,Amazon,77
+VEN0210,Sunita Sharma,Paintings,Mysore,Maharashtra,18,English|Marathi,43,4.1,,Etsy,93
+VEN0211,Usha Devi,Home Decor,Dharwad,Gujarat,19,Tamil,420,4.7,Home Decor,Local Market,94
+VEN0212,Bhavana Devi,Wooden Crafts,Raichur,Maharashtra,7,Hindi|Kannada|Marathi,40,4.3,Wooden Crafts,Flipkart,96
+VEN0213,Geeta Ben,Crochet,Mangalore,West Bengal,25,English,288,4.7,,Etsy,71
+VEN0214,Priya Gowda,Jewelry,Bidar,Tamil Nadu,8,Hindi|Marathi|Kannada,19,4.0,Jewelry,Etsy,69
+VEN0215,Anitha Kumar,Textiles,Bhubaneswar,Telangana,11,Hindi,496,4.9,,Flipkart,85
+VEN0216,Shanta Bai,Artisan Toys,Bagalkot,Karnataka,17,Hindi,188,4.0,,Instagram,99
+VEN0217,Usha Devi,Textiles,Raichur,Gujarat,28,English|Kannada|Hindi,59,4.1,,Amazon,91
+VEN0218,Sunita Sharma,Bags,Bhubaneswar,Telangana,19,English,495,4.6,,Meesho,95
+VEN0219,Vijaya Lakshmi,Wooden Crafts,Raichur,Odisha,6,Marathi,290,5.0,,Amazon,63
+VEN0220,Sangeetha Rao,Crochet,Mysore,Karnataka,15,Marathi|Telugu,177,5.0,Crochet,Meesho,85
+VEN0221,Manjula Reddy,Crochet,Bagalkot,Rajasthan,10,Hindi,35,4.4,,Amazon,66
+VEN0222,Vijaya Lakshmi,Crochet,Hyderabad,Madhya Pradesh,21,Tamil,41,4.6,,Etsy,66
+VEN0223,Savitri Devi,Paintings,Mangalore,Tamil Nadu,6,Marathi,149,4.3,,Etsy,82
+VEN0224,Lakshmi Bai,Jewelry,Hyderabad,Madhya Pradesh,23,Marathi,288,4.5,Jewelry,Amazon,94
+VEN0225,Geeta Ben,Bags,Mysore,Telangana,23,Kannada|English|Bengali,32,5.0,,Instagram,95
+VEN0226,Asha Kumari,Textiles,Chennai,Gujarat,9,Telugu|English|Tamil,40,4.7,,Flipkart,70
+VEN0227,Usha Devi,Jewelry,Hyderabad,Gujarat,24,Tamil|Hindi|English,285,3.9,,Local Market,77
+VEN0228,Kamala Menon,Paintings,Hyderabad,West Bengal,6,Marathi|Kannada,363,4.6,Paintings,Instagram,65
+VEN0229,Manjula Reddy,Home Decor,Dharwad,Karnataka,13,English|Hindi,136,4.3,,Instagram,92
+VEN0230,Lakshmi Bai,Artisan Toys,Mangalore,Tamil Nadu,26,English|Kannada,381,4.2,,Instagram,83
+VEN0231,Parvati Yadav,Paintings,Gadag,Maharashtra,3,Bengali,433,4.5,Paintings,Local Market,100
+VEN0232,Lakshmi Bai,Artisan Toys,Chennai,Uttar Pradesh,25,Hindi|Tamil|Marathi,432,4.9,,Amazon,87
+VEN0233,Meera Kumari,Pottery,Mangalore,Rajasthan,1,English,118,4.5,Pottery,Instagram,84
+VEN0234,Lakshmi Bai,Crochet,Bidar,Tamil Nadu,17,Telugu,288,4.0,,Meesho,82
+VEN0235,Kavitha Nair,Bamboo Crafts,Ahmedabad,Gujarat,23,Marathi|English,249,4.9,,Flipkart,74
+VEN0236,Parvati Yadav,Artisan Toys,Dharwad,Tamil Nadu,5,Marathi|Telugu,399,3.9,,Flipkart,64
+VEN0237,Meera Kumari,Wooden Crafts,Bangalore,Tamil Nadu,27,English|Marathi|Telugu,392,4.3,,Amazon,71
+VEN0238,Anitha Kumar,Wooden Crafts,Mangalore,Karnataka,26,Telugu|Kannada,250,4.3,,Meesho,77
+VEN0239,Asha Kumari,Bags,Ahmedabad,Gujarat,22,English|Telugu,66,4.0,Bags,Local Market,72
+VEN0240,Meera Kumari,Paintings,Varanasi,Maharashtra,25,Kannada|Marathi,230,4.1,,WhatsApp,81
+VEN0241,Parvati Yadav,Paintings,Dharwad,Uttar Pradesh,12,Bengali,26,4.9,,Amazon,89
+VEN0242,Bhavana Devi,Bags,Gadag,Odisha,29,Bengali,153,4.8,,Amazon,66
+VEN0243,Parvati Yadav,Pottery,Varanasi,Rajasthan,27,Hindi,275,4.0,,Meesho,61
+VEN0244,Meera Kumari,Jewelry,Chennai,Odisha,20,Kannada,475,4.1,,WhatsApp,76
+VEN0245,Parvati Yadav,Wooden Crafts,Mangalore,Gujarat,3,Bengali|Telugu,155,4.6,Wooden Crafts,Meesho,70
+VEN0246,Manjula Reddy,Textiles,Bidar,Gujarat,16,Telugu|Marathi|Hindi,414,4.4,Textiles,Etsy,66
+VEN0247,Shanta Bai,Bags,Bidar,Karnataka,14,English|Telugu,109,4.9,Bags,Local Market,69
+VEN0248,Kamala Menon,Textiles,Ahmedabad,Telangana,26,English|Telugu|Kannada,112,4.9,,Flipkart,80
+VEN0249,Anitha Kumar,Crochet,Kolkata,Telangana,26,English|Hindi|Tamil,269,4.8,,Local Market,77
+VEN0250,Parvati Yadav,Bamboo Crafts,Chennai,Gujarat,6,Bengali|Telugu,151,4.6,Bamboo Crafts,Etsy,71
+VEN0251,Geeta Ben,Pottery,Mangalore,Odisha,12,Kannada,376,3.8,Pottery,Local Market,80
+VEN0252,Sangeetha Rao,Bags,Raichur,Telangana,9,Marathi|Tamil|English,50,4.6,,Meesho,91
+VEN0253,Lakshmi Bai,Jewelry,Jaipur,Tamil Nadu,12,Bengali|Marathi|Hindi,11,4.0,,Amazon,77
+VEN0254,Kavitha Nair,Wooden Crafts,Hyderabad,Madhya Pradesh,4,Kannada|Tamil,495,4.8,,Amazon,94
+VEN0255,Kavitha Nair,Pottery,Kolkata,Gujarat,13,English,253,4.0,,WhatsApp,65
+VEN0256,Meera Kumari,Paintings,Gadag,Telangana,28,Kannada,477,4.5,,Flipkart,89
+VEN0257,Usha Devi,Paintings,Raichur,Rajasthan,29,Tamil|Bengali|Kannada,425,5.0,Paintings,Amazon,69
+VEN0258,Priya Gowda,Textiles,Kolkata,Rajasthan,11,Tamil|Marathi|Hindi,96,4.3,,Amazon,70
+VEN0259,Asha Kumari,Bags,Bagalkot,Tamil Nadu,24,Marathi|Telugu,395,3.9,,Flipkart,86
+VEN0260,Parvati Yadav,Textiles,Bellary,Karnataka,4,Bengali|Telugu,381,4.4,,Amazon,67
+VEN0261,Saraswati Patil,Jewelry,Mangalore,Tamil Nadu,16,Kannada,303,4.2,Jewelry,Meesho,87
+VEN0262,Anitha Kumar,Bags,Jaipur,Karnataka,22,Kannada|Tamil|Hindi,440,4.0,,Amazon,66
+VEN0263,Anitha Kumar,Pottery,Bhubaneswar,Uttar Pradesh,16,Kannada|Marathi,144,4.9,,Meesho,65
+VEN0264,Usha Devi,Paintings,Mangalore,Maharashtra,13,Hindi|Bengali|Tamil,216,3.9,,Flipkart,82
+VEN0265,Radha Devi,Wooden Crafts,Gadag,Tamil Nadu,14,Marathi|Telugu,298,4.1,,Meesho,64
+VEN0266,Bhavana Devi,Bamboo Crafts,Bellary,Uttar Pradesh,21,Kannada|Telugu,111,4.1,Bamboo Crafts,Instagram,73
+VEN0267,Meera Kumari,Artisan Toys,Raichur,Karnataka,11,Kannada|Marathi|Hindi,425,4.0,,Etsy,82
+VEN0268,Asha Kumari,Bamboo Crafts,Tumkur,West Bengal,27,Telugu|Marathi,18,4.7,Bamboo Crafts,Meesho,94
+VEN0269,Shanta Bai,Bags,Gadag,Maharashtra,7,Bengali,32,4.3,Bags,Meesho,96
+VEN0270,Usha Devi,Crochet,Bagalkot,Uttar Pradesh,30,Marathi|Kannada,452,4.5,Crochet,Amazon,85
+VEN0271,Bhavana Devi,Crochet,Varanasi,Telangana,9,English|Telugu|Marathi,374,4.8,Crochet,Amazon,100
+VEN0272,Manjula Reddy,Jewelry,Bagalkot,Madhya Pradesh,24,Hindi|English|Marathi,204,4.1,,Amazon,81
+VEN0273,Usha Devi,Wooden Crafts,Bidar,Karnataka,24,Marathi|Hindi|English,433,4.2,Wooden Crafts,Amazon,97
+VEN0274,Bhavana Devi,Jewelry,Dharwad,Odisha,18,Kannada,289,4.1,,Meesho,99
+VEN0275,Saraswati Patil,Paintings,Raichur,Odisha,30,Kannada|Marathi,333,4.8,Paintings,Flipkart,64
+VEN0276,Anitha Kumar,Bamboo Crafts,Bidar,Karnataka,24,English|Marathi,24,4.7,,Etsy,94
+VEN0277,Priya Gowda,Bags,Bhubaneswar,Tamil Nadu,9,Telugu|Bengali|Kannada,494,3.9,,Instagram,60
+VEN0278,Meera Kumari,Home Decor,Kalaburagi,Tamil Nadu,11,Bengali|Telugu,165,4.7,Home Decor,WhatsApp,82
+VEN0279,Priya Gowda,Jewelry,Kolkata,Odisha,9,Kannada|Telugu,233,3.8,Jewelry,Amazon,96
+VEN0280,Bhavana Devi,Bamboo Crafts,Mangalore,Maharashtra,6,Tamil,138,4.6,Bamboo Crafts,Instagram,86
+VEN0281,Radha Devi,Bamboo Crafts,Kolkata,Telangana,1,Bengali|Telugu|English,423,4.2,,Instagram,81
+VEN0282,Bhavana Devi,Home Decor,Bagalkot,Gujarat,8,Tamil|Marathi|English,483,4.3,Home Decor,Local Market,99
+VEN0283,Parvati Yadav,Crochet,Mangalore,Telangana,6,Telugu|Tamil|English,260,4.5,,Local Market,82
+VEN0284,Rekha Nair,Paintings,Dharwad,Gujarat,27,English|Tamil|Hindi,281,3.9,,Flipkart,70
+VEN0285,Usha Devi,Wooden Crafts,Bhubaneswar,Tamil Nadu,17,Telugu,458,5.0,Wooden Crafts,WhatsApp,94
+VEN0286,Radha Devi,Home Decor,Dharwad,Telangana,12,Marathi|Kannada|Telugu,446,4.4,,Meesho,79
+VEN0287,Anitha Kumar,Wooden Crafts,Varanasi,Madhya Pradesh,17,English,480,4.3,,Etsy,93
+VEN0288,Usha Devi,Wooden Crafts,Bidar,Rajasthan,28,English|Marathi,221,4.9,,Flipkart,94
+VEN0289,Asha Kumari,Bags,Bhubaneswar,Maharashtra,14,English,364,4.1,,Meesho,71
+VEN0290,Kamala Menon,Textiles,Mysore,Odisha,1,Tamil|Bengali,44,4.1,,Amazon,71
+VEN0291,Asha Kumari,Bags,Tumkur,Karnataka,6,Bengali,134,4.6,,Instagram,61
+VEN0292,Shanta Bai,Jewelry,Mysore,Rajasthan,16,English|Tamil,314,4.5,Jewelry,Instagram,97
+VEN0293,Sangeetha Rao,Wooden Crafts,Bidar,Rajasthan,5,English|Hindi|Kannada,462,4.5,,WhatsApp,77
+VEN0294,Parvati Yadav,Artisan Toys,Raichur,Karnataka,3,Marathi|Hindi|Tamil,268,4.9,,Flipkart,69
+VEN0295,Manjula Reddy,Artisan Toys,Bangalore,Madhya Pradesh,7,Telugu|Tamil,349,4.1,Artisan Toys,Flipkart,87
+VEN0296,Asha Kumari,Textiles,Chennai,Uttar Pradesh,9,Hindi|English|Telugu,175,3.8,Textiles,Instagram,96
+VEN0297,Manjula Reddy,Home Decor,Lucknow,Rajasthan,6,Hindi,272,4.6,Home Decor,Amazon,62
+VEN0298,Anitha Kumar,Artisan Toys,Bellary,Odisha,26,Tamil|Marathi,458,4.1,,Local Market,87
+VEN0299,Usha Devi,Paintings,Bidar,Odisha,29,Tamil|Kannada|Bengali,416,4.0,Paintings,Instagram,86
+VEN0300,Rekha Nair,Artisan Toys,Hubli,Maharashtra,14,Marathi,245,4.3,Artisan Toys,Local Market,62
+VEN0301,Sunita Sharma,Bags,Bangalore,Odisha,4,Hindi|Bengali|English,499,4.3,,WhatsApp,93
+VEN0302,Rekha Nair,Bamboo Crafts,Bangalore,Karnataka,19,Hindi|Bengali|English,273,4.4,Bamboo Crafts,WhatsApp,64
+VEN0303,Sunita Sharma,Artisan Toys,Kolkata,Madhya Pradesh,13,Hindi|Bengali|English,116,4.3,Artisan Toys,Instagram,76
+VEN0304,Usha Devi,Crochet,Bidar,Telangana,1,Marathi|Bengali|Hindi,81,3.8,,Meesho,95
+VEN0305,Sangeetha Rao,Jewelry,Bhubaneswar,West Bengal,13,Hindi|Bengali|Tamil,66,4.1,,Flipkart,82
+VEN0306,Usha Devi,Wooden Crafts,Raichur,Rajasthan,1,Hindi,375,5.0,,Flipkart,77
+VEN0307,Vijaya Lakshmi,Home Decor,Kolkata,Uttar Pradesh,15,Tamil|Marathi|Bengali,431,5.0,,WhatsApp,92
+VEN0308,Kavitha Nair,Jewelry,Jaipur,Uttar Pradesh,20,Telugu|Bengali,41,4.2,,Amazon,89
+VEN0309,Sunita Sharma,Artisan Toys,Lucknow,Madhya Pradesh,21,Kannada,425,4.4,,Local Market,74
+VEN0310,Asha Kumari,Bags,Dharwad,Odisha,16,Telugu,55,4.8,,Etsy,100
+VEN0311,Sunita Sharma,Crochet,Kalaburagi,Gujarat,3,Tamil,200,4.7,,Amazon,75
+VEN0312,Usha Devi,Artisan Toys,Gadag,Odisha,28,Telugu,346,4.1,,Instagram,76
+VEN0313,Rekha Nair,Textiles,Tumkur,Uttar Pradesh,3,Marathi|Bengali|Kannada,108,3.9,,Amazon,71
+VEN0314,Shanta Bai,Home Decor,Hubli,Rajasthan,9,English|Telugu,180,4.3,Home Decor,Flipkart,98
+VEN0315,Savitri Devi,Textiles,Gadag,Karnataka,26,Hindi,45,4.4,,Local Market,78
+VEN0316,Savitri Devi,Artisan Toys,Chennai,Odisha,26,Tamil,204,4.5,,Local Market,88
+VEN0317,Rekha Nair,Artisan Toys,Bagalkot,Karnataka,5,Tamil,99,5.0,,Meesho,79
+VEN0318,Radha Devi,Artisan Toys,Bangalore,Rajasthan,23,Bengali|Telugu,252,3.8,,Instagram,70
+VEN0319,Vijaya Lakshmi,Pottery,Lucknow,Uttar Pradesh,15,Marathi,67,4.1,,Local Market,73
+VEN0320,Parvati Yadav,Jewelry,Gadag,Odisha,17,Kannada|Hindi,189,4.6,Jewelry,Instagram,90
+VEN0321,Geeta Ben,Home Decor,Gadag,Uttar Pradesh,4,Hindi|English,404,4.4,,Amazon,100
+VEN0322,Priya Gowda,Bags,Bhubaneswar,Madhya Pradesh,11,Bengali|English|Hindi,326,4.8,Bags,WhatsApp,79
+VEN0323,Vijaya Lakshmi,Crochet,Bangalore,Gujarat,10,Telugu|English|Marathi,409,4.2,,Flipkart,63
+VEN0324,Vijaya Lakshmi,Bamboo Crafts,Bidar,Odisha,6,Marathi|Kannada,141,4.3,,Local Market,77
+VEN0325,Anitha Kumar,Wooden Crafts,Jaipur,Rajasthan,15,Tamil,97,4.7,Wooden Crafts,Instagram,63
+VEN0326,Sunita Sharma,Home Decor,Gadag,Gujarat,22,Bengali|Marathi,37,4.6,,Meesho,93
+VEN0327,Sangeetha Rao,Jewelry,Bangalore,West Bengal,15,Hindi|Bengali,442,4.9,,Local Market,69
+VEN0328,Parvati Yadav,Home Decor,Gadag,Gujarat,8,Telugu|Bengali|Kannada,167,4.3,,Etsy,73
+VEN0329,Anitha Kumar,Crochet,Bangalore,Maharashtra,11,English|Bengali|Hindi,131,4.2,,Etsy,97
+VEN0330,Geeta Ben,Jewelry,Tumkur,West Bengal,12,Hindi|English|Bengali,202,4.0,,Instagram,81
+VEN0331,Lakshmi Bai,Home Decor,Bhubaneswar,Tamil Nadu,12,Bengali|Telugu|Hindi,488,4.9,Home Decor,Etsy,70
+VEN0332,Usha Devi,Paintings,Lucknow,Uttar Pradesh,10,English,188,4.6,Paintings,WhatsApp,82
+VEN0333,Manjula Reddy,Artisan Toys,Bangalore,Uttar Pradesh,27,Kannada|English,175,4.4,Artisan Toys,Etsy,73
+VEN0334,Sangeetha Rao,Pottery,Gadag,Odisha,4,Kannada|English|Bengali,417,4.3,Pottery,WhatsApp,84
+VEN0335,Asha Kumari,Paintings,Kolkata,Rajasthan,30,Kannada,207,4.5,,Amazon,63
+VEN0336,Anitha Kumar,Pottery,Jaipur,Uttar Pradesh,7,Telugu|Tamil,343,4.9,,WhatsApp,85
+VEN0337,Rekha Nair,Bamboo Crafts,Bagalkot,West Bengal,14,English|Bengali|Kannada,365,4.7,,Flipkart,71
+VEN0338,Kamala Menon,Bags,Chennai,Telangana,17,Marathi|Hindi,496,4.8,,Instagram,67
+VEN0339,Kamala Menon,Home Decor,Jaipur,Madhya Pradesh,7,Marathi,281,3.9,Home Decor,Local Market,87
+VEN0340,Kamala Menon,Crochet,Bagalkot,Gujarat,26,Hindi,358,4.3,,Etsy,83
+VEN0341,Priya Gowda,Artisan Toys,Dharwad,Odisha,12,Marathi|Kannada|Bengali,90,4.4,,Instagram,88
+VEN0342,Bhavana Devi,Jewelry,Hubli,Madhya Pradesh,18,Bengali,150,4.3,,Amazon,60
+VEN0343,Lakshmi Bai,Bags,Varanasi,West Bengal,6,Tamil|Kannada,246,4.8,,Local Market,72
+VEN0344,Radha Devi,Wooden Crafts,Mysore,West Bengal,4,English|Marathi|Hindi,246,4.5,,Local Market,68
+VEN0345,Anitha Kumar,Wooden Crafts,Bhubaneswar,Maharashtra,30,Telugu|Bengali,276,4.5,Wooden Crafts,Amazon,97
+VEN0346,Priya Gowda,Crochet,Tumkur,Telangana,6,Kannada|Marathi,244,4.9,,Local Market,72
+VEN0347,Saraswati Patil,Pottery,Mangalore,Telangana,9,Bengali,383,4.3,Pottery,Etsy,77
+VEN0348,Saraswati Patil,Home Decor,Tumkur,Gujarat,23,English|Hindi,465,4.2,Home Decor,Instagram,65
+VEN0349,Anitha Kumar,Bags,Dharwad,Telangana,26,English|Hindi|Tamil,285,4.8,,Amazon,66
+VEN0350,Sunita Sharma,Pottery,Varanasi,West Bengal,15,Telugu,19,4.8,Pottery,Meesho,87
+VEN0351,Sangeetha Rao,Pottery,Dharwad,Maharashtra,13,Tamil|Bengali|Telugu,53,4.4,,WhatsApp,95
+VEN0352,Savitri Devi,Bags,Ahmedabad,Gujarat,25,Kannada,399,4.4,Bags,Local Market,92
+VEN0353,Shanta Bai,Bamboo Crafts,Varanasi,Maharashtra,24,English|Kannada|Hindi,12,4.4,,Amazon,74
+VEN0354,Manjula Reddy,Home Decor,Raichur,Gujarat,29,Kannada|Hindi|Marathi,271,4.1,Home Decor,Instagram,70
+VEN0355,Anitha Kumar,Bamboo Crafts,Lucknow,Odisha,5,Marathi|Telugu,213,4.1,,Local Market,67
+VEN0356,Meera Kumari,Home Decor,Jaipur,Telangana,11,Kannada|Bengali,69,3.9,,Meesho,97
+VEN0357,Meera Kumari,Pottery,Bidar,West Bengal,28,Kannada|Telugu,220,4.8,Pottery,WhatsApp,95
+VEN0358,Geeta Ben,Home Decor,Hyderabad,Uttar Pradesh,1,Tamil|Marathi,432,4.4,,Local Market,99
+VEN0359,Savitri Devi,Crochet,Kolkata,Madhya Pradesh,12,English|Hindi|Tamil,466,4.3,,Meesho,70
+VEN0360,Anitha Kumar,Artisan Toys,Bagalkot,West Bengal,30,Telugu|English|Kannada,490,4.6,,WhatsApp,87
+VEN0361,Bhavana Devi,Paintings,Kolkata,Tamil Nadu,7,Telugu,59,4.9,Paintings,Amazon,76
+VEN0362,Kamala Menon,Bamboo Crafts,Jaipur,Telangana,1,Telugu,51,4.9,,Instagram,75
+VEN0363,Kavitha Nair,Pottery,Ahmedabad,Gujarat,11,Telugu|Kannada|Bengali,361,4.4,,Instagram,64
+VEN0364,Meera Kumari,Pottery,Bhubaneswar,Karnataka,10,Telugu|Tamil,156,4.4,Pottery,Meesho,94
+VEN0365,Lakshmi Bai,Pottery,Kalaburagi,Maharashtra,16,Tamil|Kannada|Marathi,296,4.7,,Amazon,72
+VEN0366,Meera Kumari,Pottery,Kolkata,West Bengal,9,Kannada|Marathi,492,4.1,,Etsy,91
+VEN0367,Radha Devi,Paintings,Bangalore,Odisha,21,Kannada,272,4.4,,Amazon,84
+VEN0368,Priya Gowda,Bags,Kalaburagi,Maharashtra,20,Marathi,362,4.8,,Meesho,92
+VEN0369,Rekha Nair,Bamboo Crafts,Bidar,Tamil Nadu,4,Telugu,158,4.9,Bamboo Crafts,Local Market,68
+VEN0370,Rekha Nair,Textiles,Bellary,Maharashtra,26,Marathi,272,4.1,,Local Market,79
+VEN0371,Manjula Reddy,Textiles,Hyderabad,Tamil Nadu,26,Hindi,282,4.0,Textiles,Local Market,76
+VEN0372,Lakshmi Bai,Wooden Crafts,Bangalore,Uttar Pradesh,19,Telugu,197,4.7,,Local Market,81
+VEN0373,Asha Kumari,Home Decor,Bidar,Gujarat,5,Telugu|English|Marathi,150,4.9,,Meesho,73
+VEN0374,Kamala Menon,Textiles,Jaipur,Telangana,6,Bengali,105,4.8,Textiles,Flipkart,68
+VEN0375,Kavitha Nair,Artisan Toys,Hubli,Gujarat,10,Marathi|Tamil|Hindi,403,4.7,,Amazon,74
+VEN0376,Savitri Devi,Jewelry,Hyderabad,Gujarat,24,Marathi,131,4.1,,Flipkart,63
+VEN0377,Vijaya Lakshmi,Crochet,Chennai,Maharashtra,20,Hindi,478,4.1,,Meesho,76
+VEN0378,Parvati Yadav,Pottery,Dharwad,Gujarat,17,Telugu|Hindi,487,4.7,,Instagram,84
+VEN0379,Lakshmi Bai,Wooden Crafts,Kolkata,Maharashtra,20,Bengali,343,3.9,,WhatsApp,60
+VEN0380,Parvati Yadav,Artisan Toys,Bangalore,West Bengal,24,Bengali,324,4.2,Artisan Toys,Local Market,69
+VEN0381,Parvati Yadav,Bags,Bellary,Telangana,11,Bengali|Telugu|English,396,4.5,Bags,Amazon,71
+VEN0382,Usha Devi,Crochet,Lucknow,Madhya Pradesh,22,Hindi|Marathi,173,4.2,Crochet,Local Market,67
+VEN0383,Priya Gowda,Crochet,Bellary,Uttar Pradesh,26,Hindi|Marathi|English,128,4.3,,Etsy,66
+VEN0384,Anitha Kumar,Crochet,Bangalore,Gujarat,21,Kannada|Telugu,338,4.3,Crochet,Instagram,75
+VEN0385,Sangeetha Rao,Pottery,Bagalkot,Uttar Pradesh,6,Tamil|English,72,4.5,Pottery,Flipkart,90
+VEN0386,Shanta Bai,Artisan Toys,Gadag,Madhya Pradesh,2,Kannada|Tamil|Hindi,57,4.4,Artisan Toys,Amazon,77
+VEN0387,Rekha Nair,Textiles,Hyderabad,Karnataka,28,Telugu|English,119,4.1,,Local Market,74
+VEN0388,Shanta Bai,Home Decor,Bhubaneswar,Odisha,3,Telugu|Kannada,30,4.7,Home Decor,Meesho,82
+VEN0389,Meera Kumari,Paintings,Tumkur,Tamil Nadu,20,Tamil|Hindi|English,269,4.7,,Meesho,65
+VEN0390,Sunita Sharma,Bags,Chennai,Madhya Pradesh,14,Bengali,29,4.9,Bags,Instagram,64
+VEN0391,Asha Kumari,Pottery,Bhubaneswar,Odisha,3,Telugu|Bengali,467,4.7,,Amazon,69
+VEN0392,Manjula Reddy,Artisan Toys,Hyderabad,Rajasthan,11,English|Telugu|Bengali,231,4.8,Artisan Toys,Local Market,93
+VEN0393,Asha Kumari,Artisan Toys,Gadag,Rajasthan,3,Kannada|Tamil,25,4.8,Artisan Toys,Meesho,78
+VEN0394,Shanta Bai,Wooden Crafts,Kolkata,Telangana,16,Tamil|Kannada,310,4.1,Wooden Crafts,Flipkart,89
+VEN0395,Usha Devi,Bags,Dharwad,Tamil Nadu,27,Telugu,67,3.9,Bags,Meesho,88
+VEN0396,Sangeetha Rao,Jewelry,Hyderabad,Gujarat,2,Bengali|Tamil|Hindi,340,4.3,,Meesho,75
+VEN0397,Geeta Ben,Jewelry,Bangalore,Karnataka,4,Telugu|English,364,4.1,,Etsy,100
+VEN0398,Kavitha Nair,Pottery,Lucknow,Uttar Pradesh,1,Bengali,254,4.9,Pottery,Local Market,87
+VEN0399,Meera Kumari,Bamboo Crafts,Tumkur,Rajasthan,22,Telugu|Kannada,266,4.5,Bamboo Crafts,Local Market,95
+VEN0400,Rekha Nair,Textiles,Kalaburagi,Rajasthan,24,Marathi,6,4.7,Textiles,Amazon,64
+VEN0401,Savitri Devi,Textiles,Raichur,Uttar Pradesh,13,Telugu|Bengali|Tamil,141,4.5,Textiles,Flipkart,73
+VEN0402,Anitha Kumar,Artisan Toys,Varanasi,Uttar Pradesh,11,English|Bengali|Telugu,149,4.8,,Meesho,68
+VEN0403,Saraswati Patil,Crochet,Ahmedabad,Rajasthan,11,Kannada|Telugu,377,3.9,,Flipkart,81
+VEN0404,Anitha Kumar,Bamboo Crafts,Mangalore,Madhya Pradesh,2,Marathi|Tamil|Bengali,464,4.6,Bamboo Crafts,Flipkart,89
+VEN0405,Anitha Kumar,Home Decor,Bagalkot,Uttar Pradesh,1,Kannada|Tamil|Telugu,381,3.8,Home Decor,Amazon,72
+VEN0406,Lakshmi Bai,Bamboo Crafts,Hubli,Rajasthan,2,Kannada,291,4.0,,Flipkart,89
+VEN0407,Vijaya Lakshmi,Crochet,Kolkata,Telangana,6,Marathi|Telugu|Kannada,140,4.0,Crochet,WhatsApp,81
+VEN0408,Kamala Menon,Textiles,Varanasi,Rajasthan,20,English,36,4.9,,Flipkart,65
+VEN0409,Savitri Devi,Jewelry,Bellary,Odisha,16,English|Bengali,60,4.9,,Flipkart,79
+VEN0410,Savitri Devi,Bamboo Crafts,Kalaburagi,West Bengal,27,English|Marathi|Telugu,148,4.8,,Meesho,62
+VEN0411,Rekha Nair,Paintings,Bellary,Maharashtra,6,Telugu,11,4.7,,Meesho,92
+VEN0412,Rekha Nair,Textiles,Tumkur,Rajasthan,24,Tamil|Kannada,24,3.9,Textiles,Amazon,87
+VEN0413,Meera Kumari,Bamboo Crafts,Bagalkot,West Bengal,19,Hindi|Bengali,255,4.0,,Instagram,72
+VEN0414,Manjula Reddy,Crochet,Lucknow,Uttar Pradesh,1,Bengali|English,64,4.1,,Meesho,67
+VEN0415,Radha Devi,Pottery,Hubli,Telangana,18,Bengali|Telugu,375,3.8,,WhatsApp,81
+VEN0416,Usha Devi,Artisan Toys,Ahmedabad,Rajasthan,8,English|Tamil,432,4.7,Artisan Toys,Flipkart,97
+VEN0417,Meera Kumari,Paintings,Raichur,Karnataka,1,Tamil|Kannada|Telugu,298,4.7,,Meesho,94
+VEN0418,Rekha Nair,Pottery,Mangalore,Odisha,12,Tamil|Bengali|Kannada,292,4.2,,Flipkart,80
+VEN0419,Savitri Devi,Home Decor,Varanasi,Uttar Pradesh,22,English|Marathi|Kannada,491,4.9,Home Decor,Instagram,92
+VEN0420,Priya Gowda,Bamboo Crafts,Kalaburagi,Karnataka,16,Hindi|Kannada,88,4.4,,Amazon,64
+VEN0421,Kamala Menon,Jewelry,Mysore,West Bengal,11,Telugu|Tamil|English,411,4.8,,Flipkart,84
+VEN0422,Anitha Kumar,Jewelry,Hubli,Rajasthan,9,Telugu|English|Hindi,195,4.9,,Local Market,76
+VEN0423,Sangeetha Rao,Crochet,Jaipur,Tamil Nadu,8,Telugu|English|Kannada,80,4.4,,Amazon,62
+VEN0424,Priya Gowda,Textiles,Ahmedabad,Odisha,23,Marathi,237,4.2,Textiles,WhatsApp,61
+VEN0425,Priya Gowda,Textiles,Varanasi,Uttar Pradesh,17,Marathi|English|Tamil,124,4.9,,Etsy,82
+VEN0426,Lakshmi Bai,Pottery,Bangalore,Gujarat,13,Bengali|Kannada,297,4.5,,Instagram,91
+VEN0427,Parvati Yadav,Artisan Toys,Bagalkot,Gujarat,8,Telugu|Kannada|English,137,4.2,,Etsy,87
+VEN0428,Geeta Ben,Artisan Toys,Varanasi,Madhya Pradesh,17,English|Telugu,259,4.2,Artisan Toys,Local Market,81
+VEN0429,Bhavana Devi,Bags,Gadag,Tamil Nadu,16,Hindi|Telugu,61,4.9,,Flipkart,73
+VEN0430,Lakshmi Bai,Crochet,Bellary,Rajasthan,4,Marathi|Kannada|Tamil,207,4.7,,Meesho,65
+VEN0431,Sangeetha Rao,Crochet,Bhubaneswar,Maharashtra,18,English,303,4.0,,Local Market,91
+VEN0432,Kavitha Nair,Paintings,Gadag,Karnataka,4,Hindi|Tamil,30,4.0,Paintings,Amazon,77
+VEN0433,Manjula Reddy,Textiles,Bhubaneswar,Odisha,19,Tamil,81,4.9,,Amazon,95
+VEN0434,Meera Kumari,Textiles,Lucknow,Uttar Pradesh,13,Tamil,346,4.9,,Amazon,93
+VEN0435,Asha Kumari,Textiles,Varanasi,Karnataka,7,English|Bengali|Hindi,446,4.6,Textiles,Flipkart,95
+VEN0436,Asha Kumari,Crochet,Bidar,Gujarat,6,Bengali|Kannada|Tamil,263,4.4,,Meesho,81
+VEN0437,Anitha Kumar,Home Decor,Chennai,Uttar Pradesh,24,Hindi|Bengali|Telugu,128,4.5,Home Decor,Instagram,64
+VEN0438,Priya Gowda,Bags,Kalaburagi,Maharashtra,3,English|Kannada,449,4.3,,Etsy,97
+VEN0439,Bhavana Devi,Jewelry,Ahmedabad,Uttar Pradesh,9,Tamil|English|Marathi,317,4.8,Jewelry,Etsy,60
+VEN0440,Savitri Devi,Wooden Crafts,Bidar,Rajasthan,9,Telugu|Bengali,436,4.3,Wooden Crafts,Meesho,77
+VEN0441,Anitha Kumar,Pottery,Bellary,Odisha,28,Hindi|Kannada,476,4.0,,WhatsApp,67
+VEN0442,Bhavana Devi,Wooden Crafts,Hubli,West Bengal,25,English,447,4.4,,WhatsApp,81
+VEN0443,Meera Kumari,Bamboo Crafts,Dharwad,Rajasthan,4,Bengali,31,4.0,Bamboo Crafts,Instagram,65
+VEN0444,Priya Gowda,Bags,Varanasi,Madhya Pradesh,12,Marathi|Hindi|Bengali,389,4.5,,Etsy,75
+VEN0445,Vijaya Lakshmi,Home Decor,Kolkata,Madhya Pradesh,7,English|Telugu|Hindi,409,4.4,,WhatsApp,87
+VEN0446,Vijaya Lakshmi,Bags,Gadag,Odisha,6,Kannada|English,141,4.3,,Local Market,73
+VEN0447,Bhavana Devi,Textiles,Hubli,Uttar Pradesh,21,Telugu,288,5.0,Textiles,Flipkart,90
+VEN0448,Shanta Bai,Home Decor,Bellary,West Bengal,20,Marathi|English,374,3.8,,Etsy,66
+VEN0449,Priya Gowda,Artisan Toys,Hubli,Maharashtra,20,Telugu|English|Marathi,101,4.6,,Instagram,67
+VEN0450,Radha Devi,Paintings,Mysore,Maharashtra,16,Kannada,332,4.4,,WhatsApp,81
+VEN0451,Asha Kumari,Bags,Bellary,Gujarat,20,Telugu|Marathi|Bengali,262,4.2,,Etsy,80
+VEN0452,Sangeetha Rao,Artisan Toys,Bagalkot,Uttar Pradesh,2,English,240,4.1,,WhatsApp,82
+VEN0453,Geeta Ben,Pottery,Hyderabad,Karnataka,30,Kannada|Hindi|Marathi,204,4.2,Pottery,WhatsApp,93
+VEN0454,Sangeetha Rao,Bamboo Crafts,Raichur,Odisha,15,Hindi,149,4.8,Bamboo Crafts,Instagram,63
+VEN0455,Kavitha Nair,Wooden Crafts,Raichur,Maharashtra,22,Telugu,95,4.8,,Flipkart,73
+VEN0456,Sunita Sharma,Pottery,Gadag,Odisha,28,Telugu|English,152,4.1,,Instagram,93
+VEN0457,Usha Devi,Artisan Toys,Kalaburagi,Rajasthan,3,Telugu|Kannada,339,4.7,,Local Market,90
+VEN0458,Saraswati Patil,Jewelry,Hyderabad,Madhya Pradesh,30,Bengali|Telugu,64,4.2,Jewelry,Meesho,73
+VEN0459,Meera Kumari,Jewelry,Hubli,Maharashtra,16,Marathi|Telugu,105,4.8,,Etsy,91
+VEN0460,Geeta Ben,Home Decor,Ahmedabad,Tamil Nadu,8,Tamil|Hindi|Marathi,342,4.5,Home Decor,WhatsApp,85
+VEN0461,Geeta Ben,Paintings,Gadag,Maharashtra,27,Hindi,308,4.8,,Instagram,90
+VEN0462,Savitri Devi,Bags,Bagalkot,Uttar Pradesh,10,Kannada|Tamil|English,119,4.8,,Meesho,77
+VEN0463,Vijaya Lakshmi,Bags,Bellary,Gujarat,18,Telugu|Kannada|Hindi,381,4.3,,Local Market,95
+VEN0464,Geeta Ben,Bamboo Crafts,Dharwad,Maharashtra,30,Hindi|Marathi,134,4.7,Bamboo Crafts,Meesho,78
+VEN0465,Bhavana Devi,Pottery,Hyderabad,Madhya Pradesh,29,Hindi|Marathi,109,4.4,,Etsy,76
+VEN0466,Shanta Bai,Paintings,Kalaburagi,Odisha,6,Marathi|Tamil,287,4.6,,Meesho,84
+VEN0467,Shanta Bai,Pottery,Chennai,Madhya Pradesh,19,Hindi|Marathi,35,4.1,,Etsy,64
+VEN0468,Radha Devi,Pottery,Lucknow,Rajasthan,30,English|Kannada,259,4.1,,Etsy,80
+VEN0469,Parvati Yadav,Jewelry,Bellary,West Bengal,14,Hindi|Telugu,85,4.8,,Local Market,86
+VEN0470,Anitha Kumar,Jewelry,Chennai,Maharashtra,2,Marathi|Kannada,36,4.3,,Amazon,96
+VEN0471,Saraswati Patil,Textiles,Bagalkot,Rajasthan,21,Bengali|Marathi,273,4.2,,Etsy,77
+VEN0472,Rekha Nair,Artisan Toys,Dharwad,Tamil Nadu,15,English|Telugu,429,4.5,,Flipkart,68
+VEN0473,Shanta Bai,Textiles,Hubli,Uttar Pradesh,9,Marathi,437,4.2,Textiles,Flipkart,89
+VEN0474,Bhavana Devi,Crochet,Bidar,Telangana,10,Kannada,128,4.2,,Amazon,81
+VEN0475,Usha Devi,Wooden Crafts,Bangalore,Gujarat,28,Telugu|Kannada|Bengali,91,4.8,Wooden Crafts,Meesho,75
+VEN0476,Kamala Menon,Home Decor,Bagalkot,West Bengal,7,Kannada|English|Marathi,252,4.0,,Local Market,89
+VEN0477,Kavitha Nair,Artisan Toys,Bidar,West Bengal,17,Kannada|Marathi,454,4.2,Artisan Toys,WhatsApp,100
+VEN0478,Vijaya Lakshmi,Artisan Toys,Raichur,Tamil Nadu,13,Tamil|Marathi|Bengali,261,4.6,,Etsy,61
+VEN0479,Savitri Devi,Textiles,Raichur,Madhya Pradesh,7,Kannada|Bengali,390,4.0,Textiles,WhatsApp,84
+VEN0480,Usha Devi,Crochet,Bellary,Telangana,30,Kannada|Telugu|Hindi,346,4.1,,Local Market,62
+VEN0481,Parvati Yadav,Paintings,Bidar,Rajasthan,9,Tamil|Bengali,331,4.7,Paintings,Amazon,77
+VEN0482,Geeta Ben,Bags,Kalaburagi,Tamil Nadu,18,Marathi|Tamil|Telugu,455,4.1,,WhatsApp,80
+VEN0483,Bhavana Devi,Pottery,Kolkata,Madhya Pradesh,23,Kannada|Marathi|Hindi,151,4.6,,Etsy,65
+VEN0484,Asha Kumari,Wooden Crafts,Bhubaneswar,Uttar Pradesh,21,English|Tamil|Marathi,149,3.9,,WhatsApp,63
+VEN0485,Asha Kumari,Bags,Hubli,Madhya Pradesh,25,Bengali,116,4.0,,Amazon,74
+VEN0486,Sunita Sharma,Home Decor,Hyderabad,Telangana,3,Hindi,222,4.4,Home Decor,Instagram,68
+VEN0487,Rekha Nair,Jewelry,Varanasi,West Bengal,21,Telugu,248,4.8,,Flipkart,95
+VEN0488,Shanta Bai,Jewelry,Bagalkot,Maharashtra,9,Tamil|Kannada,274,4.5,,WhatsApp,63
+VEN0489,Anitha Kumar,Paintings,Gadag,Telangana,19,Hindi|Tamil|Bengali,473,3.9,,Amazon,72
+VEN0490,Vijaya Lakshmi,Bags,Ahmedabad,West Bengal,9,Marathi,197,3.9,,Amazon,80
+VEN0491,Sangeetha Rao,Bamboo Crafts,Bidar,Odisha,29,Tamil|Hindi,480,4.0,,Instagram,92
+VEN0492,Asha Kumari,Textiles,Tumkur,West Bengal,22,Telugu|Marathi,318,4.4,Textiles,WhatsApp,85
+VEN0493,Asha Kumari,Bamboo Crafts,Raichur,Odisha,14,Hindi|Tamil,136,4.5,,WhatsApp,76
+VEN0494,Lakshmi Bai,Bamboo Crafts,Chennai,Rajasthan,13,Tamil|Marathi,395,4.6,,Local Market,76
+VEN0495,Meera Kumari,Crochet,Chennai,West Bengal,8,Marathi,459,4.7,,Etsy,83
+VEN0496,Asha Kumari,Bags,Lucknow,Telangana,29,Kannada|Hindi|Tamil,130,4.1,Bags,Local Market,89
+VEN0497,Vijaya Lakshmi,Home Decor,Bangalore,Madhya Pradesh,15,Hindi|Bengali,252,4.1,,Amazon,76
+VEN0498,Vijaya Lakshmi,Jewelry,Bidar,Madhya Pradesh,12,Marathi|English,124,4.2,,Local Market,99
+VEN0499,Saraswati Patil,Bags,Gadag,West Bengal,29,Marathi|Hindi|Telugu,361,4.8,Bags,Local Market,86
+VEN0500,Kavitha Nair,Home Decor,Kolkata,Karnataka,19,Hindi,420,3.8,,WhatsApp,86
+VEN0501,Parvati Yadav,Wooden Crafts,Ahmedabad,Rajasthan,18,Tamil,203,3.9,,Etsy,80
+VEN0502,Usha Devi,Artisan Toys,Dharwad,Odisha,17,Kannada|Telugu|Tamil,434,4.1,,Instagram,87
+VEN0503,Saraswati Patil,Wooden Crafts,Raichur,West Bengal,6,Tamil|Kannada|English,15,5.0,,Instagram,96
+VEN0504,Radha Devi,Artisan Toys,Mangalore,Uttar Pradesh,3,Telugu|Hindi,25,4.4,,Instagram,65
+VEN0505,Saraswati Patil,Jewelry,Bhubaneswar,Maharashtra,12,Marathi|Bengali|English,58,4.7,Jewelry,WhatsApp,75
+VEN0506,Radha Devi,Crochet,Bhubaneswar,Uttar Pradesh,16,Kannada|Hindi|Marathi,308,4.7,Crochet,Instagram,60
+VEN0507,Sangeetha Rao,Paintings,Jaipur,Telangana,10,Bengali|English,405,4.9,,WhatsApp,68
+VEN0508,Kavitha Nair,Artisan Toys,Mangalore,Maharashtra,9,Telugu|Marathi|Bengali,279,4.9,,Meesho,99
+VEN0509,Savitri Devi,Textiles,Gadag,West Bengal,19,Telugu,372,4.5,,WhatsApp,81
+VEN0510,Shanta Bai,Crochet,Bagalkot,Karnataka,12,English|Hindi|Tamil,452,4.8,,Meesho,80
+VEN0511,Shanta Bai,Home Decor,Dharwad,Tamil Nadu,30,Marathi|Hindi|Bengali,82,5.0,,WhatsApp,99
+VEN0512,Rekha Nair,Pottery,Bagalkot,Karnataka,3,Kannada|Bengali,325,3.9,,Local Market,92
+VEN0513,Geeta Ben,Home Decor,Kolkata,Maharashtra,12,Tamil,369,3.8,,Local Market,88
+VEN0514,Asha Kumari,Textiles,Bhubaneswar,West Bengal,17,Kannada|Telugu,92,3.8,Textiles,Instagram,61
+VEN0515,Bhavana Devi,Textiles,Kalaburagi,Karnataka,6,Bengali|Kannada,479,4.6,Textiles,Meesho,99
+VEN0516,Sangeetha Rao,Bags,Chennai,Tamil Nadu,6,Telugu|Hindi,38,4.3,,WhatsApp,92
+VEN0517,Meera Kumari,Bags,Bellary,Tamil Nadu,28,Hindi|Telugu|Marathi,315,4.2,,Local Market,74
+VEN0518,Shanta Bai,Crochet,Lucknow,West Bengal,5,Tamil|Telugu,430,4.2,Crochet,Meesho,99
+VEN0519,Kavitha Nair,Bamboo Crafts,Bagalkot,West Bengal,21,Bengali|Tamil|Marathi,487,3.9,,Local Market,98
+VEN0520,Rekha Nair,Jewelry,Raichur,Odisha,22,Marathi,73,4.6,,Etsy,77
+VEN0521,Kavitha Nair,Wooden Crafts,Bidar,Madhya Pradesh,1,Hindi|Marathi|English,183,4.6,,Flipkart,81
+VEN0522,Manjula Reddy,Pottery,Bidar,Telangana,18,Tamil|Kannada|Marathi,102,4.2,,Meesho,81
+VEN0523,Sunita Sharma,Bags,Raichur,Maharashtra,1,English|Hindi|Telugu,328,4.3,,Amazon,90
+VEN0524,Asha Kumari,Textiles,Bagalkot,Gujarat,24,Tamil,78,4.9,,Etsy,94
+VEN0525,Bhavana Devi,Pottery,Lucknow,Uttar Pradesh,29,Hindi|Marathi|English,115,4.0,,Amazon,82
+VEN0526,Sunita Sharma,Paintings,Bhubaneswar,Maharashtra,30,Bengali,68,3.9,,Meesho,79
+VEN0527,Sangeetha Rao,Bamboo Crafts,Bidar,Karnataka,25,Tamil|Telugu|Bengali,140,3.8,,Local Market,70
+VEN0528,Sunita Sharma,Pottery,Hyderabad,West Bengal,17,Marathi|Bengali|Tamil,419,4.5,,WhatsApp,76
+VEN0529,Rekha Nair,Bags,Hyderabad,Karnataka,13,Telugu|Kannada|Hindi,406,4.4,,WhatsApp,62
+VEN0530,Vijaya Lakshmi,Jewelry,Tumkur,Madhya Pradesh,30,Tamil|Telugu,480,4.5,,WhatsApp,85
+VEN0531,Sunita Sharma,Crochet,Bellary,Gujarat,17,Telugu|Hindi,426,4.0,Crochet,Flipkart,70
+VEN0532,Savitri Devi,Crochet,Bidar,Odisha,30,English,107,3.8,Crochet,Etsy,91
+VEN0533,Manjula Reddy,Home Decor,Kalaburagi,Telangana,26,Telugu|Bengali,346,3.9,,Meesho,69
+VEN0534,Anitha Kumar,Home Decor,Bidar,Telangana,25,Kannada|Telugu,433,4.1,Home Decor,Meesho,70
+VEN0535,Usha Devi,Bamboo Crafts,Tumkur,Uttar Pradesh,26,Bengali,366,4.7,,Etsy,99
+VEN0536,Parvati Yadav,Home Decor,Varanasi,Madhya Pradesh,19,English,393,4.1,,Flipkart,95
+VEN0537,Asha Kumari,Pottery,Kalaburagi,Odisha,14,Hindi|English|Telugu,16,4.5,,WhatsApp,64
+VEN0538,Geeta Ben,Bags,Dharwad,Madhya Pradesh,24,Tamil|Marathi|Kannada,415,3.9,Bags,Local Market,78
+VEN0539,Priya Gowda,Home Decor,Gadag,Rajasthan,18,Tamil|Kannada|English,356,4.6,Home Decor,Instagram,76
+VEN0540,Asha Kumari,Crochet,Raichur,Karnataka,21,Hindi|Marathi|English,496,4.6,,Meesho,68
+VEN0541,Geeta Ben,Bags,Mysore,Telangana,14,English,287,4.9,Bags,Instagram,81
+VEN0542,Kamala Menon,Crochet,Bangalore,Tamil Nadu,10,Bengali|English,175,4.6,Crochet,Amazon,93
+VEN0543,Sangeetha Rao,Crochet,Lucknow,Madhya Pradesh,7,Tamil,494,5.0,Crochet,Etsy,64
+VEN0544,Manjula Reddy,Bamboo Crafts,Varanasi,Maharashtra,9,Hindi|Kannada,262,4.3,,WhatsApp,75
+VEN0545,Savitri Devi,Bags,Chennai,Rajasthan,14,Marathi|Bengali|Hindi,498,4.0,,Etsy,61
+VEN0546,Anitha Kumar,Pottery,Chennai,Maharashtra,23,English,6,4.0,,Meesho,99
+VEN0547,Parvati Yadav,Textiles,Jaipur,Gujarat,11,Bengali,113,4.0,,Local Market,78
+VEN0548,Kamala Menon,Paintings,Kalaburagi,Tamil Nadu,6,English|Kannada|Hindi,350,3.8,,WhatsApp,92
+VEN0549,Savitri Devi,Pottery,Ahmedabad,Maharashtra,20,English,29,4.4,,Local Market,73
+VEN0550,Parvati Yadav,Wooden Crafts,Jaipur,Gujarat,21,Kannada,427,4.5,,Instagram,76
+VEN0551,Vijaya Lakshmi,Home Decor,Gadag,Maharashtra,2,English,50,4.7,Home Decor,Flipkart,64
+VEN0552,Sangeetha Rao,Paintings,Gadag,Odisha,10,Bengali|Telugu,291,4.6,,Meesho,95
+VEN0553,Asha Kumari,Bags,Bidar,Maharashtra,15,Bengali|Marathi,305,5.0,Bags,Local Market,68
+VEN0554,Shanta Bai,Jewelry,Raichur,West Bengal,21,Telugu,205,4.3,,Meesho,93
+VEN0555,Anitha Kumar,Jewelry,Dharwad,Rajasthan,19,Hindi|Bengali|Kannada,468,4.7,,Meesho,79
+VEN0556,Rekha Nair,Crochet,Bidar,Uttar Pradesh,8,Telugu,79,5.0,Crochet,Etsy,88
+VEN0557,Anitha Kumar,Pottery,Bagalkot,Karnataka,21,Marathi,160,4.7,,Instagram,62
+VEN0558,Lakshmi Bai,Paintings,Mysore,Maharashtra,21,Kannada|Marathi|Tamil,115,4.1,Paintings,WhatsApp,85
+VEN0559,Rekha Nair,Bags,Jaipur,Maharashtra,1,Kannada,248,5.0,,Amazon,97
+VEN0560,Bhavana Devi,Wooden Crafts,Bidar,Telangana,28,Bengali|English,172,3.8,,Flipkart,90
+VEN0561,Geeta Ben,Bamboo Crafts,Lucknow,Tamil Nadu,9,Telugu,21,4.9,,Local Market,70
+VEN0562,Kamala Menon,Crochet,Raichur,Gujarat,30,Hindi,110,4.1,Crochet,Local Market,88
+VEN0563,Sunita Sharma,Paintings,Raichur,West Bengal,7,Telugu,181,4.7,,Etsy,94
+VEN0564,Manjula Reddy,Pottery,Jaipur,Uttar Pradesh,14,English|Telugu|Tamil,109,3.8,Pottery,WhatsApp,86
+VEN0565,Parvati Yadav,Crochet,Hubli,Telangana,23,Telugu|Kannada|Bengali,341,3.9,,WhatsApp,68
+VEN0566,Bhavana Devi,Paintings,Varanasi,Rajasthan,19,English|Tamil,121,3.9,Paintings,Amazon,89
+VEN0567,Rekha Nair,Home Decor,Hyderabad,Karnataka,21,Kannada|Hindi|English,99,4.4,,Local Market,82
+VEN0568,Kavitha Nair,Bamboo Crafts,Hubli,Gujarat,19,Tamil|Marathi,373,4.4,,Flipkart,75
+VEN0569,Priya Gowda,Bamboo Crafts,Lucknow,West Bengal,23,Tamil|Kannada,182,4.9,Bamboo Crafts,Amazon,96
+VEN0570,Rekha Nair,Home Decor,Bhubaneswar,Odisha,9,Hindi|Kannada,113,4.6,Home Decor,Flipkart,98
+VEN0571,Radha Devi,Bamboo Crafts,Tumkur,Rajasthan,6,Tamil,218,4.5,,Etsy,81
+VEN0572,Manjula Reddy,Paintings,Bangalore,Odisha,18,Hindi|Kannada,141,4.2,,Etsy,88
+VEN0573,Parvati Yadav,Textiles,Tumkur,Maharashtra,5,Hindi|Kannada,91,4.7,,Flipkart,65
+VEN0574,Meera Kumari,Bags,Mysore,Odisha,10,Bengali,84,4.1,,Flipkart,99
+VEN0575,Sunita Sharma,Home Decor,Tumkur,Gujarat,7,Marathi,405,3.9,,Local Market,83
+VEN0576,Radha Devi,Bags,Dharwad,Telangana,5,Telugu,355,4.1,Bags,Amazon,64
+VEN0577,Usha Devi,Wooden Crafts,Mysore,Odisha,16,Marathi,78,4.2,,WhatsApp,86
+VEN0578,Shanta Bai,Jewelry,Ahmedabad,Odisha,25,Tamil|Hindi,71,4.6,,WhatsApp,95
+VEN0579,Usha Devi,Bamboo Crafts,Mysore,Maharashtra,10,English,35,4.1,,Amazon,69
+VEN0580,Shanta Bai,Crochet,Lucknow,West Bengal,9,Kannada,59,4.6,,Meesho,69
+VEN0581,Bhavana Devi,Textiles,Ahmedabad,West Bengal,7,Telugu,209,4.5,,WhatsApp,60
+VEN0582,Lakshmi Bai,Paintings,Gadag,Gujarat,25,Hindi|Marathi,281,4.5,,WhatsApp,68
+VEN0583,Kamala Menon,Bags,Hyderabad,Tamil Nadu,17,Tamil|Bengali|Telugu,139,4.7,,Amazon,97
+VEN0584,Parvati Yadav,Paintings,Hyderabad,Madhya Pradesh,17,Marathi,391,3.8,,WhatsApp,62
+VEN0585,Manjula Reddy,Paintings,Hyderabad,Telangana,1,Marathi|Bengali,354,4.3,,Instagram,95
+VEN0586,Anitha Kumar,Wooden Crafts,Chennai,West Bengal,30,Tamil,223,3.9,Wooden Crafts,Meesho,96
+VEN0587,Bhavana Devi,Bags,Bagalkot,Telangana,21,Telugu|Tamil|Kannada,481,4.7,,Amazon,74
+VEN0588,Parvati Yadav,Bags,Bangalore,Telangana,17,Marathi|Kannada,456,4.4,Bags,Meesho,93
+VEN0589,Lakshmi Bai,Wooden Crafts,Chennai,Uttar Pradesh,11,Hindi,137,4.1,,Instagram,100
+VEN0590,Kamala Menon,Bags,Mangalore,Uttar Pradesh,27,Kannada,89,4.3,Bags,WhatsApp,87
+VEN0591,Sangeetha Rao,Crochet,Tumkur,Karnataka,6,Telugu,176,4.7,,Meesho,88
+VEN0592,Lakshmi Bai,Wooden Crafts,Bhubaneswar,Tamil Nadu,27,Kannada,92,4.3,,Local Market,88
+VEN0593,Saraswati Patil,Pottery,Lucknow,Madhya Pradesh,23,Kannada|Tamil|English,355,4.8,,Meesho,96
+VEN0594,Vijaya Lakshmi,Pottery,Jaipur,Maharashtra,4,Telugu|Hindi,418,4.9,,Instagram,97
+VEN0595,Vijaya Lakshmi,Bamboo Crafts,Hubli,Telangana,13,Marathi,151,3.9,,Amazon,63
+VEN0596,Vijaya Lakshmi,Home Decor,Gadag,Odisha,5,Telugu|Hindi|Marathi,315,4.8,Home Decor,WhatsApp,99
+VEN0597,Parvati Yadav,Wooden Crafts,Kolkata,West Bengal,28,Bengali|English|Tamil,487,4.9,,Flipkart,72
+VEN0598,Asha Kumari,Bamboo Crafts,Gadag,Telangana,13,Kannada,378,3.9,,WhatsApp,89
+VEN0599,Kavitha Nair,Bags,Kolkata,Telangana,16,English|Tamil,354,4.9,,WhatsApp,100
+VEN0600,Priya Gowda,Artisan Toys,Ahmedabad,Karnataka,24,English,469,4.5,,Amazon,90
+VEN0601,Sunita Sharma,Crochet,Dharwad,Madhya Pradesh,3,English|Hindi|Bengali,456,4.8,,Local Market,93
+VEN0602,Rekha Nair,Textiles,Mangalore,Madhya Pradesh,9,Marathi|Telugu,499,4.8,,Flipkart,82
+VEN0603,Asha Kumari,Jewelry,Tumkur,Maharashtra,29,Kannada,447,4.4,Jewelry,Instagram,82
+VEN0604,Vijaya Lakshmi,Crochet,Bellary,Uttar Pradesh,14,Kannada|Telugu,88,4.6,,Flipkart,73
+VEN0605,Kamala Menon,Pottery,Raichur,Telangana,10,Kannada|Telugu|Hindi,213,4.0,,Instagram,70
+VEN0606,Sangeetha Rao,Artisan Toys,Bangalore,Maharashtra,10,Bengali,378,4.4,Artisan Toys,WhatsApp,83
+VEN0607,Lakshmi Bai,Home Decor,Ahmedabad,Madhya Pradesh,24,Tamil|English,113,4.7,,WhatsApp,65
+VEN0608,Sunita Sharma,Bags,Jaipur,West Bengal,4,Marathi|Hindi,207,4.1,,Amazon,66
+VEN0609,Savitri Devi,Bamboo Crafts,Kalaburagi,Maharashtra,21,English,282,4.0,,Etsy,94
+VEN0610,Kavitha Nair,Bamboo Crafts,Tumkur,Gujarat,27,English|Hindi,308,4.0,,Etsy,65
+VEN0611,Asha Kumari,Bamboo Crafts,Bagalkot,Rajasthan,9,Bengali,98,4.9,Bamboo Crafts,Meesho,72
+VEN0612,Kavitha Nair,Textiles,Ahmedabad,Madhya Pradesh,9,Marathi,40,4.9,,WhatsApp,95
+VEN0613,Sangeetha Rao,Bamboo Crafts,Mysore,Telangana,18,Marathi|Kannada|Hindi,87,4.2,Bamboo Crafts,WhatsApp,89
+VEN0614,Rekha Nair,Bamboo Crafts,Chennai,Uttar Pradesh,19,Telugu,320,4.7,,Etsy,77
+VEN0615,Kavitha Nair,Bags,Gadag,Madhya Pradesh,23,Tamil|Marathi|Kannada,127,4.7,,Flipkart,83
+VEN0616,Savitri Devi,Artisan Toys,Bangalore,Odisha,1,Telugu|Bengali,364,4.4,,Etsy,99
+VEN0617,Vijaya Lakshmi,Wooden Crafts,Bhubaneswar,Rajasthan,21,Tamil,228,4.9,,Amazon,82
+VEN0618,Sunita Sharma,Jewelry,Kalaburagi,Uttar Pradesh,29,Bengali|Hindi|Telugu,147,4.2,,Flipkart,98
+VEN0619,Priya Gowda,Home Decor,Tumkur,Karnataka,14,Marathi|English,61,4.8,,Flipkart,95
+VEN0620,Sangeetha Rao,Bags,Hyderabad,Madhya Pradesh,17,English|Bengali|Tamil,22,4.8,,Local Market,61
+VEN0621,Bhavana Devi,Wooden Crafts,Mysore,Rajasthan,14,Bengali|Hindi|Telugu,456,3.9,Wooden Crafts,Amazon,68
+VEN0622,Sangeetha Rao,Textiles,Chennai,Odisha,23,Tamil|Marathi|English,145,4.5,,WhatsApp,67
+VEN0623,Saraswati Patil,Paintings,Lucknow,Gujarat,30,Tamil,338,4.3,,Local Market,91
+VEN0624,Geeta Ben,Bamboo Crafts,Tumkur,Gujarat,10,Tamil|English|Marathi,21,4.9,Bamboo Crafts,Etsy,95
+VEN0625,Saraswati Patil,Wooden Crafts,Bhubaneswar,Madhya Pradesh,12,Hindi|Tamil,485,3.9,,Local Market,64
+VEN0626,Vijaya Lakshmi,Paintings,Tumkur,Telangana,4,Kannada|Telugu|Tamil,349,4.6,,Meesho,99
+VEN0627,Manjula Reddy,Jewelry,Chennai,Rajasthan,23,Telugu,436,4.5,,Amazon,68
+VEN0628,Bhavana Devi,Paintings,Bangalore,West Bengal,9,Tamil|Hindi,419,4.8,Paintings,Instagram,72
+VEN0629,Savitri Devi,Paintings,Bellary,West Bengal,5,Telugu|English|Hindi,140,4.4,,Etsy,76
+VEN0630,Sangeetha Rao,Paintings,Bhubaneswar,West Bengal,12,Tamil|Bengali|Hindi,153,4.1,,Meesho,94
+VEN0631,Kamala Menon,Pottery,Bidar,Uttar Pradesh,13,Telugu,484,4.7,Pottery,Meesho,68
+VEN0632,Usha Devi,Crochet,Bidar,Telangana,4,Hindi|Bengali|Kannada,83,4.0,,WhatsApp,60
+VEN0633,Radha Devi,Pottery,Hubli,Telangana,27,Kannada|Bengali|Tamil,471,4.9,Pottery,Etsy,67
+VEN0634,Parvati Yadav,Pottery,Tumkur,Maharashtra,20,English|Telugu,328,4.0,Pottery,Meesho,61
+VEN0635,Vijaya Lakshmi,Bags,Bellary,Maharashtra,7,Marathi|Telugu,43,4.4,Bags,Etsy,72
+VEN0636,Parvati Yadav,Bamboo Crafts,Kalaburagi,Rajasthan,18,English,56,3.8,Bamboo Crafts,Flipkart,70
+VEN0637,Savitri Devi,Jewelry,Bellary,Maharashtra,6,Bengali,343,4.4,,Flipkart,100
+VEN0638,Bhavana Devi,Bamboo Crafts,Raichur,West Bengal,6,Bengali,97,4.5,,Etsy,85
+VEN0639,Shanta Bai,Home Decor,Mangalore,Odisha,20,Bengali|Tamil,121,4.5,Home Decor,Amazon,93
+VEN0640,Asha Kumari,Pottery,Bidar,Gujarat,8,Tamil,462,4.4,Pottery,Meesho,63
+VEN0641,Priya Gowda,Wooden Crafts,Varanasi,West Bengal,23,Marathi|Telugu,181,4.6,Wooden Crafts,Local Market,66
+VEN0642,Geeta Ben,Wooden Crafts,Ahmedabad,Karnataka,27,Telugu|Bengali|English,438,4.2,,Flipkart,93
+VEN0643,Vijaya Lakshmi,Home Decor,Hyderabad,Uttar Pradesh,5,Tamil|English|Telugu,294,4.4,,WhatsApp,62
+VEN0644,Sunita Sharma,Pottery,Dharwad,Rajasthan,1,Bengali|Kannada,308,4.4,Pottery,Meesho,69
+VEN0645,Manjula Reddy,Textiles,Tumkur,Karnataka,29,Tamil,262,4.2,,Meesho,100
+VEN0646,Parvati Yadav,Crochet,Hubli,Gujarat,6,Telugu|English,446,4.7,Crochet,Meesho,81
+VEN0647,Parvati Yadav,Artisan Toys,Lucknow,Tamil Nadu,7,Tamil,476,4.8,,Local Market,94
+VEN0648,Sunita Sharma,Paintings,Kalaburagi,Tamil Nadu,24,Marathi|Kannada,107,4.3,,Flipkart,75
+VEN0649,Geeta Ben,Jewelry,Bangalore,Rajasthan,5,Tamil,94,5.0,,Meesho,88
+VEN0650,Meera Kumari,Paintings,Bangalore,Telangana,27,Kannada,328,4.0,,Amazon,82
+VEN0651,Rekha Nair,Artisan Toys,Dharwad,Maharashtra,6,Tamil|Kannada,5,3.8,,Flipkart,91
+VEN0652,Parvati Yadav,Paintings,Jaipur,Telangana,26,English|Telugu,490,4.3,,Local Market,99
+VEN0653,Anitha Kumar,Artisan Toys,Tumkur,Madhya Pradesh,30,Tamil,387,4.2,Artisan Toys,WhatsApp,90
+VEN0654,Lakshmi Bai,Jewelry,Bellary,Gujarat,7,Tamil|Kannada|English,217,4.8,,Amazon,93
+VEN0655,Kavitha Nair,Artisan Toys,Varanasi,Uttar Pradesh,19,Telugu|English|Bengali,100,4.5,,Etsy,94
+VEN0656,Usha Devi,Bamboo Crafts,Raichur,Rajasthan,2,Telugu,188,4.6,,Flipkart,78
+VEN0657,Bhavana Devi,Paintings,Bhubaneswar,Odisha,21,Telugu|Tamil,386,4.0,,WhatsApp,66
+VEN0658,Lakshmi Bai,Crochet,Ahmedabad,Odisha,13,Marathi|Kannada|English,231,4.1,Crochet,Flipkart,81
+VEN0659,Sangeetha Rao,Pottery,Bhubaneswar,Tamil Nadu,28,Marathi|Hindi,259,4.7,Pottery,Flipkart,78
+VEN0660,Bhavana Devi,Textiles,Bagalkot,Telangana,11,Tamil|Marathi,278,4.1,Textiles,Amazon,62
+VEN0661,Bhavana Devi,Pottery,Varanasi,Odisha,13,English|Hindi|Tamil,105,4.4,,WhatsApp,89
+VEN0662,Sangeetha Rao,Textiles,Bidar,Rajasthan,5,Telugu,398,4.9,,Local Market,71
+VEN0663,Shanta Bai,Crochet,Mangalore,Karnataka,7,Hindi,286,4.6,Crochet,Amazon,93
+VEN0664,Asha Kumari,Artisan Toys,Gadag,Uttar Pradesh,7,English|Telugu|Tamil,159,3.8,Artisan Toys,Meesho,82
+VEN0665,Usha Devi,Bamboo Crafts,Mangalore,Karnataka,27,Tamil|Marathi,297,4.2,Bamboo Crafts,Meesho,82
+VEN0666,Shanta Bai,Crochet,Bangalore,Rajasthan,14,Marathi|Bengali|Tamil,204,4.6,,Meesho,90
+VEN0667,Lakshmi Bai,Artisan Toys,Lucknow,Uttar Pradesh,1,Marathi|Bengali|Tamil,53,4.9,,Meesho,94
+VEN0668,Radha Devi,Artisan Toys,Bangalore,West Bengal,17,English,221,5.0,,Amazon,89
+VEN0669,Bhavana Devi,Pottery,Varanasi,Telangana,20,Bengali|Tamil,216,4.2,,Instagram,65
+VEN0670,Lakshmi Bai,Bamboo Crafts,Bellary,Tamil Nadu,5,English|Tamil|Telugu,175,4.2,,Amazon,83
+VEN0671,Manjula Reddy,Home Decor,Ahmedabad,Tamil Nadu,30,Hindi,251,4.0,,Flipkart,72
+VEN0672,Kamala Menon,Artisan Toys,Hyderabad,Rajasthan,2,Telugu|Kannada|Tamil,121,4.5,,Amazon,91
+VEN0673,Kavitha Nair,Crochet,Dharwad,Rajasthan,19,Kannada|Tamil,258,4.8,Crochet,Instagram,69
+VEN0674,Rekha Nair,Crochet,Hyderabad,Telangana,22,Tamil|Bengali|Hindi,42,4.8,Crochet,Etsy,85
+VEN0675,Meera Kumari,Textiles,Bagalkot,West Bengal,26,Telugu,52,4.8,,Amazon,92
+VEN0676,Manjula Reddy,Wooden Crafts,Chennai,Uttar Pradesh,22,Kannada|Bengali|Hindi,319,4.0,,Flipkart,72
+VEN0677,Meera Kumari,Artisan Toys,Ahmedabad,Maharashtra,12,Tamil|Bengali,198,3.8,,Flipkart,79
+VEN0678,Usha Devi,Jewelry,Bhubaneswar,Odisha,22,Kannada,318,4.2,,Local Market,65
+VEN0679,Manjula Reddy,Home Decor,Kolkata,West Bengal,11,Kannada|Hindi,375,4.7,Home Decor,Instagram,70
+VEN0680,Usha Devi,Pottery,Bellary,Telangana,9,Kannada,156,4.4,,Meesho,65
+VEN0681,Asha Kumari,Textiles,Bidar,Telangana,28,Bengali|English,193,4.5,,Etsy,79
+VEN0682,Geeta Ben,Artisan Toys,Kolkata,Odisha,19,Tamil|Kannada,347,4.0,,WhatsApp,64
+VEN0683,Radha Devi,Home Decor,Kalaburagi,Maharashtra,20,English|Tamil|Marathi,387,4.1,Home Decor,Flipkart,75
+VEN0684,Lakshmi Bai,Jewelry,Gadag,Telangana,26,Tamil|English,43,4.2,,WhatsApp,84
+VEN0685,Meera Kumari,Paintings,Dharwad,Maharashtra,18,Tamil|Kannada,257,4.2,,Meesho,60
+VEN0686,Shanta Bai,Artisan Toys,Mysore,West Bengal,8,Hindi,403,4.6,Artisan Toys,Meesho,86
+VEN0687,Bhavana Devi,Bags,Bidar,West Bengal,6,English|Tamil,296,4.3,,Amazon,95
+VEN0688,Parvati Yadav,Jewelry,Tumkur,Maharashtra,26,Tamil|Marathi|Bengali,454,4.3,,Amazon,76
+VEN0689,Manjula Reddy,Wooden Crafts,Varanasi,Telangana,6,English|Kannada|Tamil,22,3.9,,Flipkart,79
+VEN0690,Anitha Kumar,Bags,Kalaburagi,West Bengal,16,Bengali|Tamil|Marathi,396,3.8,Bags,WhatsApp,85
+VEN0691,Savitri Devi,Jewelry,Bangalore,Telangana,8,Marathi,495,3.9,Jewelry,Flipkart,66
+VEN0692,Lakshmi Bai,Bags,Mysore,Uttar Pradesh,30,Bengali|Kannada|Hindi,344,4.6,,Local Market,96
+VEN0693,Sangeetha Rao,Pottery,Chennai,Karnataka,14,Kannada|Telugu,190,4.9,,Local Market,99
+VEN0694,Sangeetha Rao,Textiles,Lucknow,Rajasthan,25,Bengali|Marathi,404,4.6,,Etsy,72
+VEN0695,Anitha Kumar,Crochet,Mysore,West Bengal,14,Tamil|English|Marathi,234,4.6,Crochet,Local Market,66
+VEN0696,Sunita Sharma,Bags,Varanasi,West Bengal,6,Telugu|English|Kannada,312,3.9,,Instagram,84
+VEN0697,Lakshmi Bai,Artisan Toys,Gadag,Rajasthan,26,Marathi|Bengali|Kannada,355,4.2,,Amazon,79
+VEN0698,Kavitha Nair,Home Decor,Varanasi,Rajasthan,9,Kannada,245,3.9,,Flipkart,82
+VEN0699,Geeta Ben,Bags,Mysore,Gujarat,3,English|Telugu|Hindi,194,5.0,,Flipkart,66
+VEN0700,Geeta Ben,Bags,Raichur,Uttar Pradesh,6,Marathi|Tamil,337,4.7,Bags,Instagram,62
+VEN0701,Lakshmi Bai,Textiles,Lucknow,Rajasthan,14,Telugu|Bengali,470,4.5,Textiles,Amazon,85
+VEN0702,Kavitha Nair,Textiles,Raichur,Gujarat,14,Bengali|Tamil,229,4.1,Textiles,Local Market,63
+VEN0703,Manjula Reddy,Crochet,Ahmedabad,Gujarat,15,Kannada,239,3.8,,Etsy,68
+VEN0704,Sangeetha Rao,Home Decor,Hyderabad,Uttar Pradesh,11,Bengali|Kannada|English,116,4.8,,Flipkart,77
+VEN0705,Shanta Bai,Textiles,Tumkur,Uttar Pradesh,3,Hindi|Telugu,382,4.3,,Meesho,83
+VEN0706,Rekha Nair,Bamboo Crafts,Hyderabad,Uttar Pradesh,1,Tamil,394,4.5,,Meesho,99
+VEN0707,Kamala Menon,Artisan Toys,Hubli,Uttar Pradesh,29,Hindi|Bengali|Marathi,228,4.4,,Etsy,72
+VEN0708,Asha Kumari,Textiles,Bangalore,Odisha,3,Bengali|Kannada,243,4.8,,Etsy,70
+VEN0709,Sangeetha Rao,Textiles,Mysore,Tamil Nadu,21,Bengali|Telugu,468,4.6,,Amazon,95
+VEN0710,Meera Kumari,Artisan Toys,Chennai,Telangana,3,Marathi|Telugu|Tamil,360,4.3,Artisan Toys,Flipkart,95
+VEN0711,Vijaya Lakshmi,Home Decor,Bangalore,Rajasthan,1,Kannada|Marathi|Bengali,342,3.9,Home Decor,Local Market,88
+VEN0712,Anitha Kumar,Bamboo Crafts,Bangalore,Odisha,15,Marathi|Tamil,242,4.6,Bamboo Crafts,Flipkart,73
+VEN0713,Rekha Nair,Bags,Hyderabad,Maharashtra,30,Kannada|Marathi,399,4.1,,Local Market,97
+VEN0714,Vijaya Lakshmi,Jewelry,Mysore,Uttar Pradesh,11,Kannada|English|Bengali,341,4.2,,WhatsApp,63
+VEN0715,Rekha Nair,Crochet,Ahmedabad,Odisha,23,Telugu|Kannada|English,143,4.2,Crochet,Instagram,97
+VEN0716,Kamala Menon,Bamboo Crafts,Bagalkot,Rajasthan,19,English|Telugu,347,4.6,,Flipkart,72
+VEN0717,Asha Kumari,Crochet,Tumkur,Odisha,10,Tamil|Hindi,259,4.9,,Flipkart,76
+VEN0718,Vijaya Lakshmi,Bamboo Crafts,Bhubaneswar,Tamil Nadu,6,Tamil,63,4.6,Bamboo Crafts,Etsy,79
+VEN0719,Manjula Reddy,Textiles,Lucknow,Karnataka,14,Marathi|English|Kannada,263,4.2,,WhatsApp,100
+VEN0720,Rekha Nair,Pottery,Kalaburagi,Odisha,5,Marathi,121,4.2,Pottery,Amazon,69
+VEN0721,Kavitha Nair,Paintings,Hyderabad,Uttar Pradesh,26,English|Tamil,179,4.3,,Instagram,85
+VEN0722,Saraswati Patil,Artisan Toys,Raichur,Uttar Pradesh,26,Hindi|Tamil|English,434,5.0,Artisan Toys,Flipkart,73
+VEN0723,Shanta Bai,Artisan Toys,Kolkata,Odisha,25,Bengali|Marathi|Hindi,168,4.2,Artisan Toys,Etsy,81
+VEN0724,Bhavana Devi,Jewelry,Mysore,Tamil Nadu,27,Marathi,349,4.4,,WhatsApp,80
+VEN0725,Savitri Devi,Home Decor,Chennai,Maharashtra,2,Tamil|English,237,4.6,,WhatsApp,70
+VEN0726,Lakshmi Bai,Jewelry,Bangalore,Maharashtra,27,Bengali|Marathi,81,4.2,,WhatsApp,79
+VEN0727,Sangeetha Rao,Bamboo Crafts,Dharwad,Karnataka,28,Marathi,103,4.5,,Meesho,68
+VEN0728,Rekha Nair,Crochet,Kalaburagi,Odisha,8,Marathi|English|Bengali,385,4.3,,WhatsApp,72
+VEN0729,Priya Gowda,Textiles,Mysore,Telangana,19,Bengali|English|Tamil,285,3.9,Textiles,Flipkart,85
+VEN0730,Lakshmi Bai,Bags,Kolkata,Gujarat,11,Marathi,458,4.7,Bags,Meesho,69
+VEN0731,Usha Devi,Bags,Hyderabad,Uttar Pradesh,21,Kannada|Bengali,258,4.1,,Local Market,95
+VEN0732,Lakshmi Bai,Jewelry,Chennai,Rajasthan,29,Bengali|Marathi,293,4.5,,Amazon,76
+VEN0733,Vijaya Lakshmi,Artisan Toys,Bangalore,West Bengal,28,Hindi|Bengali,344,4.8,Artisan Toys,Instagram,78
+VEN0734,Meera Kumari,Bags,Raichur,Tamil Nadu,18,Kannada|Hindi,131,4.3,,Instagram,83
+VEN0735,Shanta Bai,Jewelry,Hubli,Karnataka,25,Bengali|English|Marathi,390,4.1,Jewelry,Local Market,85
+VEN0736,Kamala Menon,Crochet,Dharwad,Tamil Nadu,3,Kannada|Telugu,332,4.7,Crochet,Flipkart,76
+VEN0737,Geeta Ben,Artisan Toys,Hyderabad,Telangana,8,Bengali,46,4.8,Artisan Toys,Flipkart,91
+VEN0738,Geeta Ben,Bags,Kalaburagi,Tamil Nadu,21,English|Tamil,361,4.7,Bags,Etsy,91
+VEN0739,Priya Gowda,Artisan Toys,Bagalkot,Madhya Pradesh,4,Telugu|English|Bengali,361,4.8,Artisan Toys,Meesho,66
+VEN0740,Usha Devi,Crochet,Jaipur,Gujarat,10,Kannada|Bengali|Tamil,37,4.1,,Instagram,88
+VEN0741,Radha Devi,Wooden Crafts,Bangalore,Telangana,14,Telugu|Kannada|English,13,4.4,,Local Market,67
+VEN0742,Geeta Ben,Pottery,Bangalore,Maharashtra,4,Bengali|Kannada,47,4.2,,Local Market,95
+VEN0743,Rekha Nair,Artisan Toys,Jaipur,Madhya Pradesh,11,Hindi|Telugu,250,3.9,Artisan Toys,Instagram,70
+VEN0744,Shanta Bai,Textiles,Bidar,Karnataka,2,Telugu|Hindi,395,4.3,Textiles,Instagram,65
+VEN0745,Meera Kumari,Artisan Toys,Kalaburagi,Maharashtra,12,Marathi|Hindi,316,4.0,Artisan Toys,Instagram,75
+VEN0746,Parvati Yadav,Bamboo Crafts,Hyderabad,Rajasthan,17,Telugu|English,55,4.3,,Etsy,66
+VEN0747,Priya Gowda,Bags,Varanasi,Tamil Nadu,9,Hindi|Kannada|Bengali,20,3.8,Bags,Flipkart,91
+VEN0748,Saraswati Patil,Jewelry,Kalaburagi,Karnataka,13,Hindi|Bengali,416,4.6,,Etsy,87
+VEN0749,Rekha Nair,Artisan Toys,Bidar,Tamil Nadu,17,Telugu,49,4.6,Artisan Toys,Amazon,64
+VEN0750,Kavitha Nair,Bags,Bangalore,Uttar Pradesh,5,Telugu|Kannada,415,4.2,,Local Market,82
+VEN0751,Sangeetha Rao,Artisan Toys,Bellary,Gujarat,3,Kannada|Marathi,471,4.9,,Local Market,83
+VEN0752,Meera Kumari,Wooden Crafts,Kolkata,West Bengal,16,English|Bengali|Kannada,9,4.6,,Amazon,63
+VEN0753,Kamala Menon,Paintings,Kolkata,Madhya Pradesh,11,Kannada|Tamil,108,3.8,,Flipkart,82
+VEN0754,Shanta Bai,Artisan Toys,Bellary,Karnataka,4,Marathi|English,363,4.3,,Etsy,92
+VEN0755,Shanta Bai,Pottery,Gadag,Rajasthan,3,Telugu|Marathi,247,4.9,,Local Market,91
+VEN0756,Manjula Reddy,Bamboo Crafts,Mangalore,Madhya Pradesh,27,Kannada|Marathi|English,304,4.6,,Amazon,62
+VEN0757,Parvati Yadav,Home Decor,Bangalore,Madhya Pradesh,12,Kannada|Hindi,52,4.6,,Flipkart,94
+VEN0758,Priya Gowda,Wooden Crafts,Ahmedabad,Telangana,27,English,333,4.3,,Etsy,83
+VEN0759,Kamala Menon,Jewelry,Hubli,Tamil Nadu,13,Hindi|Telugu,456,5.0,Jewelry,Flipkart,87
+VEN0760,Kavitha Nair,Jewelry,Mysore,Tamil Nadu,3,Telugu|English|Marathi,118,4.9,,Instagram,85
+VEN0761,Geeta Ben,Textiles,Bellary,Uttar Pradesh,16,Bengali|Tamil|Telugu,228,4.0,Textiles,WhatsApp,67
+VEN0762,Asha Kumari,Jewelry,Jaipur,Tamil Nadu,5,Tamil,478,4.6,,Local Market,100
+VEN0763,Usha Devi,Crochet,Bhubaneswar,Tamil Nadu,19,Kannada|Marathi|Hindi,430,3.9,,Etsy,73
+VEN0764,Usha Devi,Paintings,Bagalkot,Gujarat,5,Tamil,464,4.2,Paintings,Instagram,99
+VEN0765,Lakshmi Bai,Artisan Toys,Bagalkot,Karnataka,26,English|Kannada|Telugu,147,4.5,,Meesho,74
+VEN0766,Usha Devi,Pottery,Chennai,Uttar Pradesh,15,Telugu|English|Hindi,259,4.2,Pottery,Local Market,83
+VEN0767,Savitri Devi,Artisan Toys,Kolkata,Uttar Pradesh,25,Bengali|Hindi,300,3.9,Artisan Toys,Local Market,81
+VEN0768,Savitri Devi,Bamboo Crafts,Bhubaneswar,Maharashtra,9,Hindi|Bengali,46,4.2,Bamboo Crafts,Meesho,66
+VEN0769,Manjula Reddy,Crochet,Bangalore,Telangana,22,Kannada|Tamil,389,4.0,,Amazon,72
+VEN0770,Meera Kumari,Wooden Crafts,Tumkur,Gujarat,25,Kannada|Marathi,144,3.9,,Meesho,62
+VEN0771,Radha Devi,Artisan Toys,Hyderabad,Uttar Pradesh,17,Bengali|Marathi,315,4.0,,Instagram,99
+VEN0772,Shanta Bai,Crochet,Chennai,Maharashtra,22,Tamil|Bengali|Marathi,214,3.9,,Amazon,82
+VEN0773,Asha Kumari,Paintings,Kalaburagi,Tamil Nadu,28,English|Telugu,187,4.6,,WhatsApp,65
+VEN0774,Geeta Ben,Textiles,Bhubaneswar,West Bengal,3,Hindi|Bengali,369,4.6,Textiles,Local Market,64
+VEN0775,Vijaya Lakshmi,Textiles,Bhubaneswar,Gujarat,10,English,438,4.1,,Etsy,66
+VEN0776,Rekha Nair,Paintings,Chennai,West Bengal,30,English|Bengali,82,4.4,,Etsy,99
+VEN0777,Vijaya Lakshmi,Artisan Toys,Mangalore,Rajasthan,18,Bengali|English,187,4.7,Artisan Toys,Local Market,83
+VEN0778,Geeta Ben,Jewelry,Lucknow,Maharashtra,17,Bengali,189,4.7,,Amazon,85
+VEN0779,Parvati Yadav,Textiles,Lucknow,Telangana,3,Kannada|Marathi|Bengali,59,4.4,,Etsy,69
+VEN0780,Savitri Devi,Crochet,Lucknow,Tamil Nadu,10,Hindi,108,4.4,,Local Market,95
+VEN0781,Saraswati Patil,Crochet,Bagalkot,Odisha,30,English|Tamil,491,4.8,,Flipkart,77
+VEN0782,Asha Kumari,Bamboo Crafts,Bhubaneswar,West Bengal,16,Kannada|Telugu|Bengali,121,4.5,,WhatsApp,78
+VEN0783,Asha Kumari,Crochet,Tumkur,Odisha,24,Hindi|English|Kannada,27,4.2,Crochet,Instagram,97
+VEN0784,Asha Kumari,Paintings,Jaipur,Maharashtra,6,Kannada,222,4.4,Paintings,Local Market,91
+VEN0785,Geeta Ben,Home Decor,Bagalkot,Gujarat,9,Telugu,151,4.9,Home Decor,Local Market,76
+VEN0786,Bhavana Devi,Wooden Crafts,Mangalore,Odisha,4,English|Kannada,387,5.0,Wooden Crafts,Amazon,84
+VEN0787,Bhavana Devi,Bamboo Crafts,Varanasi,Gujarat,23,Marathi,300,4.4,,Instagram,77
+VEN0788,Asha Kumari,Wooden Crafts,Hubli,West Bengal,9,Bengali|English,408,4.9,Wooden Crafts,Instagram,62
+VEN0789,Saraswati Patil,Jewelry,Bangalore,Karnataka,29,Bengali|Kannada,265,4.4,,Flipkart,80
+VEN0790,Priya Gowda,Textiles,Gadag,Gujarat,9,Kannada,124,4.4,,Local Market,100
+VEN0791,Manjula Reddy,Paintings,Hyderabad,Karnataka,25,Marathi|Kannada|English,448,4.2,,Local Market,82
+VEN0792,Parvati Yadav,Pottery,Kalaburagi,West Bengal,12,Tamil|English|Kannada,254,4.9,Pottery,Instagram,90
+VEN0793,Shanta Bai,Wooden Crafts,Jaipur,Uttar Pradesh,12,English,21,4.3,,WhatsApp,96
+VEN0794,Asha Kumari,Wooden Crafts,Mysore,West Bengal,23,Bengali|Marathi|Tamil,84,4.4,,Etsy,82
+VEN0795,Saraswati Patil,Textiles,Kalaburagi,Karnataka,17,Kannada|Hindi,202,4.5,Textiles,Meesho,61
+VEN0796,Usha Devi,Crochet,Varanasi,Rajasthan,28,Bengali|Kannada,154,4.4,,Instagram,62
+VEN0797,Kavitha Nair,Bamboo Crafts,Mangalore,Tamil Nadu,9,Marathi,258,4.9,Bamboo Crafts,Amazon,68
+VEN0798,Shanta Bai,Pottery,Jaipur,Karnataka,10,English,382,4.4,Pottery,Flipkart,70
+VEN0799,Anitha Kumar,Textiles,Mysore,Madhya Pradesh,13,Marathi,93,4.4,,Instagram,98
+VEN0800,Priya Gowda,Pottery,Bidar,Telangana,25,Hindi,303,4.2,Pottery,Meesho,96
+VEN0801,Kamala Menon,Bamboo Crafts,Raichur,Maharashtra,29,English|Tamil,471,4.5,,Amazon,80
+VEN0802,Manjula Reddy,Jewelry,Tumkur,Karnataka,4,Hindi|Tamil|Marathi,248,4.6,,WhatsApp,74
+VEN0803,Kavitha Nair,Pottery,Bangalore,Rajasthan,26,Telugu|Kannada|Hindi,57,4.9,,Meesho,100
+VEN0804,Asha Kumari,Home Decor,Mangalore,Uttar Pradesh,8,Bengali|Tamil|Telugu,495,4.4,,Instagram,80
+VEN0805,Saraswati Patil,Wooden Crafts,Ahmedabad,Tamil Nadu,12,Telugu|Hindi|English,423,3.9,,Etsy,72
+VEN0806,Bhavana Devi,Wooden Crafts,Raichur,Odisha,15,Tamil,211,4.8,Wooden Crafts,Instagram,68
+VEN0807,Lakshmi Bai,Crochet,Varanasi,Telangana,18,Telugu|Hindi,229,4.4,,WhatsApp,67
+VEN0808,Kavitha Nair,Bamboo Crafts,Mangalore,Madhya Pradesh,15,Hindi,388,3.8,,Amazon,88
+VEN0809,Lakshmi Bai,Wooden Crafts,Raichur,Tamil Nadu,7,Tamil|Marathi|Hindi,500,4.6,,Etsy,83
+VEN0810,Geeta Ben,Crochet,Bhubaneswar,Maharashtra,12,Marathi|Kannada,48,4.4,,Meesho,74
+VEN0811,Kamala Menon,Home Decor,Lucknow,Rajasthan,15,English|Marathi,105,3.9,,WhatsApp,73
+VEN0812,Meera Kumari,Bamboo Crafts,Mangalore,Maharashtra,30,Kannada|Telugu,205,4.8,,Etsy,65
+VEN0813,Sangeetha Rao,Home Decor,Mysore,Odisha,2,Kannada|Tamil,497,4.2,,Meesho,69
+VEN0814,Sangeetha Rao,Artisan Toys,Hubli,West Bengal,5,English,411,4.5,Artisan Toys,WhatsApp,100
+VEN0815,Bhavana Devi,Bamboo Crafts,Kolkata,Madhya Pradesh,4,Bengali|Kannada|English,258,4.0,Bamboo Crafts,Etsy,67
+VEN0816,Lakshmi Bai,Bamboo Crafts,Gadag,Maharashtra,17,Marathi|Tamil|Kannada,397,4.1,,Meesho,79
+VEN0817,Parvati Yadav,Home Decor,Ahmedabad,Madhya Pradesh,6,English,157,4.1,,Local Market,71
+VEN0818,Sunita Sharma,Artisan Toys,Raichur,West Bengal,25,Telugu|Marathi,65,4.1,Artisan Toys,Flipkart,71
+VEN0819,Bhavana Devi,Bags,Bellary,Madhya Pradesh,3,Telugu|Kannada|Tamil,179,4.3,,Meesho,88
+VEN0820,Bhavana Devi,Paintings,Raichur,Odisha,4,Tamil|Kannada,332,4.4,Paintings,Amazon,92
+VEN0821,Geeta Ben,Pottery,Dharwad,Telangana,6,Bengali|Tamil|English,146,4.7,,Flipkart,60
+VEN0822,Sangeetha Rao,Wooden Crafts,Ahmedabad,Uttar Pradesh,22,Tamil|Kannada|English,320,4.2,,Meesho,85
+VEN0823,Geeta Ben,Jewelry,Hyderabad,Tamil Nadu,13,Hindi,47,4.5,Jewelry,Etsy,62
+VEN0824,Meera Kumari,Home Decor,Bagalkot,Madhya Pradesh,11,Tamil,445,4.6,,WhatsApp,79
+VEN0825,Kamala Menon,Jewelry,Raichur,Telangana,28,Marathi,305,4.4,Jewelry,Flipkart,74
+VEN0826,Shanta Bai,Pottery,Dharwad,Karnataka,3,English|Marathi|Tamil,417,4.5,,Instagram,78
+VEN0827,Sangeetha Rao,Crochet,Dharwad,Odisha,5,Tamil|Bengali|Hindi,66,4.8,Crochet,Amazon,60
+VEN0828,Meera Kumari,Artisan Toys,Varanasi,Maharashtra,30,Telugu|English,260,4.7,Artisan Toys,Etsy,81
+VEN0829,Rekha Nair,Bamboo Crafts,Jaipur,Odisha,18,Tamil|English,366,4.8,,Etsy,77
+VEN0830,Radha Devi,Home Decor,Bagalkot,Tamil Nadu,20,Tamil|Marathi,488,4.8,Home Decor,Local Market,72
+VEN0831,Meera Kumari,Jewelry,Lucknow,Madhya Pradesh,27,Tamil|English,441,4.7,,Local Market,92
+VEN0832,Shanta Bai,Home Decor,Kalaburagi,Maharashtra,1,Tamil,26,4.3,,Meesho,80
+VEN0833,Parvati Yadav,Textiles,Bhubaneswar,Maharashtra,7,Hindi|Telugu,423,4.1,,Instagram,96
+VEN0834,Radha Devi,Wooden Crafts,Jaipur,Tamil Nadu,10,Kannada|Marathi,343,4.6,,Flipkart,97
+VEN0835,Vijaya Lakshmi,Bamboo Crafts,Raichur,Maharashtra,17,Marathi,252,4.4,Bamboo Crafts,WhatsApp,60
+VEN0836,Vijaya Lakshmi,Bags,Tumkur,Karnataka,15,Tamil,351,4.2,,Instagram,99
+VEN0837,Anitha Kumar,Wooden Crafts,Bhubaneswar,Rajasthan,3,Bengali|English,134,4.3,Wooden Crafts,Meesho,82
+VEN0838,Bhavana Devi,Crochet,Mysore,Rajasthan,10,Telugu,256,4.4,Crochet,Flipkart,98
+VEN0839,Sunita Sharma,Bags,Varanasi,Karnataka,19,Bengali|Tamil,35,4.8,,Meesho,85
+VEN0840,Shanta Bai,Artisan Toys,Bellary,Telangana,4,Tamil|Telugu|Marathi,145,4.4,Artisan Toys,Local Market,99
+VEN0841,Meera Kumari,Artisan Toys,Bidar,Madhya Pradesh,2,Tamil|Bengali,411,4.1,,WhatsApp,99
+VEN0842,Saraswati Patil,Pottery,Lucknow,Odisha,5,Tamil|Bengali|Hindi,57,4.3,,WhatsApp,97
+VEN0843,Kamala Menon,Crochet,Hyderabad,Telangana,12,Hindi|Telugu|Kannada,482,4.6,Crochet,WhatsApp,77
+VEN0844,Shanta Bai,Textiles,Ahmedabad,Maharashtra,22,Hindi|Marathi|Telugu,309,4.8,,WhatsApp,69
+VEN0845,Kavitha Nair,Textiles,Mysore,Karnataka,21,Kannada|Telugu|Tamil,447,4.1,,Flipkart,61
+VEN0846,Bhavana Devi,Wooden Crafts,Lucknow,Telangana,19,Hindi|English,210,4.8,,Amazon,98
+VEN0847,Sunita Sharma,Paintings,Hubli,Karnataka,2,Kannada|Tamil,29,4.5,Paintings,Amazon,60
+VEN0848,Meera Kumari,Textiles,Bhubaneswar,Uttar Pradesh,18,English|Bengali|Tamil,327,4.9,,Meesho,60
+VEN0849,Radha Devi,Crochet,Bagalkot,Karnataka,4,Tamil,294,4.8,,Instagram,83
+VEN0850,Savitri Devi,Artisan Toys,Varanasi,Rajasthan,16,Bengali|English|Tamil,7,4.5,,Instagram,70
+VEN0851,Rekha Nair,Crochet,Jaipur,Odisha,29,Bengali|Marathi,123,4.4,Crochet,WhatsApp,92
+VEN0852,Manjula Reddy,Paintings,Mangalore,West Bengal,22,Telugu|English|Marathi,177,4.2,Paintings,Etsy,66
+VEN0853,Geeta Ben,Wooden Crafts,Hyderabad,Telangana,19,Marathi,145,4.0,Wooden Crafts,Etsy,83
+VEN0854,Anitha Kumar,Bags,Chennai,Odisha,15,Bengali,177,4.7,,Etsy,85
+VEN0855,Sangeetha Rao,Bamboo Crafts,Chennai,Madhya Pradesh,27,Tamil|Hindi|Telugu,282,4.6,,Meesho,95
+VEN0856,Lakshmi Bai,Artisan Toys,Bhubaneswar,Odisha,29,English|Marathi|Tamil,299,3.8,,Local Market,85
+VEN0857,Manjula Reddy,Home Decor,Ahmedabad,Odisha,12,Telugu|Hindi|Kannada,222,4.0,,Flipkart,74
+VEN0858,Lakshmi Bai,Crochet,Kolkata,Madhya Pradesh,8,Kannada|Telugu,25,4.4,Crochet,Etsy,63
+VEN0859,Parvati Yadav,Textiles,Bhubaneswar,Telangana,7,Kannada|Marathi|English,338,4.1,Textiles,Meesho,90
+VEN0860,Meera Kumari,Textiles,Jaipur,Odisha,1,Bengali|Kannada,267,3.9,Textiles,Flipkart,78
+VEN0861,Lakshmi Bai,Crochet,Ahmedabad,Madhya Pradesh,23,Hindi|English,274,4.0,,Instagram,75
+VEN0862,Savitri Devi,Bags,Kalaburagi,Gujarat,30,Hindi|Tamil,255,4.4,,WhatsApp,82
+VEN0863,Parvati Yadav,Pottery,Kalaburagi,Karnataka,9,Hindi|Marathi,472,4.7,,Meesho,78
+VEN0864,Savitri Devi,Home Decor,Chennai,Maharashtra,23,Hindi|Bengali|English,53,4.3,Home Decor,Meesho,86
+VEN0865,Asha Kumari,Paintings,Kalaburagi,Telangana,11,Bengali,486,4.0,,WhatsApp,93
+VEN0866,Lakshmi Bai,Bamboo Crafts,Chennai,Karnataka,19,Marathi,37,4.5,,Amazon,92
+VEN0867,Vijaya Lakshmi,Wooden Crafts,Hubli,West Bengal,13,Marathi,226,5.0,Wooden Crafts,Amazon,82
+VEN0868,Kamala Menon,Wooden Crafts,Ahmedabad,Karnataka,19,Telugu,106,4.6,Wooden Crafts,Instagram,85
+VEN0869,Kamala Menon,Textiles,Kolkata,Maharashtra,8,English,128,4.1,,Amazon,79
+VEN0870,Priya Gowda,Bags,Bangalore,Uttar Pradesh,23,Hindi|Marathi|Tamil,429,4.4,,WhatsApp,72
+VEN0871,Lakshmi Bai,Jewelry,Mangalore,Tamil Nadu,18,Hindi|English,276,4.3,,Flipkart,68
+VEN0872,Geeta Ben,Pottery,Varanasi,Rajasthan,18,Tamil,432,4.6,,Flipkart,84
+VEN0873,Priya Gowda,Jewelry,Ahmedabad,Tamil Nadu,18,Tamil|Telugu|Bengali,344,4.9,,Flipkart,70
+VEN0874,Sunita Sharma,Bamboo Crafts,Raichur,Telangana,12,English|Kannada,289,4.8,Bamboo Crafts,Flipkart,72
+VEN0875,Radha Devi,Bags,Tumkur,Rajasthan,11,Telugu,169,5.0,Bags,Amazon,69
+VEN0876,Shanta Bai,Wooden Crafts,Bagalkot,Maharashtra,17,Telugu,386,4.7,Wooden Crafts,Flipkart,86
+VEN0877,Manjula Reddy,Pottery,Chennai,Tamil Nadu,11,Bengali|Tamil,479,4.3,,Etsy,93
+VEN0878,Parvati Yadav,Home Decor,Bangalore,Gujarat,8,Hindi,264,4.7,,Local Market,92
+VEN0879,Radha Devi,Artisan Toys,Bangalore,Maharashtra,27,Tamil|Kannada|Marathi,396,4.7,,Flipkart,71
+VEN0880,Sangeetha Rao,Jewelry,Chennai,Telangana,23,English,284,4.8,,Meesho,93
+VEN0881,Kavitha Nair,Artisan Toys,Bangalore,Uttar Pradesh,24,Telugu|Tamil|Marathi,61,4.8,Artisan Toys,Local Market,85
+VEN0882,Sunita Sharma,Bags,Lucknow,Karnataka,23,Marathi|Hindi,195,4.4,Bags,Meesho,100
+VEN0883,Radha Devi,Home Decor,Mysore,Odisha,27,Kannada|Telugu|Tamil,342,4.8,Home Decor,Etsy,86
+VEN0884,Sunita Sharma,Crochet,Bangalore,Karnataka,20,Hindi|Bengali,78,3.8,,Local Market,73
+VEN0885,Manjula Reddy,Paintings,Gadag,West Bengal,27,Bengali|Telugu,325,3.9,Paintings,Local Market,74
+VEN0886,Manjula Reddy,Artisan Toys,Bhubaneswar,Rajasthan,17,Tamil,310,4.3,,WhatsApp,79
+VEN0887,Vijaya Lakshmi,Wooden Crafts,Gadag,Telangana,29,Telugu|Kannada,7,5.0,,Flipkart,67
+VEN0888,Radha Devi,Home Decor,Tumkur,West Bengal,3,Tamil|Bengali,155,4.4,,WhatsApp,84
+VEN0889,Lakshmi Bai,Wooden Crafts,Bagalkot,Madhya Pradesh,2,Marathi|Kannada|Tamil,82,3.8,Wooden Crafts,WhatsApp,94
+VEN0890,Radha Devi,Artisan Toys,Kolkata,Tamil Nadu,25,Hindi,262,4.8,,Flipkart,76
+VEN0891,Asha Kumari,Bamboo Crafts,Lucknow,Rajasthan,6,Telugu|English|Bengali,430,4.4,,Amazon,95
+VEN0892,Sunita Sharma,Pottery,Raichur,Gujarat,23,Tamil,193,4.4,Pottery,Instagram,95
+VEN0893,Saraswati Patil,Crochet,Bangalore,West Bengal,11,English,245,4.9,,Flipkart,90
+VEN0894,Bhavana Devi,Home Decor,Bidar,Rajasthan,7,Bengali,255,4.6,,Instagram,100
+VEN0895,Saraswati Patil,Bamboo Crafts,Bangalore,Karnataka,7,Marathi|English,133,3.8,,Etsy,71
+VEN0896,Bhavana Devi,Paintings,Gadag,Telangana,19,Tamil|Kannada|Hindi,341,3.9,,Flipkart,70
+VEN0897,Meera Kumari,Textiles,Chennai,Rajasthan,17,Marathi|Telugu,460,4.2,,Instagram,77
+VEN0898,Usha Devi,Wooden Crafts,Chennai,Telangana,7,Marathi|Kannada|Tamil,94,4.4,,Local Market,70
+VEN0899,Anitha Kumar,Artisan Toys,Bangalore,Uttar Pradesh,11,Hindi,30,4.3,,Etsy,72
+VEN0900,Sangeetha Rao,Bamboo Crafts,Hubli,Maharashtra,27,Tamil,256,4.9,,Local Market,89
+VEN0901,Kavitha Nair,Artisan Toys,Jaipur,West Bengal,26,Marathi,491,4.5,Artisan Toys,Instagram,93
+VEN0902,Rekha Nair,Pottery,Varanasi,Karnataka,15,Marathi|Bengali,57,4.6,,WhatsApp,75
+VEN0903,Rekha Nair,Paintings,Kalaburagi,Madhya Pradesh,11,Telugu,471,4.0,,Instagram,90
+VEN0904,Kavitha Nair,Bags,Bidar,Rajasthan,5,English,412,4.1,Bags,Meesho,99
+VEN0905,Sunita Sharma,Crochet,Gadag,Odisha,30,Telugu|English,114,4.6,Crochet,Amazon,82
+VEN0906,Kavitha Nair,Textiles,Bhubaneswar,Rajasthan,2,Kannada|Telugu|Tamil,426,3.9,Textiles,Flipkart,85
+VEN0907,Shanta Bai,Crochet,Kalaburagi,Odisha,21,Tamil|Kannada,285,4.2,,WhatsApp,81
+VEN0908,Radha Devi,Home Decor,Mangalore,Maharashtra,7,Kannada,125,3.8,,Local Market,92
+VEN0909,Sangeetha Rao,Pottery,Jaipur,Odisha,11,Telugu|English|Bengali,344,4.9,Pottery,WhatsApp,73
+VEN0910,Anitha Kumar,Crochet,Bellary,Gujarat,20,Telugu,348,4.2,,Amazon,78
+VEN0911,Meera Kumari,Crochet,Kolkata,Odisha,23,Telugu|Bengali,74,4.4,Crochet,Meesho,64
+VEN0912,Manjula Reddy,Jewelry,Tumkur,Odisha,3,English|Kannada|Bengali,446,3.8,,WhatsApp,62
+VEN0913,Shanta Bai,Wooden Crafts,Hyderabad,Odisha,11,Bengali,496,3.9,Wooden Crafts,WhatsApp,96
+VEN0914,Sunita Sharma,Artisan Toys,Kalaburagi,Uttar Pradesh,22,Marathi|Telugu|English,314,4.1,,WhatsApp,87
+VEN0915,Bhavana Devi,Pottery,Ahmedabad,Odisha,28,Marathi|Tamil,277,4.4,,Flipkart,80
+VEN0916,Shanta Bai,Crochet,Mangalore,Rajasthan,9,Telugu,221,4.3,,Local Market,73
+VEN0917,Asha Kumari,Paintings,Jaipur,Odisha,5,Telugu,31,4.2,,Amazon,93
+VEN0918,Savitri Devi,Home Decor,Raichur,Maharashtra,28,Tamil|Marathi,454,3.9,Home Decor,Meesho,85
+VEN0919,Asha Kumari,Textiles,Mysore,Tamil Nadu,6,English|Hindi,64,4.1,Textiles,Amazon,72
+VEN0920,Priya Gowda,Crochet,Gadag,Karnataka,25,Kannada|Bengali|Marathi,412,4.7,Crochet,Instagram,98
+VEN0921,Parvati Yadav,Artisan Toys,Mysore,Uttar Pradesh,14,Kannada,267,4.6,,Local Market,98
+VEN0922,Bhavana Devi,Wooden Crafts,Gadag,Odisha,16,Marathi|Tamil,433,4.8,,Instagram,86
+VEN0923,Shanta Bai,Textiles,Bhubaneswar,Rajasthan,15,English,453,4.5,,Local Market,64
+VEN0924,Anitha Kumar,Jewelry,Kalaburagi,Rajasthan,14,Hindi,181,3.8,Jewelry,Flipkart,65
+VEN0925,Geeta Ben,Wooden Crafts,Hubli,Tamil Nadu,9,Kannada|Bengali|Hindi,406,4.2,,WhatsApp,88
+VEN0926,Savitri Devi,Paintings,Lucknow,West Bengal,22,English|Tamil|Hindi,210,4.5,,Etsy,60
+VEN0927,Anitha Kumar,Artisan Toys,Jaipur,Rajasthan,3,Marathi|Telugu,67,4.0,Artisan Toys,Amazon,95
+VEN0928,Vijaya Lakshmi,Textiles,Gadag,Madhya Pradesh,1,Kannada|Bengali,472,4.6,,Local Market,100
+VEN0929,Vijaya Lakshmi,Crochet,Ahmedabad,West Bengal,3,Marathi|English|Telugu,98,4.1,,WhatsApp,69
+VEN0930,Saraswati Patil,Bamboo Crafts,Bagalkot,Rajasthan,4,Tamil,354,4.7,,Meesho,75
+VEN0931,Anitha Kumar,Jewelry,Chennai,Karnataka,24,Telugu,99,4.6,,Local Market,92
+VEN0932,Saraswati Patil,Artisan Toys,Mysore,Odisha,27,Hindi,51,4.7,,Amazon,60
+VEN0933,Saraswati Patil,Textiles,Bidar,Madhya Pradesh,23,Telugu,44,4.7,Textiles,Flipkart,73
+VEN0934,Bhavana Devi,Artisan Toys,Varanasi,Tamil Nadu,30,Hindi|Bengali|Kannada,397,4.7,,Etsy,69
+VEN0935,Bhavana Devi,Artisan Toys,Mysore,West Bengal,14,Kannada|Hindi,384,4.6,,Flipkart,82
+VEN0936,Sunita Sharma,Paintings,Hubli,Gujarat,14,Hindi|Tamil|English,350,4.1,,WhatsApp,74
+VEN0937,Usha Devi,Paintings,Chennai,Maharashtra,13,Bengali|Kannada,248,4.2,,Local Market,76
+VEN0938,Bhavana Devi,Artisan Toys,Ahmedabad,Madhya Pradesh,12,Kannada|Telugu|Bengali,336,4.1,Artisan Toys,Instagram,76
+VEN0939,Vijaya Lakshmi,Jewelry,Raichur,Telangana,10,Bengali,410,4.5,,Meesho,86
+VEN0940,Anitha Kumar,Bags,Kolkata,West Bengal,28,Kannada,159,3.8,,Flipkart,87
+VEN0941,Lakshmi Bai,Bags,Bellary,Uttar Pradesh,16,English|Kannada|Hindi,394,4.0,,Etsy,80
+VEN0942,Lakshmi Bai,Crochet,Bangalore,Telangana,17,Marathi,275,4.8,Crochet,Instagram,73
+VEN0943,Saraswati Patil,Artisan Toys,Jaipur,Tamil Nadu,16,Tamil|Bengali|Telugu,151,4.3,,WhatsApp,63
+VEN0944,Lakshmi Bai,Artisan Toys,Hubli,Karnataka,29,English,212,4.2,,Etsy,91
+VEN0945,Meera Kumari,Crochet,Ahmedabad,West Bengal,3,Telugu|Kannada|English,357,4.7,,Instagram,74
+VEN0946,Meera Kumari,Textiles,Jaipur,Uttar Pradesh,29,Tamil|English,53,4.8,,Flipkart,69
+VEN0947,Sangeetha Rao,Bamboo Crafts,Tumkur,Karnataka,9,Tamil|Telugu|Kannada,53,4.0,,Amazon,74
+VEN0948,Anitha Kumar,Textiles,Hyderabad,Odisha,8,English,369,4.2,,Etsy,86
+VEN0949,Lakshmi Bai,Crochet,Varanasi,Rajasthan,11,Hindi,339,4.6,Crochet,Flipkart,68
+VEN0950,Meera Kumari,Jewelry,Jaipur,Tamil Nadu,4,Marathi,179,3.8,,Instagram,81
+VEN0951,Anitha Kumar,Wooden Crafts,Kolkata,Karnataka,28,Marathi,170,4.0,Wooden Crafts,Local Market,99
+VEN0952,Usha Devi,Pottery,Bangalore,Odisha,9,Tamil|English|Bengali,221,4.9,,WhatsApp,83
+VEN0953,Vijaya Lakshmi,Pottery,Jaipur,West Bengal,18,Telugu|Tamil,73,4.6,,Instagram,97
+VEN0954,Manjula Reddy,Crochet,Jaipur,Tamil Nadu,11,Hindi,131,4.0,,Local Market,65
+VEN0955,Vijaya Lakshmi,Crochet,Kolkata,Karnataka,10,English|Telugu|Bengali,245,5.0,,Meesho,76
+VEN0956,Savitri Devi,Crochet,Bidar,Gujarat,11,Bengali|English,136,4.6,Crochet,Flipkart,93
+VEN0957,Parvati Yadav,Artisan Toys,Gadag,Telangana,26,Hindi,327,4.1,,Instagram,87
+VEN0958,Sunita Sharma,Jewelry,Lucknow,Rajasthan,11,English,189,4.3,,Local Market,78
+VEN0959,Saraswati Patil,Pottery,Kolkata,Odisha,23,Telugu,312,4.7,Pottery,Instagram,89
+VEN0960,Bhavana Devi,Wooden Crafts,Chennai,Odisha,24,Telugu|Marathi,181,3.8,Wooden Crafts,WhatsApp,67
+VEN0961,Bhavana Devi,Artisan Toys,Jaipur,Madhya Pradesh,11,Bengali|Kannada|Marathi,295,4.6,Artisan Toys,Instagram,67
+VEN0962,Shanta Bai,Wooden Crafts,Varanasi,Karnataka,2,English|Kannada,161,3.9,,Flipkart,92
+VEN0963,Kamala Menon,Textiles,Bidar,West Bengal,29,Kannada|English|Marathi,249,4.2,,Instagram,69
+VEN0964,Shanta Bai,Jewelry,Chennai,Madhya Pradesh,4,Bengali|Telugu|English,376,4.2,,Local Market,72
+VEN0965,Vijaya Lakshmi,Crochet,Ahmedabad,Odisha,25,Bengali,314,4.0,,Etsy,74
+VEN0966,Lakshmi Bai,Home Decor,Hubli,Uttar Pradesh,16,Telugu,299,4.3,,Amazon,69
+VEN0967,Kavitha Nair,Paintings,Varanasi,Telangana,29,Telugu|Bengali,49,4.4,Paintings,Meesho,95
+VEN0968,Usha Devi,Pottery,Ahmedabad,Rajasthan,15,Hindi|Telugu,123,4.5,Pottery,Etsy,62
+VEN0969,Parvati Yadav,Home Decor,Hubli,Rajasthan,12,Bengali|Telugu|Hindi,384,4.1,,Amazon,71
+VEN0970,Meera Kumari,Textiles,Raichur,Uttar Pradesh,8,Hindi|Tamil|English,129,4.4,Textiles,Instagram,94
+VEN0971,Bhavana Devi,Bamboo Crafts,Mysore,Rajasthan,16,Telugu|Marathi,81,3.8,,Flipkart,91
+VEN0972,Shanta Bai,Home Decor,Lucknow,Rajasthan,2,Kannada|Marathi|Bengali,283,4.6,,Meesho,66
+VEN0973,Lakshmi Bai,Jewelry,Raichur,Madhya Pradesh,29,Bengali|Hindi|English,317,4.1,,WhatsApp,63
+VEN0974,Vijaya Lakshmi,Jewelry,Kalaburagi,Tamil Nadu,27,English|Hindi,215,4.1,,Amazon,88
+VEN0975,Kavitha Nair,Wooden Crafts,Bhubaneswar,Madhya Pradesh,19,Telugu|Bengali,26,4.1,,Flipkart,70
+VEN0976,Lakshmi Bai,Crochet,Varanasi,Madhya Pradesh,16,English|Bengali|Hindi,444,4.4,,Meesho,79
+VEN0977,Savitri Devi,Pottery,Bagalkot,Karnataka,17,English|Marathi|Bengali,345,4.0,Pottery,Amazon,66
+VEN0978,Saraswati Patil,Bags,Varanasi,Rajasthan,22,Telugu|Hindi,24,4.2,,Meesho,91
+VEN0979,Vijaya Lakshmi,Pottery,Bangalore,Odisha,12,Kannada|Marathi,223,4.4,,Flipkart,81
+VEN0980,Shanta Bai,Textiles,Jaipur,Rajasthan,10,Telugu,394,4.5,,Etsy,96
+VEN0981,Lakshmi Bai,Jewelry,Raichur,West Bengal,24,English,332,4.5,,Flipkart,100
+VEN0982,Rekha Nair,Bamboo Crafts,Bangalore,Telangana,6,Hindi|Tamil,176,3.8,Bamboo Crafts,Flipkart,96
+VEN0983,Sunita Sharma,Pottery,Bellary,Madhya Pradesh,17,Hindi,134,3.9,,Amazon,71
+VEN0984,Saraswati Patil,Crochet,Mysore,Telangana,14,Telugu|Tamil|Bengali,332,4.1,Crochet,Amazon,96
+VEN0985,Kamala Menon,Bamboo Crafts,Gadag,Maharashtra,16,Bengali|Marathi,195,4.0,Bamboo Crafts,Local Market,93
+VEN0986,Usha Devi,Paintings,Dharwad,Rajasthan,25,Hindi,8,4.8,Paintings,Etsy,95
+VEN0987,Savitri Devi,Bags,Dharwad,Gujarat,19,English|Hindi|Telugu,466,4.7,Bags,Meesho,63
+VEN0988,Kamala Menon,Artisan Toys,Bidar,Maharashtra,23,English|Marathi,291,4.5,,Amazon,87
+VEN0989,Bhavana Devi,Bags,Varanasi,Rajasthan,10,Bengali,347,4.0,Bags,Instagram,95
+VEN0990,Kavitha Nair,Home Decor,Gadag,Rajasthan,16,Telugu|Marathi,255,4.6,,Local Market,66
+VEN0991,Lakshmi Bai,Crochet,Ahmedabad,Uttar Pradesh,3,Telugu|Kannada|Hindi,243,4.9,Crochet,Instagram,86
+VEN0992,Meera Kumari,Pottery,Gadag,Uttar Pradesh,27,English,473,4.6,,Etsy,88
+VEN0993,Asha Kumari,Wooden Crafts,Mysore,Gujarat,23,English|Kannada|Marathi,239,5.0,,WhatsApp,64
+VEN0994,Savitri Devi,Crochet,Hyderabad,Telangana,21,Bengali|Tamil|Marathi,286,4.8,,Meesho,73
+VEN0995,Priya Gowda,Jewelry,Tumkur,Karnataka,13,Hindi|Kannada|Bengali,279,4.2,Jewelry,Instagram,100
+VEN0996,Priya Gowda,Pottery,Lucknow,Telangana,2,Telugu|Hindi,384,4.2,,Etsy,77
+VEN0997,Saraswati Patil,Textiles,Jaipur,Uttar Pradesh,13,Hindi|Marathi,79,4.2,,WhatsApp,90
+VEN0998,Savitri Devi,Paintings,Bhubaneswar,Tamil Nadu,13,Kannada|Marathi,49,4.6,Paintings,Etsy,66
+VEN0999,Bhavana Devi,Bags,Bangalore,Uttar Pradesh,17,English|Tamil,441,4.6,Bags,Etsy,88
+VEN1000,Manjula Reddy,Textiles,Kalaburagi,Telangana,26,Tamil|Marathi|English,420,4.4,Textiles,Flipkart,78
+VEN1001,Priya Gowda,Crochet,Ahmedabad,Telangana,11,Telugu|Marathi|Bengali,98,4.2,Crochet,Local Market,75
+VEN1002,Sunita Sharma,Artisan Toys,Hyderabad,West Bengal,8,Kannada|Tamil,397,4.9,Artisan Toys,Etsy,82
+VEN1003,Anitha Kumar,Textiles,Mysore,Karnataka,10,Marathi,203,4.0,,WhatsApp,83
+VEN1004,Usha Devi,Bags,Mysore,Tamil Nadu,29,Bengali|Tamil|Marathi,378,4.8,Bags,Amazon,81
+VEN1005,Meera Kumari,Textiles,Mysore,Rajasthan,18,Kannada|Telugu,340,3.9,,Flipkart,65
+VEN1006,Asha Kumari,Wooden Crafts,Kolkata,Gujarat,21,Kannada|Marathi|Telugu,343,4.9,,Local Market,65
+VEN1007,Lakshmi Bai,Paintings,Bidar,Telangana,29,Tamil,398,4.6,,Local Market,97
+VEN1008,Vijaya Lakshmi,Wooden Crafts,Bangalore,Karnataka,1,Tamil|English|Kannada,343,4.1,,WhatsApp,93
+VEN1009,Usha Devi,Pottery,Hyderabad,Madhya Pradesh,4,Hindi|English,182,4.8,,WhatsApp,91
+VEN1010,Sangeetha Rao,Artisan Toys,Raichur,Maharashtra,13,Marathi,442,4.7,,Instagram,61
+VEN1011,Priya Gowda,Bags,Kalaburagi,Maharashtra,8,Telugu,328,4.9,,WhatsApp,95
+VEN1012,Lakshmi Bai,Wooden Crafts,Hubli,Madhya Pradesh,25,Tamil|Marathi,130,4.2,,WhatsApp,69
+VEN1013,Rekha Nair,Textiles,Kalaburagi,Karnataka,3,Kannada|Telugu|Marathi,453,4.5,,Meesho,84
+VEN1014,Bhavana Devi,Pottery,Ahmedabad,West Bengal,11,Tamil|Marathi|Bengali,492,4.1,Pottery,Flipkart,74
+VEN1015,Asha Kumari,Jewelry,Bidar,Telangana,21,Kannada,292,3.9,,Instagram,80
+VEN1016,Bhavana Devi,Textiles,Chennai,Gujarat,5,Telugu|Tamil,354,3.8,,Instagram,62
+VEN1017,Rekha Nair,Jewelry,Tumkur,Gujarat,25,English|Telugu,36,3.9,,Local Market,99
+VEN1018,Vijaya Lakshmi,Artisan Toys,Bangalore,Karnataka,17,English|Hindi,170,3.9,Artisan Toys,Instagram,100
+VEN1019,Kavitha Nair,Jewelry,Hyderabad,Odisha,4,Bengali|English|Tamil,289,4.9,,Etsy,84
+VEN1020,Meera Kumari,Artisan Toys,Hubli,Maharashtra,16,Kannada|Bengali,343,4.1,,Etsy,68
+VEN1021,Sunita Sharma,Wooden Crafts,Bangalore,Uttar Pradesh,16,Bengali|Marathi,229,4.9,,Amazon,72
+VEN1022,Anitha Kumar,Artisan Toys,Varanasi,Odisha,19,Marathi|Telugu,397,4.4,,Instagram,85
+VEN1023,Kamala Menon,Pottery,Bidar,Odisha,23,Tamil|Hindi|English,158,4.2,,WhatsApp,90
+VEN1024,Sunita Sharma,Textiles,Dharwad,Gujarat,4,Marathi|Telugu,437,4.2,Textiles,Meesho,99
+VEN1025,Geeta Ben,Home Decor,Raichur,Odisha,5,Kannada|Bengali|Marathi,447,3.9,Home Decor,Amazon,80
+VEN1026,Savitri Devi,Artisan Toys,Bhubaneswar,West Bengal,14,Hindi|Tamil|English,165,4.2,,Local Market,97
+VEN1027,Parvati Yadav,Wooden Crafts,Bidar,Uttar Pradesh,3,Bengali|Telugu|English,47,3.8,Wooden Crafts,Meesho,79
+VEN1028,Bhavana Devi,Crochet,Varanasi,Madhya Pradesh,1,Kannada,88,4.6,,Meesho,73
+VEN1029,Saraswati Patil,Pottery,Chennai,Telangana,9,Telugu,171,4.5,Pottery,Flipkart,79
+VEN1030,Shanta Bai,Crochet,Lucknow,Karnataka,28,Hindi|Bengali,97,4.3,Crochet,WhatsApp,97
+VEN1031,Sunita Sharma,Artisan Toys,Hyderabad,Odisha,1,Tamil|Kannada|Telugu,485,4.4,,Instagram,63
+VEN1032,Rekha Nair,Pottery,Hubli,Rajasthan,1,Bengali,218,4.0,,Meesho,72
+VEN1033,Savitri Devi,Jewelry,Ahmedabad,Karnataka,13,Tamil,382,4.1,,Etsy,70
+VEN1034,Bhavana Devi,Bags,Gadag,West Bengal,4,Hindi,201,4.4,,Flipkart,75
+VEN1035,Anitha Kumar,Artisan Toys,Varanasi,West Bengal,26,Hindi|Bengali|Telugu,223,4.6,,Local Market,88
+VEN1036,Lakshmi Bai,Crochet,Bangalore,Gujarat,20,Kannada,417,4.5,Crochet,WhatsApp,92
+VEN1037,Kamala Menon,Wooden Crafts,Tumkur,Maharashtra,14,Tamil,15,4.9,Wooden Crafts,Local Market,85
+VEN1038,Geeta Ben,Pottery,Jaipur,Rajasthan,2,Telugu|Tamil,442,4.8,Pottery,Instagram,93
+VEN1039,Geeta Ben,Paintings,Hubli,Maharashtra,7,Bengali|Hindi,243,4.1,Paintings,WhatsApp,68
+VEN1040,Parvati Yadav,Paintings,Kolkata,Karnataka,3,Telugu|English|Hindi,324,4.9,,Amazon,81
+VEN1041,Shanta Bai,Wooden Crafts,Bidar,Madhya Pradesh,20,Tamil|Kannada|Marathi,304,4.3,Wooden Crafts,Instagram,86
+VEN1042,Asha Kumari,Artisan Toys,Dharwad,Madhya Pradesh,14,Tamil|Hindi|Marathi,132,4.1,,WhatsApp,91
+VEN1043,Parvati Yadav,Textiles,Lucknow,Gujarat,24,Tamil|Kannada|English,268,4.6,,Amazon,94
+VEN1044,Anitha Kumar,Pottery,Lucknow,Rajasthan,14,Kannada|Marathi,169,4.8,,Local Market,90
+VEN1045,Shanta Bai,Jewelry,Chennai,Gujarat,19,Marathi,211,5.0,Jewelry,Local Market,94
+VEN1046,Vijaya Lakshmi,Home Decor,Varanasi,Tamil Nadu,10,Kannada|Tamil|English,179,4.8,Home Decor,Flipkart,74
+VEN1047,Savitri Devi,Textiles,Lucknow,Maharashtra,6,Tamil|Bengali|Hindi,403,4.3,,Local Market,97
+VEN1048,Meera Kumari,Crochet,Varanasi,Uttar Pradesh,17,Telugu,459,4.6,,Meesho,86
+VEN1049,Bhavana Devi,Bags,Ahmedabad,Odisha,5,English,388,4.1,,Local Market,76
+VEN1050,Usha Devi,Artisan Toys,Dharwad,Tamil Nadu,27,Kannada|Tamil|English,44,4.4,Artisan Toys,WhatsApp,99
+VEN1051,Usha Devi,Pottery,Bhubaneswar,Karnataka,9,Telugu|Bengali,100,4.1,,Instagram,95
+VEN1052,Lakshmi Bai,Pottery,Varanasi,Telangana,11,Kannada|English|Tamil,393,4.1,,Meesho,70
+VEN1053,Sunita Sharma,Pottery,Bangalore,Uttar Pradesh,25,Bengali|Telugu,252,5.0,Pottery,Local Market,99
+VEN1054,Savitri Devi,Artisan Toys,Bellary,Rajasthan,22,Telugu|English|Kannada,282,4.0,,Instagram,67
+VEN1055,Parvati Yadav,Paintings,Ahmedabad,Telangana,17,Hindi,375,4.2,,Local Market,91
+VEN1056,Vijaya Lakshmi,Home Decor,Mangalore,Madhya Pradesh,17,Hindi|Telugu,492,4.9,,Flipkart,61
+VEN1057,Radha Devi,Artisan Toys,Gadag,Gujarat,17,Kannada|English|Hindi,224,4.5,Artisan Toys,Meesho,63
+VEN1058,Vijaya Lakshmi,Paintings,Jaipur,Madhya Pradesh,11,English|Kannada|Hindi,183,4.5,,Amazon,71
+VEN1059,Manjula Reddy,Artisan Toys,Varanasi,Gujarat,24,Telugu,135,4.6,,Meesho,82
+VEN1060,Rekha Nair,Pottery,Ahmedabad,Maharashtra,28,Kannada|Bengali,41,4.2,,Amazon,92
+VEN1061,Meera Kumari,Bamboo Crafts,Hubli,Karnataka,23,Marathi|Tamil,35,4.7,,Amazon,80
+VEN1062,Parvati Yadav,Home Decor,Chennai,Tamil Nadu,14,Marathi|Hindi,474,5.0,Home Decor,Flipkart,66
+VEN1063,Kamala Menon,Paintings,Gadag,Uttar Pradesh,21,Tamil|English|Bengali,118,5.0,,Meesho,83
+VEN1064,Sangeetha Rao,Wooden Crafts,Lucknow,Gujarat,27,Hindi|Tamil|Telugu,315,4.9,,Meesho,88
+VEN1065,Rekha Nair,Paintings,Bellary,Tamil Nadu,4,Marathi|Telugu,84,4.1,,Local Market,78
+VEN1066,Shanta Bai,Wooden Crafts,Hubli,Rajasthan,1,Bengali,169,4.8,,Local Market,61
+VEN1067,Anitha Kumar,Home Decor,Lucknow,Telangana,28,Marathi|Bengali|Telugu,477,4.5,Home Decor,Instagram,63
+VEN1068,Parvati Yadav,Bamboo Crafts,Tumkur,Rajasthan,1,Bengali|English|Telugu,270,4.5,,Meesho,95
+VEN1069,Geeta Ben,Artisan Toys,Hyderabad,Rajasthan,18,Marathi|English,217,4.5,,Meesho,79
+VEN1070,Lakshmi Bai,Textiles,Tumkur,Telangana,2,Telugu|Marathi,195,4.3,Textiles,Amazon,66
+VEN1071,Radha Devi,Crochet,Hubli,Karnataka,24,Bengali|Marathi,232,4.1,,Flipkart,64
+VEN1072,Manjula Reddy,Pottery,Tumkur,Telangana,22,Kannada,199,4.5,,Etsy,79
+VEN1073,Shanta Bai,Paintings,Bellary,Uttar Pradesh,14,Hindi,363,4.8,Paintings,Etsy,82
+VEN1074,Meera Kumari,Bamboo Crafts,Kalaburagi,Maharashtra,24,Bengali,188,3.9,,Instagram,93
+VEN1075,Meera Kumari,Home Decor,Raichur,Tamil Nadu,10,Tamil|Hindi,286,4.1,,Local Market,87
+VEN1076,Savitri Devi,Wooden Crafts,Bagalkot,Madhya Pradesh,27,Kannada,491,4.1,,WhatsApp,78
+VEN1077,Vijaya Lakshmi,Wooden Crafts,Kolkata,Madhya Pradesh,24,Marathi|Tamil,123,4.3,Wooden Crafts,WhatsApp,90
+VEN1078,Parvati Yadav,Paintings,Bhubaneswar,Rajasthan,15,English|Bengali,488,3.8,,Local Market,96
+VEN1079,Savitri Devi,Home Decor,Raichur,Karnataka,20,Kannada,281,4.9,,Meesho,67
+VEN1080,Manjula Reddy,Textiles,Chennai,Maharashtra,23,Marathi|Tamil,322,4.2,,WhatsApp,65
+VEN1081,Parvati Yadav,Paintings,Varanasi,Karnataka,19,Tamil,489,4.1,Paintings,Flipkart,74
+VEN1082,Geeta Ben,Textiles,Bidar,Maharashtra,18,English|Bengali|Kannada,23,4.3,,Instagram,61
+VEN1083,Usha Devi,Textiles,Chennai,Karnataka,3,English|Tamil|Marathi,59,5.0,,WhatsApp,64
+VEN1084,Saraswati Patil,Bags,Bidar,Odisha,26,Hindi|Telugu,426,4.4,,Amazon,66
+VEN1085,Saraswati Patil,Paintings,Bagalkot,Telangana,16,Tamil|Hindi,427,4.0,Paintings,Flipkart,79
+VEN1086,Parvati Yadav,Paintings,Varanasi,Telangana,14,English|Marathi|Hindi,147,4.3,,Amazon,72
+VEN1087,Meera Kumari,Home Decor,Lucknow,Rajasthan,1,Kannada|Bengali,122,4.7,,Etsy,85
+VEN1088,Savitri Devi,Bags,Bellary,Tamil Nadu,8,English|Hindi,67,4.9,,WhatsApp,64
+VEN1089,Rekha Nair,Crochet,Kalaburagi,Uttar Pradesh,14,Tamil|Bengali|Hindi,85,4.6,,Flipkart,69
+VEN1090,Manjula Reddy,Home Decor,Chennai,Maharashtra,4,Tamil|Telugu,208,4.9,Home Decor,Flipkart,75
+VEN1091,Kamala Menon,Jewelry,Bhubaneswar,Madhya Pradesh,5,English,266,4.8,,Meesho,88
+VEN1092,Bhavana Devi,Home Decor,Bhubaneswar,Odisha,12,Telugu|Bengali,439,4.2,,Amazon,90
+VEN1093,Asha Kumari,Bags,Chennai,Tamil Nadu,2,English|Bengali|Hindi,486,4.3,,Flipkart,66
+VEN1094,Priya Gowda,Home Decor,Dharwad,Gujarat,13,Telugu|Tamil,72,4.9,,Etsy,75
+VEN1095,Parvati Yadav,Wooden Crafts,Dharwad,Madhya Pradesh,13,Hindi|Tamil|English,329,4.9,,Flipkart,95
+VEN1096,Usha Devi,Bags,Hyderabad,Madhya Pradesh,14,English,378,3.9,,Etsy,79
+VEN1097,Asha Kumari,Artisan Toys,Ahmedabad,Tamil Nadu,16,Kannada,239,4.5,Artisan Toys,Instagram,93
+VEN1098,Rekha Nair,Paintings,Mysore,Tamil Nadu,24,English,157,4.6,Paintings,Local Market,94
+VEN1099,Meera Kumari,Paintings,Bidar,Uttar Pradesh,21,Marathi,458,4.0,,Etsy,75
+VEN1100,Saraswati Patil,Textiles,Kolkata,Odisha,6,Hindi|Telugu|Bengali,488,4.1,,Amazon,73
+VEN1101,Sunita Sharma,Wooden Crafts,Bidar,Gujarat,4,Telugu|Bengali|Tamil,275,4.4,,Meesho,79
+VEN1102,Sunita Sharma,Paintings,Lucknow,West Bengal,29,Kannada,95,3.9,,Amazon,88
+VEN1103,Meera Kumari,Wooden Crafts,Jaipur,West Bengal,29,Marathi|Telugu,135,4.0,,Meesho,90
+VEN1104,Radha Devi,Bags,Bagalkot,Uttar Pradesh,7,Telugu|Hindi|English,443,4.7,,Instagram,91
+VEN1105,Saraswati Patil,Jewelry,Dharwad,Odisha,21,Kannada,291,4.0,Jewelry,Local Market,81
+VEN1106,Lakshmi Bai,Bags,Raichur,Karnataka,23,Telugu|Marathi,20,4.8,,Local Market,68
+VEN1107,Bhavana Devi,Home Decor,Mangalore,Tamil Nadu,21,Hindi|Bengali|Tamil,317,5.0,Home Decor,Etsy,86
+VEN1108,Priya Gowda,Pottery,Hubli,Telangana,2,Kannada|Telugu|Tamil,258,3.9,,Meesho,94
+VEN1109,Sangeetha Rao,Home Decor,Mysore,Rajasthan,11,Tamil|Bengali|Hindi,46,4.8,,Instagram,66
+VEN1110,Sangeetha Rao,Home Decor,Kalaburagi,Madhya Pradesh,22,Marathi|Hindi,137,4.7,,WhatsApp,95
+VEN1111,Radha Devi,Paintings,Bangalore,Uttar Pradesh,22,Bengali|Marathi|Tamil,201,3.9,Paintings,Instagram,66
+VEN1112,Usha Devi,Wooden Crafts,Gadag,West Bengal,10,Tamil,392,4.0,,Instagram,61
+VEN1113,Parvati Yadav,Textiles,Dharwad,Gujarat,19,Tamil|English,444,4.3,Textiles,Flipkart,71
+VEN1114,Radha Devi,Crochet,Dharwad,Tamil Nadu,23,English|Hindi,354,5.0,Crochet,Instagram,87
+VEN1115,Manjula Reddy,Textiles,Bellary,Odisha,4,Kannada|Marathi,451,4.0,,WhatsApp,76
+VEN1116,Sunita Sharma,Bags,Bellary,Rajasthan,18,Hindi|Tamil,494,4.5,Bags,Meesho,93
+VEN1117,Lakshmi Bai,Artisan Toys,Bidar,Rajasthan,2,Marathi|English|Tamil,65,4.6,,Meesho,63
+VEN1118,Geeta Ben,Textiles,Bangalore,Karnataka,18,Hindi,365,4.0,Textiles,Flipkart,76
+VEN1119,Meera Kumari,Home Decor,Hyderabad,Gujarat,11,Telugu|Tamil,308,4.1,,Local Market,100
+VEN1120,Kamala Menon,Bamboo Crafts,Bellary,Madhya Pradesh,26,Telugu|Kannada,345,4.5,,Meesho,74
+VEN1121,Priya Gowda,Jewelry,Lucknow,Odisha,24,English,187,4.7,,Meesho,73
+VEN1122,Rekha Nair,Jewelry,Mysore,West Bengal,23,Kannada|Hindi|Marathi,499,4.9,,Etsy,73
+VEN1123,Radha Devi,Jewelry,Mangalore,Uttar Pradesh,24,Telugu|Kannada|Bengali,446,3.8,,Amazon,61
+VEN1124,Asha Kumari,Crochet,Chennai,Odisha,26,Marathi|Kannada,350,3.8,,Etsy,97
+VEN1125,Sangeetha Rao,Home Decor,Tumkur,Karnataka,30,Telugu,429,4.3,Home Decor,Meesho,87
+VEN1126,Sangeetha Rao,Textiles,Mangalore,Karnataka,26,Kannada|Bengali|English,159,3.9,,Flipkart,60
+VEN1127,Vijaya Lakshmi,Bags,Bhubaneswar,Telangana,26,Tamil,57,5.0,,Amazon,90
+VEN1128,Kamala Menon,Jewelry,Bagalkot,Uttar Pradesh,17,Hindi,70,4.1,,Etsy,72
+VEN1129,Saraswati Patil,Artisan Toys,Hyderabad,West Bengal,30,Bengali|Telugu|Hindi,137,3.8,,Etsy,91
+VEN1130,Rekha Nair,Pottery,Bhubaneswar,Gujarat,13,English|Hindi,455,4.6,,WhatsApp,81
+VEN1131,Rekha Nair,Paintings,Bidar,Odisha,13,Tamil|Bengali|Hindi,12,3.9,Paintings,Etsy,77
+VEN1132,Geeta Ben,Pottery,Raichur,West Bengal,11,Telugu|Bengali|Kannada,307,4.5,Pottery,Meesho,97
+VEN1133,Savitri Devi,Jewelry,Jaipur,Karnataka,16,Kannada|English,458,4.0,Jewelry,Local Market,87
+VEN1134,Kavitha Nair,Pottery,Raichur,West Bengal,15,English|Telugu|Marathi,231,4.3,,Instagram,73
+VEN1135,Sunita Sharma,Artisan Toys,Mysore,Rajasthan,7,English,455,4.0,,Amazon,68
+VEN1136,Shanta Bai,Home Decor,Lucknow,Rajasthan,17,Kannada|English,188,4.4,,Local Market,79
+VEN1137,Parvati Yadav,Wooden Crafts,Kolkata,Maharashtra,18,Telugu|Bengali|Kannada,389,4.0,Wooden Crafts,WhatsApp,61
+VEN1138,Asha Kumari,Home Decor,Ahmedabad,Odisha,12,Tamil,36,3.8,,Flipkart,63
+VEN1139,Parvati Yadav,Bamboo Crafts,Varanasi,Gujarat,26,Marathi|Telugu,10,4.8,,Meesho,60
+VEN1140,Kamala Menon,Bamboo Crafts,Bagalkot,Karnataka,23,Hindi,92,3.9,Bamboo Crafts,Amazon,71
+VEN1141,Parvati Yadav,Bamboo Crafts,Chennai,Telangana,30,Bengali|Telugu,325,4.0,,Flipkart,80
+VEN1142,Sunita Sharma,Artisan Toys,Dharwad,Madhya Pradesh,19,Marathi,421,4.5,,Instagram,97
+VEN1143,Kamala Menon,Home Decor,Mysore,West Bengal,24,Kannada|Marathi,381,3.8,Home Decor,Local Market,88
+VEN1144,Sangeetha Rao,Jewelry,Kolkata,West Bengal,3,Bengali,170,3.9,,Meesho,75
+VEN1145,Lakshmi Bai,Jewelry,Chennai,Telangana,2,Telugu,100,4.3,Jewelry,Etsy,74
+VEN1146,Asha Kumari,Wooden Crafts,Bangalore,Tamil Nadu,8,Tamil|Hindi,283,4.7,,WhatsApp,91
+VEN1147,Manjula Reddy,Jewelry,Bangalore,Telangana,30,Kannada|English,51,4.9,Jewelry,Amazon,70
+VEN1148,Bhavana Devi,Pottery,Dharwad,Telangana,18,Bengali,167,3.9,,Etsy,81
+VEN1149,Usha Devi,Crochet,Kalaburagi,Telangana,10,English|Kannada,169,4.6,Crochet,Flipkart,81
+VEN1150,Parvati Yadav,Crochet,Gadag,Tamil Nadu,23,Kannada|English,124,4.5,,Amazon,68
+VEN1151,Geeta Ben,Home Decor,Varanasi,Tamil Nadu,29,Marathi|Telugu,269,4.0,,Instagram,63
+VEN1152,Asha Kumari,Wooden Crafts,Lucknow,Maharashtra,7,Hindi|Telugu,40,4.9,Wooden Crafts,Instagram,83
+VEN1153,Lakshmi Bai,Bags,Kolkata,Madhya Pradesh,23,Kannada|Hindi,94,4.7,Bags,Amazon,75
+VEN1154,Saraswati Patil,Bamboo Crafts,Varanasi,Rajasthan,5,Bengali,53,4.0,Bamboo Crafts,Meesho,73
+VEN1155,Sangeetha Rao,Home Decor,Chennai,Rajasthan,22,Hindi,188,5.0,,WhatsApp,75
+VEN1156,Kamala Menon,Wooden Crafts,Raichur,Gujarat,19,Tamil,295,3.9,Wooden Crafts,Local Market,95
+VEN1157,Sangeetha Rao,Artisan Toys,Kalaburagi,Tamil Nadu,2,Kannada,207,4.5,,Amazon,97
+VEN1158,Bhavana Devi,Wooden Crafts,Kalaburagi,Odisha,30,Tamil,489,4.8,,Instagram,72
+VEN1159,Meera Kumari,Bags,Hubli,Karnataka,10,Kannada|Telugu,6,4.6,Bags,Flipkart,97
+VEN1160,Sangeetha Rao,Bamboo Crafts,Mysore,Tamil Nadu,28,Bengali|English,237,5.0,,Etsy,64
+VEN1161,Priya Gowda,Textiles,Kolkata,Uttar Pradesh,29,Hindi|Tamil,335,5.0,Textiles,Meesho,86
+VEN1162,Priya Gowda,Bamboo Crafts,Varanasi,Telangana,27,Marathi|Hindi,20,5.0,,WhatsApp,87
+VEN1163,Radha Devi,Bags,Ahmedabad,West Bengal,18,Hindi,316,4.1,,Flipkart,87
+VEN1164,Shanta Bai,Textiles,Tumkur,Karnataka,9,Hindi|Marathi,236,4.7,Textiles,Local Market,60
+VEN1165,Bhavana Devi,Paintings,Varanasi,Uttar Pradesh,3,Marathi|Telugu|Hindi,71,4.8,,WhatsApp,83
+VEN1166,Bhavana Devi,Jewelry,Chennai,Telangana,22,Marathi|Kannada,291,3.9,,Amazon,92
+VEN1167,Sunita Sharma,Jewelry,Kolkata,Uttar Pradesh,18,English|Marathi,132,4.1,,WhatsApp,74
+VEN1168,Kamala Menon,Artisan Toys,Mysore,Madhya Pradesh,16,Bengali|Hindi|Marathi,66,4.4,,Instagram,87
+VEN1169,Kamala Menon,Bags,Varanasi,Maharashtra,27,Hindi,230,4.3,,Etsy,99
+VEN1170,Parvati Yadav,Bags,Bangalore,Uttar Pradesh,11,Kannada,39,4.6,,WhatsApp,86
+VEN1171,Lakshmi Bai,Paintings,Mysore,Odisha,12,Marathi|Telugu,112,4.2,,Instagram,94
+VEN1172,Vijaya Lakshmi,Textiles,Bellary,Madhya Pradesh,30,Bengali|English,92,4.9,Textiles,WhatsApp,74
+VEN1173,Sunita Sharma,Bamboo Crafts,Bhubaneswar,Tamil Nadu,1,Kannada|Telugu,26,4.9,,Local Market,64
+VEN1174,Savitri Devi,Textiles,Varanasi,Maharashtra,3,Tamil|Kannada|Marathi,166,5.0,Textiles,Amazon,66
+VEN1175,Anitha Kumar,Home Decor,Hubli,Tamil Nadu,18,Kannada|Telugu|Tamil,16,4.5,Home Decor,Flipkart,87
+VEN1176,Sunita Sharma,Bamboo Crafts,Hubli,Telangana,29,English|Tamil,389,4.3,,WhatsApp,64
+VEN1177,Geeta Ben,Paintings,Varanasi,Madhya Pradesh,21,Bengali|Marathi,114,4.9,,Instagram,81
+VEN1178,Bhavana Devi,Pottery,Tumkur,Odisha,15,English,335,3.8,,Flipkart,66
+VEN1179,Vijaya Lakshmi,Jewelry,Kolkata,Maharashtra,18,Tamil|Marathi,90,4.5,Jewelry,Flipkart,71
+VEN1180,Kamala Menon,Pottery,Mysore,Maharashtra,3,Tamil|English|Hindi,459,4.0,Pottery,Meesho,79
+VEN1181,Manjula Reddy,Jewelry,Raichur,Tamil Nadu,11,English,204,4.9,,Amazon,65
+VEN1182,Asha Kumari,Jewelry,Chennai,Rajasthan,2,Marathi|Tamil|English,477,4.1,Jewelry,Amazon,62
+VEN1183,Manjula Reddy,Textiles,Varanasi,Maharashtra,10,Hindi,7,4.1,,Local Market,81
+VEN1184,Rekha Nair,Jewelry,Raichur,Madhya Pradesh,19,English|Hindi,350,3.8,,Amazon,85
+VEN1185,Lakshmi Bai,Home Decor,Mysore,Odisha,13,Hindi|Kannada|Bengali,213,4.8,Home Decor,Instagram,74
+VEN1186,Kamala Menon,Pottery,Ahmedabad,Uttar Pradesh,22,Kannada|Marathi|Bengali,388,4.9,,Instagram,61
+VEN1187,Anitha Kumar,Jewelry,Jaipur,Rajasthan,18,Marathi,481,4.8,,Instagram,80
+VEN1188,Meera Kumari,Wooden Crafts,Varanasi,Tamil Nadu,24,English|Marathi,115,4.2,,Instagram,82
+VEN1189,Kamala Menon,Crochet,Bidar,Telangana,16,Hindi,145,4.5,,Amazon,89
+VEN1190,Parvati Yadav,Crochet,Tumkur,Rajasthan,27,English|Hindi|Tamil,371,4.6,,Local Market,97
+VEN1191,Kamala Menon,Crochet,Ahmedabad,Uttar Pradesh,21,Bengali|Tamil|Hindi,142,3.9,Crochet,Flipkart,93
+VEN1192,Geeta Ben,Pottery,Bhubaneswar,Tamil Nadu,8,Bengali|English,263,3.8,,Flipkart,92
+VEN1193,Radha Devi,Textiles,Hubli,Rajasthan,22,Telugu,444,3.8,,Etsy,61
+VEN1194,Usha Devi,Pottery,Gadag,Maharashtra,11,Kannada|Marathi|Telugu,298,4.4,,WhatsApp,71
+VEN1195,Sangeetha Rao,Bamboo Crafts,Jaipur,Rajasthan,11,Hindi,111,4.0,Bamboo Crafts,WhatsApp,91
+VEN1196,Meera Kumari,Crochet,Kalaburagi,Telangana,27,Telugu|Kannada,161,4.8,Crochet,Flipkart,61
+VEN1197,Kavitha Nair,Pottery,Mangalore,Odisha,16,Hindi,81,4.3,,Amazon,78
+VEN1198,Parvati Yadav,Pottery,Raichur,Tamil Nadu,22,English|Marathi|Bengali,398,4.0,Pottery,Etsy,78
+VEN1199,Geeta Ben,Wooden Crafts,Bhubaneswar,West Bengal,10,Tamil,208,3.9,,Local Market,100
+VEN1200,Rekha Nair,Crochet,Hubli,Tamil Nadu,15,Bengali|Kannada,499,4.9,Crochet,Etsy,61
+VEN1201,Priya Gowda,Artisan Toys,Ahmedabad,Odisha,27,Kannada|Bengali,214,4.7,,Instagram,61
+VEN1202,Shanta Bai,Home Decor,Dharwad,Karnataka,24,Tamil|Marathi,422,4.0,,Local Market,68
+VEN1203,Usha Devi,Artisan Toys,Bangalore,Gujarat,29,Hindi|English|Marathi,128,4.0,,Local Market,77
+VEN1204,Kavitha Nair,Bamboo Crafts,Gadag,Tamil Nadu,10,Kannada|Tamil,81,4.2,Bamboo Crafts,Instagram,61
+VEN1205,Lakshmi Bai,Home Decor,Raichur,Rajasthan,13,Bengali|Marathi|Hindi,60,4.5,Home Decor,Flipkart,66
+VEN1206,Vijaya Lakshmi,Crochet,Hyderabad,Tamil Nadu,20,Marathi|Hindi,474,4.5,,Flipkart,69
+VEN1207,Bhavana Devi,Textiles,Bhubaneswar,Karnataka,16,Bengali|English,323,4.3,,Meesho,76
+VEN1208,Lakshmi Bai,Wooden Crafts,Gadag,Odisha,5,Bengali|English|Tamil,33,4.3,,Amazon,70
+VEN1209,Manjula Reddy,Wooden Crafts,Gadag,West Bengal,7,Hindi|Telugu,90,4.9,,Amazon,83
+VEN1210,Savitri Devi,Jewelry,Mysore,Odisha,7,Marathi,165,4.0,Jewelry,Amazon,62
+VEN1211,Geeta Ben,Textiles,Kalaburagi,Maharashtra,12,English,374,4.0,,Meesho,70
+VEN1212,Manjula Reddy,Textiles,Mangalore,Karnataka,24,Kannada|Bengali,416,4.7,,Flipkart,71
+VEN1213,Lakshmi Bai,Artisan Toys,Chennai,Karnataka,16,Tamil|Kannada|English,362,4.2,,Etsy,66
+VEN1214,Saraswati Patil,Artisan Toys,Kolkata,Odisha,23,Marathi|Telugu|Hindi,444,4.7,Artisan Toys,Instagram,100
+VEN1215,Rekha Nair,Textiles,Hyderabad,Telangana,8,Tamil,369,4.5,,WhatsApp,80
+VEN1216,Shanta Bai,Textiles,Ahmedabad,Maharashtra,4,Marathi,168,4.0,Textiles,Instagram,69
+VEN1217,Savitri Devi,Artisan Toys,Ahmedabad,Madhya Pradesh,11,Marathi|Kannada,430,4.7,,Etsy,75
+VEN1218,Asha Kumari,Artisan Toys,Varanasi,Uttar Pradesh,16,Tamil,75,3.9,Artisan Toys,WhatsApp,65
+VEN1219,Sunita Sharma,Bags,Jaipur,Karnataka,2,Marathi,199,4.9,,Amazon,67
+VEN1220,Usha Devi,Paintings,Varanasi,Telangana,21,Telugu|Kannada|Hindi,283,4.7,,Local Market,88
+VEN1221,Shanta Bai,Textiles,Mysore,Uttar Pradesh,30,English|Telugu|Kannada,38,4.0,Textiles,Meesho,67
+VEN1222,Savitri Devi,Crochet,Mysore,Tamil Nadu,16,Kannada,32,4.4,,Amazon,83
+VEN1223,Shanta Bai,Bags,Tumkur,Odisha,30,Tamil|Bengali,239,4.8,Bags,Meesho,99
+VEN1224,Manjula Reddy,Wooden Crafts,Bagalkot,Odisha,19,Marathi|Telugu,434,4.8,,Flipkart,74
+VEN1225,Shanta Bai,Bamboo Crafts,Bagalkot,Uttar Pradesh,24,Kannada|Marathi|Telugu,424,4.0,,Flipkart,93
+VEN1226,Shanta Bai,Crochet,Chennai,Rajasthan,10,Telugu|Bengali|Tamil,74,5.0,,Meesho,98
+VEN1227,Kamala Menon,Textiles,Dharwad,Gujarat,6,Kannada|English|Marathi,100,4.6,,WhatsApp,100
+VEN1228,Sunita Sharma,Home Decor,Mangalore,Telangana,6,Kannada|Bengali,141,4.5,Home Decor,Local Market,72
+VEN1229,Bhavana Devi,Jewelry,Bagalkot,Gujarat,23,Telugu|English|Hindi,57,4.7,Jewelry,WhatsApp,70
+VEN1230,Asha Kumari,Paintings,Bidar,Rajasthan,2,Tamil|Bengali|Hindi,227,4.0,,Instagram,66
+VEN1231,Anitha Kumar,Paintings,Bangalore,Rajasthan,28,Marathi|Telugu,341,4.4,,WhatsApp,84
+VEN1232,Meera Kumari,Textiles,Kalaburagi,Tamil Nadu,15,Hindi|Bengali|Telugu,327,4.8,Textiles,Local Market,61
+VEN1233,Asha Kumari,Textiles,Hyderabad,Rajasthan,25,Telugu|Tamil|Bengali,142,3.9,,WhatsApp,78
+VEN1234,Radha Devi,Wooden Crafts,Bellary,Uttar Pradesh,23,Hindi,498,4.3,,Flipkart,67
+VEN1235,Radha Devi,Crochet,Jaipur,Maharashtra,25,Tamil,8,4.6,Crochet,Local Market,78
+VEN1236,Sangeetha Rao,Crochet,Kolkata,Odisha,26,Telugu,272,4.2,,WhatsApp,98
+VEN1237,Rekha Nair,Paintings,Jaipur,Karnataka,22,Kannada|Bengali|Hindi,359,4.1,,Flipkart,72
+VEN1238,Lakshmi Bai,Jewelry,Chennai,West Bengal,19,Telugu|English|Marathi,307,4.7,,Instagram,80
+VEN1239,Manjula Reddy,Bags,Mangalore,Odisha,19,Bengali,432,4.8,Bags,Amazon,72
+VEN1240,Bhavana Devi,Crochet,Bidar,Uttar Pradesh,9,Marathi|Hindi|English,195,4.6,,Meesho,82
+VEN1241,Savitri Devi,Bags,Tumkur,Karnataka,16,English|Bengali,184,4.6,Bags,Etsy,70
+VEN1242,Savitri Devi,Wooden Crafts,Mysore,Tamil Nadu,28,English,102,5.0,Wooden Crafts,Flipkart,67
+VEN1243,Sunita Sharma,Wooden Crafts,Bagalkot,Tamil Nadu,19,Marathi|English,194,4.6,,Amazon,60
+VEN1244,Parvati Yadav,Bamboo Crafts,Kolkata,Odisha,26,Bengali|English|Kannada,493,4.8,Bamboo Crafts,Meesho,70
+VEN1245,Usha Devi,Home Decor,Hubli,Rajasthan,26,Telugu|Tamil|Marathi,474,4.6,Home Decor,Meesho,68
+VEN1246,Kavitha Nair,Paintings,Chennai,Odisha,22,Tamil|Hindi|Telugu,179,4.6,,Amazon,96
+VEN1247,Parvati Yadav,Textiles,Tumkur,Uttar Pradesh,30,Tamil,188,4.8,,Etsy,92
+VEN1248,Sunita Sharma,Bags,Dharwad,Odisha,29,Marathi,227,4.9,,Amazon,85
+VEN1249,Priya Gowda,Bamboo Crafts,Mysore,Madhya Pradesh,15,Tamil,372,4.1,,Instagram,81
+VEN1250,Anitha Kumar,Jewelry,Bangalore,West Bengal,27,Hindi|Tamil,125,4.9,,Amazon,78
+VEN1251,Kamala Menon,Pottery,Mysore,Maharashtra,26,Telugu|Bengali,191,4.2,,Meesho,77
+VEN1252,Geeta Ben,Bags,Varanasi,Gujarat,10,Telugu|Tamil|English,137,4.7,,Amazon,78
+VEN1253,Usha Devi,Paintings,Jaipur,Odisha,1,Kannada,490,4.9,Paintings,Meesho,64
+VEN1254,Sunita Sharma,Wooden Crafts,Chennai,Karnataka,8,Bengali,429,3.8,Wooden Crafts,Etsy,88
+VEN1255,Vijaya Lakshmi,Pottery,Mangalore,Tamil Nadu,18,Telugu|Bengali|Tamil,408,4.6,,Flipkart,72
+VEN1256,Usha Devi,Textiles,Jaipur,Gujarat,30,English,11,4.7,Textiles,Local Market,87
+VEN1257,Manjula Reddy,Pottery,Lucknow,Odisha,7,English,22,4.6,Pottery,Amazon,73
+VEN1258,Sunita Sharma,Wooden Crafts,Varanasi,Odisha,23,English,316,4.8,,Etsy,88
+VEN1259,Rekha Nair,Artisan Toys,Kalaburagi,Madhya Pradesh,23,Hindi|Marathi,317,4.5,Artisan Toys,Instagram,89
+VEN1260,Sunita Sharma,Home Decor,Chennai,Telangana,12,Telugu,44,4.2,Home Decor,Meesho,90
+VEN1261,Shanta Bai,Bamboo Crafts,Hubli,Telangana,26,English|Tamil|Marathi,233,4.2,,Instagram,66
+VEN1262,Kavitha Nair,Crochet,Raichur,Uttar Pradesh,22,English|Marathi,294,4.2,Crochet,Amazon,85
+VEN1263,Lakshmi Bai,Artisan Toys,Bangalore,Tamil Nadu,22,Bengali|English|Tamil,115,4.2,Artisan Toys,Etsy,86
+VEN1264,Lakshmi Bai,Wooden Crafts,Jaipur,Uttar Pradesh,30,Marathi|Telugu,43,4.1,Wooden Crafts,Amazon,77
+VEN1265,Asha Kumari,Home Decor,Hyderabad,West Bengal,28,Bengali|Hindi,342,4.8,,Instagram,93
+VEN1266,Usha Devi,Wooden Crafts,Mysore,Odisha,3,Bengali|Telugu,463,4.7,Wooden Crafts,Local Market,68
+VEN1267,Saraswati Patil,Home Decor,Kolkata,Maharashtra,27,Bengali,353,3.9,,Instagram,70
+VEN1268,Geeta Ben,Wooden Crafts,Kalaburagi,Gujarat,27,Tamil,138,3.8,,Flipkart,71
+VEN1269,Priya Gowda,Artisan Toys,Bagalkot,Karnataka,26,English|Marathi|Bengali,484,4.3,,Etsy,90
+VEN1270,Sunita Sharma,Pottery,Kalaburagi,Karnataka,27,Bengali|English,332,3.8,Pottery,WhatsApp,93
+VEN1271,Sangeetha Rao,Crochet,Raichur,Karnataka,25,Bengali|Marathi,302,4.0,,Meesho,71
+VEN1272,Lakshmi Bai,Jewelry,Lucknow,Uttar Pradesh,13,Hindi|Bengali,362,4.9,Jewelry,Amazon,96
+VEN1273,Vijaya Lakshmi,Jewelry,Bhubaneswar,Madhya Pradesh,6,Kannada|Tamil,142,4.4,,Etsy,84
+VEN1274,Savitri Devi,Bags,Ahmedabad,Madhya Pradesh,13,Telugu|Hindi,198,3.9,,WhatsApp,67
+VEN1275,Asha Kumari,Home Decor,Bhubaneswar,Tamil Nadu,6,Marathi|Kannada,190,4.4,,Amazon,73
+VEN1276,Radha Devi,Artisan Toys,Bagalkot,Karnataka,20,Hindi|Telugu,54,4.7,Artisan Toys,Flipkart,64
+VEN1277,Kavitha Nair,Home Decor,Lucknow,Rajasthan,24,Kannada|Telugu|English,216,4.9,Home Decor,Meesho,95
+VEN1278,Bhavana Devi,Crochet,Varanasi,Odisha,9,Marathi,98,4.0,,Amazon,94
+VEN1279,Shanta Bai,Crochet,Kolkata,Maharashtra,1,Tamil|Marathi,58,4.3,,Meesho,95
+VEN1280,Kamala Menon,Pottery,Hubli,Gujarat,25,Tamil|Marathi|Bengali,207,4.3,Pottery,Meesho,80
+VEN1281,Kamala Menon,Pottery,Mysore,Tamil Nadu,23,Bengali|Hindi|Tamil,368,4.5,Pottery,WhatsApp,100
+VEN1282,Asha Kumari,Bamboo Crafts,Tumkur,Odisha,13,Hindi|English|Bengali,360,4.9,Bamboo Crafts,Amazon,64
+VEN1283,Radha Devi,Textiles,Bagalkot,Rajasthan,26,Marathi|Telugu,66,4.5,,WhatsApp,84
+VEN1284,Vijaya Lakshmi,Textiles,Chennai,Maharashtra,16,Marathi|Kannada,98,4.5,Textiles,Instagram,62
+VEN1285,Kavitha Nair,Bamboo Crafts,Mysore,Madhya Pradesh,12,Tamil|Bengali|English,407,5.0,,Local Market,70
+VEN1286,Kavitha Nair,Bags,Mangalore,Rajasthan,30,Bengali|Kannada|Tamil,472,4.4,,Etsy,72
+VEN1287,Geeta Ben,Artisan Toys,Ahmedabad,Rajasthan,17,Marathi,443,3.8,Artisan Toys,Amazon,70
+VEN1288,Bhavana Devi,Wooden Crafts,Lucknow,Rajasthan,25,Kannada|Tamil,166,4.2,Wooden Crafts,WhatsApp,85
+VEN1289,Radha Devi,Crochet,Lucknow,Uttar Pradesh,2,Hindi|Kannada,197,3.8,Crochet,Instagram,91
+VEN1290,Asha Kumari,Wooden Crafts,Bangalore,West Bengal,1,Tamil|Kannada,96,4.3,,Flipkart,73
+VEN1291,Kamala Menon,Artisan Toys,Chennai,Odisha,2,Tamil,197,4.6,,Amazon,92
+VEN1292,Vijaya Lakshmi,Bamboo Crafts,Chennai,Tamil Nadu,10,Hindi|Bengali,236,4.9,,Flipkart,79
+VEN1293,Asha Kumari,Wooden Crafts,Kolkata,Madhya Pradesh,25,Kannada|Marathi|Bengali,245,3.8,,Etsy,82
+VEN1294,Bhavana Devi,Home Decor,Jaipur,Telangana,7,Hindi,412,4.7,Home Decor,Instagram,77
+VEN1295,Parvati Yadav,Home Decor,Bangalore,Gujarat,1,Tamil,37,4.8,,Amazon,80
+VEN1296,Meera Kumari,Bags,Varanasi,Telangana,20,Bengali|Kannada|English,307,4.6,,Instagram,69
+VEN1297,Bhavana Devi,Wooden Crafts,Bidar,Karnataka,24,English|Marathi|Bengali,345,4.5,,Local Market,82
+VEN1298,Usha Devi,Pottery,Chennai,Karnataka,7,Marathi,78,4.7,Pottery,Etsy,62
+VEN1299,Lakshmi Bai,Bags,Mysore,Telangana,25,Tamil|Kannada,92,4.4,Bags,Meesho,70
+VEN1300,Radha Devi,Wooden Crafts,Bagalkot,Gujarat,7,Hindi|English|Kannada,457,4.8,Wooden Crafts,Etsy,89
+VEN1301,Parvati Yadav,Bamboo Crafts,Mysore,Maharashtra,8,Tamil|Bengali|English,53,4.2,,Local Market,97
+VEN1302,Manjula Reddy,Home Decor,Dharwad,Telangana,22,Tamil|Kannada|English,351,4.8,Home Decor,Amazon,87
+VEN1303,Lakshmi Bai,Jewelry,Bagalkot,Odisha,28,Telugu,34,4.5,,Local Market,61
+VEN1304,Lakshmi Bai,Paintings,Bagalkot,Gujarat,3,Hindi,77,4.7,Paintings,WhatsApp,74
+VEN1305,Anitha Kumar,Crochet,Bagalkot,Karnataka,12,Marathi|Tamil,280,4.1,,Etsy,86
+VEN1306,Lakshmi Bai,Crochet,Varanasi,Uttar Pradesh,11,Marathi,96,4.4,Crochet,Instagram,71
+VEN1307,Radha Devi,Artisan Toys,Tumkur,Uttar Pradesh,9,English|Telugu|Tamil,231,4.3,,WhatsApp,68
+VEN1308,Savitri Devi,Crochet,Bellary,Uttar Pradesh,8,Hindi|English|Kannada,26,3.9,,Instagram,92
+VEN1309,Meera Kumari,Wooden Crafts,Ahmedabad,Maharashtra,13,Hindi,179,4.5,,Meesho,77
+VEN1310,Kavitha Nair,Jewelry,Mysore,Maharashtra,3,Marathi,316,3.9,,WhatsApp,63
+VEN1311,Vijaya Lakshmi,Home Decor,Ahmedabad,Karnataka,10,Tamil|English|Kannada,51,3.9,,WhatsApp,75
+VEN1312,Savitri Devi,Textiles,Lucknow,Tamil Nadu,12,Bengali,294,4.0,,Instagram,84
+VEN1313,Usha Devi,Artisan Toys,Bidar,Madhya Pradesh,13,Tamil,317,4.4,,Instagram,86
+VEN1314,Bhavana Devi,Wooden Crafts,Gadag,West Bengal,1,Bengali|English|Hindi,326,4.1,,WhatsApp,64
+VEN1315,Asha Kumari,Bamboo Crafts,Mysore,Rajasthan,27,Kannada|Bengali,72,3.9,,Meesho,83
+VEN1316,Meera Kumari,Bamboo Crafts,Hubli,Telangana,12,Kannada,48,4.1,,Local Market,83
+VEN1317,Rekha Nair,Bamboo Crafts,Gadag,Uttar Pradesh,10,Hindi,87,4.9,,Local Market,70
+VEN1318,Rekha Nair,Pottery,Dharwad,Madhya Pradesh,4,Telugu|Marathi,369,4.8,,Flipkart,61
+VEN1319,Saraswati Patil,Crochet,Lucknow,Madhya Pradesh,5,English,270,4.3,Crochet,Meesho,85
+VEN1320,Geeta Ben,Jewelry,Ahmedabad,Odisha,4,Marathi|Kannada,81,4.8,,WhatsApp,92
+VEN1321,Usha Devi,Pottery,Bangalore,Karnataka,20,Marathi|Tamil|Bengali,187,3.9,,Meesho,66
+VEN1322,Saraswati Patil,Pottery,Jaipur,Gujarat,12,Marathi|Kannada|Hindi,118,3.8,,Local Market,87
+VEN1323,Savitri Devi,Paintings,Hyderabad,Gujarat,30,Hindi|Marathi,87,4.5,Paintings,Instagram,80
+VEN1324,Shanta Bai,Home Decor,Gadag,West Bengal,26,Telugu,74,4.3,Home Decor,Meesho,83
+VEN1325,Priya Gowda,Pottery,Ahmedabad,Uttar Pradesh,1,Telugu,180,4.4,,Meesho,67
+VEN1326,Vijaya Lakshmi,Artisan Toys,Ahmedabad,Uttar Pradesh,17,English,48,4.2,,Etsy,73
+VEN1327,Kavitha Nair,Crochet,Dharwad,Telangana,5,Kannada|Telugu,323,4.9,Crochet,Amazon,62
+VEN1328,Lakshmi Bai,Home Decor,Raichur,Maharashtra,16,English|Kannada,285,4.3,Home Decor,Amazon,89
+VEN1329,Kamala Menon,Artisan Toys,Tumkur,Rajasthan,13,English|Marathi,407,4.0,,WhatsApp,97
+VEN1330,Radha Devi,Artisan Toys,Varanasi,Madhya Pradesh,30,Telugu|Kannada|Marathi,63,3.9,Artisan Toys,Instagram,99
+VEN1331,Sunita Sharma,Crochet,Varanasi,Uttar Pradesh,23,Kannada,203,4.8,,Etsy,75
+VEN1332,Parvati Yadav,Artisan Toys,Ahmedabad,Gujarat,11,Bengali|Telugu,122,4.6,,Meesho,98
+VEN1333,Savitri Devi,Wooden Crafts,Gadag,Telangana,22,Hindi,367,4.9,,Amazon,96
+VEN1334,Meera Kumari,Home Decor,Tumkur,Madhya Pradesh,4,Marathi|Kannada|English,234,4.0,Home Decor,Meesho,96
+VEN1335,Radha Devi,Wooden Crafts,Bellary,Uttar Pradesh,24,Telugu,304,3.9,,Flipkart,61
+VEN1336,Asha Kumari,Textiles,Jaipur,Madhya Pradesh,7,Kannada|Marathi,195,4.4,,Flipkart,60
+VEN1337,Savitri Devi,Jewelry,Gadag,West Bengal,28,Tamil|Marathi|Telugu,392,4.6,,Flipkart,63
+VEN1338,Asha Kumari,Pottery,Mangalore,Gujarat,8,English,200,3.9,,WhatsApp,74
+VEN1339,Kavitha Nair,Home Decor,Mysore,West Bengal,18,Kannada,127,4.1,,Amazon,70
+VEN1340,Priya Gowda,Textiles,Kalaburagi,West Bengal,18,Marathi|Kannada,45,4.9,,Etsy,97
+VEN1341,Rekha Nair,Crochet,Lucknow,West Bengal,21,Kannada|Tamil|English,419,4.2,,Amazon,92
+VEN1342,Anitha Kumar,Bamboo Crafts,Kalaburagi,Telangana,30,English|Tamil,103,4.1,,Meesho,70
+VEN1343,Kamala Menon,Bamboo Crafts,Bangalore,Madhya Pradesh,28,Kannada|English,380,4.9,Bamboo Crafts,Flipkart,99
+VEN1344,Sunita Sharma,Wooden Crafts,Dharwad,Telangana,1,Kannada,480,4.7,,Amazon,68
+VEN1345,Sangeetha Rao,Bags,Jaipur,Karnataka,18,Bengali|Telugu,70,4.3,Bags,Flipkart,79
+VEN1346,Sunita Sharma,Pottery,Hubli,Karnataka,15,Bengali|Telugu,220,4.1,Pottery,Etsy,64
+VEN1347,Parvati Yadav,Textiles,Kolkata,Maharashtra,11,Tamil,84,5.0,,Flipkart,98
+VEN1348,Priya Gowda,Textiles,Bellary,Telangana,12,Telugu|Marathi|Bengali,144,4.1,,Amazon,62
+VEN1349,Rekha Nair,Jewelry,Dharwad,Uttar Pradesh,8,Telugu,492,4.1,Jewelry,Etsy,63
+VEN1350,Asha Kumari,Home Decor,Bhubaneswar,Odisha,14,Marathi,105,4.2,,Amazon,79
+VEN1351,Usha Devi,Pottery,Varanasi,Madhya Pradesh,5,Marathi,186,4.7,,Flipkart,91
+VEN1352,Lakshmi Bai,Home Decor,Bangalore,Karnataka,22,Telugu|English|Tamil,63,4.6,,Amazon,68
+VEN1353,Bhavana Devi,Pottery,Jaipur,Madhya Pradesh,18,Kannada|Hindi|Marathi,197,4.0,,Flipkart,64
+VEN1354,Usha Devi,Wooden Crafts,Tumkur,Telangana,13,Tamil,427,5.0,,Amazon,66
+VEN1355,Kavitha Nair,Artisan Toys,Bangalore,Karnataka,22,Bengali|English|Kannada,20,4.0,,Flipkart,68
+VEN1356,Savitri Devi,Home Decor,Hyderabad,West Bengal,26,English|Hindi,98,4.7,Home Decor,Instagram,93
+VEN1357,Manjula Reddy,Crochet,Tumkur,Madhya Pradesh,24,English|Bengali,266,4.2,,Meesho,85
+VEN1358,Sunita Sharma,Crochet,Bhubaneswar,Rajasthan,18,Bengali,419,5.0,Crochet,Local Market,73
+VEN1359,Kavitha Nair,Textiles,Hyderabad,Gujarat,30,Tamil|Telugu|Hindi,263,4.1,,WhatsApp,60
+VEN1360,Kavitha Nair,Paintings,Tumkur,Uttar Pradesh,8,Tamil|Kannada|Hindi,438,4.6,,Etsy,96
+VEN1361,Manjula Reddy,Jewelry,Varanasi,Gujarat,22,Tamil,263,5.0,,Instagram,94
+VEN1362,Shanta Bai,Bamboo Crafts,Lucknow,Uttar Pradesh,26,Tamil,394,4.7,,Instagram,73
+VEN1363,Meera Kumari,Home Decor,Ahmedabad,Telangana,11,Tamil,18,4.0,,Instagram,97
+VEN1364,Lakshmi Bai,Textiles,Bhubaneswar,Odisha,10,Kannada|Marathi,114,4.0,,Amazon,80
+VEN1365,Anitha Kumar,Jewelry,Mysore,Karnataka,7,Tamil|English,292,4.9,,Amazon,85
+VEN1366,Sangeetha Rao,Pottery,Dharwad,Tamil Nadu,16,English,65,4.6,,Etsy,97
+VEN1367,Saraswati Patil,Crochet,Tumkur,Odisha,24,Hindi,415,3.9,Crochet,Flipkart,78
+VEN1368,Kamala Menon,Bags,Bagalkot,Uttar Pradesh,18,Kannada|Marathi,203,4.8,,Flipkart,94
+VEN1369,Priya Gowda,Home Decor,Jaipur,Tamil Nadu,11,Kannada,195,3.9,,Etsy,86
+VEN1370,Priya Gowda,Home Decor,Chennai,West Bengal,24,Telugu|Bengali,444,4.4,Home Decor,Local Market,67
+VEN1371,Radha Devi,Home Decor,Ahmedabad,Maharashtra,13,Telugu|Hindi,443,4.3,,Meesho,71
+VEN1372,Anitha Kumar,Jewelry,Chennai,Maharashtra,5,Telugu|English|Bengali,188,4.5,Jewelry,Local Market,91
+VEN1373,Sangeetha Rao,Artisan Toys,Bangalore,Odisha,24,Kannada|Bengali,323,4.4,,Amazon,62
+VEN1374,Bhavana Devi,Crochet,Dharwad,Uttar Pradesh,3,Telugu|English,144,4.0,,Etsy,74
+VEN1375,Sangeetha Rao,Artisan Toys,Varanasi,Rajasthan,21,Hindi|Bengali,201,4.3,,Meesho,82
+VEN1376,Radha Devi,Crochet,Varanasi,Gujarat,30,Bengali|Hindi|Tamil,11,4.0,,Amazon,86
+VEN1377,Sangeetha Rao,Crochet,Ahmedabad,Odisha,14,Hindi,353,4.1,,Etsy,70
+VEN1378,Usha Devi,Artisan Toys,Lucknow,Karnataka,8,Bengali|Marathi,170,4.3,,Meesho,80
+VEN1379,Kamala Menon,Pottery,Kolkata,Uttar Pradesh,16,Hindi|Bengali|Telugu,306,4.1,,Meesho,100
+VEN1380,Saraswati Patil,Wooden Crafts,Bagalkot,Karnataka,29,Tamil|Hindi,251,4.8,,WhatsApp,79
+VEN1381,Kavitha Nair,Wooden Crafts,Hubli,Gujarat,2,Hindi|English,49,4.9,,Local Market,84
+VEN1382,Savitri Devi,Textiles,Bidar,Odisha,28,English|Bengali|Hindi,326,4.0,Textiles,Etsy,75
+VEN1383,Lakshmi Bai,Wooden Crafts,Dharwad,Madhya Pradesh,11,Tamil|Bengali,304,4.4,,Etsy,100
+VEN1384,Sangeetha Rao,Paintings,Kolkata,Uttar Pradesh,13,Tamil|Hindi,242,4.5,,Etsy,81
+VEN1385,Geeta Ben,Paintings,Bagalkot,Maharashtra,29,Bengali|Hindi|Kannada,175,4.8,Paintings,Flipkart,78
+VEN1386,Savitri Devi,Bamboo Crafts,Bellary,Odisha,21,English|Tamil,297,4.4,,WhatsApp,97
+VEN1387,Usha Devi,Jewelry,Gadag,Telangana,9,English|Marathi|Bengali,131,4.7,,Etsy,91
+VEN1388,Sangeetha Rao,Artisan Toys,Kolkata,Madhya Pradesh,26,Tamil|Hindi,370,4.6,Artisan Toys,WhatsApp,61
+VEN1389,Radha Devi,Paintings,Gadag,West Bengal,23,Marathi,139,4.7,,Flipkart,100
+VEN1390,Savitri Devi,Home Decor,Bagalkot,Gujarat,27,Bengali,435,5.0,Home Decor,Local Market,64
+VEN1391,Meera Kumari,Wooden Crafts,Bangalore,Rajasthan,26,English,125,4.4,,WhatsApp,73
+VEN1392,Sangeetha Rao,Pottery,Bangalore,Madhya Pradesh,17,Tamil|Marathi,245,4.7,Pottery,Local Market,69
+VEN1393,Asha Kumari,Jewelry,Bagalkot,Madhya Pradesh,18,Hindi|Telugu,193,4.5,,Instagram,70
+VEN1394,Manjula Reddy,Home Decor,Jaipur,Maharashtra,24,Telugu,99,4.9,,Flipkart,61
+VEN1395,Sangeetha Rao,Bags,Bangalore,Tamil Nadu,15,Tamil|English|Kannada,107,4.9,Bags,Local Market,72
+VEN1396,Asha Kumari,Home Decor,Ahmedabad,Madhya Pradesh,27,Tamil|Hindi|Marathi,334,3.8,Home Decor,WhatsApp,69
+VEN1397,Savitri Devi,Bags,Jaipur,Karnataka,4,Bengali,267,4.5,,Flipkart,79
+VEN1398,Saraswati Patil,Jewelry,Kalaburagi,Tamil Nadu,24,English|Telugu,9,4.5,,WhatsApp,90
+VEN1399,Kamala Menon,Artisan Toys,Varanasi,Telangana,22,Marathi,190,4.8,,WhatsApp,65
+VEN1400,Kamala Menon,Textiles,Mangalore,Madhya Pradesh,25,English|Hindi|Kannada,294,4.7,,Flipkart,93
+VEN1401,Meera Kumari,Paintings,Varanasi,Tamil Nadu,22,Tamil,332,4.2,Paintings,Etsy,70
+VEN1402,Parvati Yadav,Paintings,Dharwad,Odisha,24,Marathi|Telugu,31,4.7,Paintings,Instagram,65
+VEN1403,Kavitha Nair,Crochet,Ahmedabad,Madhya Pradesh,20,Telugu|Hindi|Tamil,202,3.8,,Flipkart,60
+VEN1404,Sunita Sharma,Home Decor,Tumkur,Rajasthan,17,English,85,4.6,,Instagram,98
+VEN1405,Rekha Nair,Artisan Toys,Dharwad,Madhya Pradesh,18,Bengali,396,3.9,,Amazon,88
+VEN1406,Manjula Reddy,Bamboo Crafts,Ahmedabad,Rajasthan,19,Hindi|Kannada,494,4.7,,Amazon,78
+VEN1407,Priya Gowda,Artisan Toys,Kalaburagi,Odisha,30,Kannada|Hindi,79,4.7,,Local Market,75
+VEN1408,Bhavana Devi,Pottery,Hubli,Gujarat,18,English|Telugu|Kannada,441,4.1,,Amazon,84
+VEN1409,Geeta Ben,Textiles,Bhubaneswar,Uttar Pradesh,15,Hindi|Tamil|English,402,4.3,Textiles,Local Market,76
+VEN1410,Manjula Reddy,Wooden Crafts,Kalaburagi,Uttar Pradesh,20,Hindi|Bengali,21,4.1,,Instagram,74
+VEN1411,Priya Gowda,Bamboo Crafts,Chennai,Telangana,5,Marathi|Telugu,80,4.8,Bamboo Crafts,Meesho,67
+VEN1412,Vijaya Lakshmi,Bamboo Crafts,Bagalkot,Madhya Pradesh,7,Telugu|Marathi,85,4.6,,Flipkart,73
+VEN1413,Saraswati Patil,Home Decor,Kolkata,Maharashtra,4,English|Hindi|Tamil,410,4.0,,Etsy,71
+VEN1414,Priya Gowda,Jewelry,Mysore,Odisha,3,Bengali,89,4.9,,Local Market,95
+VEN1415,Meera Kumari,Bags,Bidar,West Bengal,12,Kannada|Tamil,335,4.5,,Amazon,91
+VEN1416,Kavitha Nair,Bamboo Crafts,Hubli,Rajasthan,17,Telugu|Hindi,435,4.2,Bamboo Crafts,Flipkart,87
+VEN1417,Kamala Menon,Artisan Toys,Varanasi,Madhya Pradesh,25,Marathi|Telugu,392,4.7,,Etsy,66
+VEN1418,Manjula Reddy,Jewelry,Varanasi,Tamil Nadu,23,Hindi|English,418,4.9,Jewelry,Etsy,84
+VEN1419,Lakshmi Bai,Bamboo Crafts,Dharwad,Telangana,12,English|Tamil,339,3.9,,Meesho,74
+VEN1420,Saraswati Patil,Jewelry,Kalaburagi,Tamil Nadu,16,Tamil|Kannada|English,341,4.3,Jewelry,Instagram,61
+VEN1421,Anitha Kumar,Paintings,Hyderabad,Telangana,7,Marathi,312,4.3,Paintings,Local Market,66
+VEN1422,Asha Kumari,Crochet,Hubli,Rajasthan,13,Kannada|Telugu|Marathi,391,4.9,Crochet,Local Market,60
+VEN1423,Anitha Kumar,Wooden Crafts,Bagalkot,Uttar Pradesh,21,Tamil|Telugu|Kannada,133,4.8,,Etsy,78
+VEN1424,Lakshmi Bai,Artisan Toys,Bhubaneswar,Rajasthan,28,English|Bengali,412,4.4,,WhatsApp,79
+VEN1425,Parvati Yadav,Jewelry,Varanasi,Madhya Pradesh,26,Telugu|Marathi,209,4.2,,Instagram,65
+VEN1426,Rekha Nair,Home Decor,Kolkata,Gujarat,27,Hindi,147,3.8,,WhatsApp,73
+VEN1427,Usha Devi,Artisan Toys,Dharwad,Uttar Pradesh,3,Tamil|Telugu|Bengali,130,4.1,Artisan Toys,Instagram,97
+VEN1428,Meera Kumari,Pottery,Ahmedabad,Odisha,15,Telugu|Tamil,356,4.4,,Instagram,80
+VEN1429,Saraswati Patil,Paintings,Kolkata,Maharashtra,28,Tamil|Hindi,276,4.4,,Meesho,74
+VEN1430,Meera Kumari,Textiles,Mangalore,Tamil Nadu,19,Marathi|Tamil|Bengali,19,4.8,,Meesho,80
+VEN1431,Rekha Nair,Bags,Mangalore,West Bengal,7,Tamil|Telugu|Hindi,66,4.4,,Meesho,87
+VEN1432,Saraswati Patil,Paintings,Hyderabad,Gujarat,29,Bengali|Kannada|English,491,4.7,Paintings,Local Market,88
+VEN1433,Saraswati Patil,Paintings,Mysore,Maharashtra,21,Hindi|Kannada,267,4.4,,Instagram,61
+VEN1434,Savitri Devi,Jewelry,Kalaburagi,Uttar Pradesh,20,Marathi|Kannada|English,170,3.9,,WhatsApp,77
+VEN1435,Priya Gowda,Artisan Toys,Dharwad,Rajasthan,1,Hindi|English|Kannada,466,4.8,,WhatsApp,89
+VEN1436,Kavitha Nair,Paintings,Hubli,Tamil Nadu,22,Hindi,284,4.9,Paintings,Etsy,92
+VEN1437,Sunita Sharma,Paintings,Jaipur,Rajasthan,17,Bengali|Tamil|Marathi,422,4.5,,Local Market,84
+VEN1438,Savitri Devi,Bags,Mysore,West Bengal,10,English,298,4.7,Bags,Meesho,65
+VEN1439,Vijaya Lakshmi,Jewelry,Ahmedabad,Madhya Pradesh,15,Kannada,399,3.9,,Local Market,64
+VEN1440,Vijaya Lakshmi,Artisan Toys,Bidar,Rajasthan,4,Tamil|Hindi,348,4.1,Artisan Toys,Local Market,97
+VEN1441,Saraswati Patil,Crochet,Bellary,Rajasthan,26,English|Telugu,487,4.1,Crochet,WhatsApp,86
+VEN1442,Bhavana Devi,Paintings,Mysore,Odisha,17,English|Tamil|Kannada,29,4.0,,WhatsApp,68
+VEN1443,Vijaya Lakshmi,Jewelry,Tumkur,Gujarat,25,Marathi|Tamil,46,4.7,,Flipkart,63
+VEN1444,Lakshmi Bai,Jewelry,Mangalore,Tamil Nadu,13,Marathi|English|Bengali,369,3.8,,Amazon,70
+VEN1445,Saraswati Patil,Home Decor,Mysore,Rajasthan,24,Kannada|Telugu|Bengali,316,3.9,,Flipkart,67
+VEN1446,Manjula Reddy,Home Decor,Mangalore,Madhya Pradesh,3,Hindi,133,4.4,Home Decor,Flipkart,64
+VEN1447,Usha Devi,Pottery,Bhubaneswar,Uttar Pradesh,4,Bengali,340,4.5,Pottery,WhatsApp,96
+VEN1448,Sangeetha Rao,Bags,Dharwad,Madhya Pradesh,18,Bengali|Tamil|Marathi,224,4.4,,WhatsApp,70
+VEN1449,Asha Kumari,Bags,Bellary,Gujarat,17,Hindi,87,4.1,Bags,Etsy,89
+VEN1450,Sangeetha Rao,Bamboo Crafts,Dharwad,Karnataka,17,Bengali|Telugu,435,4.2,,Local Market,96
+VEN1451,Usha Devi,Home Decor,Kolkata,Rajasthan,7,Hindi|English,339,4.1,,Etsy,82
+VEN1452,Usha Devi,Textiles,Bellary,Madhya Pradesh,24,Marathi|Hindi|Kannada,16,4.1,,Amazon,69
+VEN1453,Radha Devi,Home Decor,Lucknow,Karnataka,20,Marathi,346,4.0,Home Decor,Amazon,75
+VEN1454,Usha Devi,Artisan Toys,Lucknow,Gujarat,4,Hindi|Bengali,181,5.0,Artisan Toys,Instagram,88
+VEN1455,Geeta Ben,Bags,Bangalore,Telangana,22,Marathi|Tamil|Hindi,41,3.9,,WhatsApp,93
+VEN1456,Lakshmi Bai,Bags,Varanasi,Odisha,18,Kannada|Marathi|Hindi,138,4.5,,Instagram,72
+VEN1457,Asha Kumari,Wooden Crafts,Hubli,Uttar Pradesh,4,Kannada|Hindi,205,4.3,,Instagram,70
+VEN1458,Asha Kumari,Crochet,Kolkata,Telangana,20,Hindi|Tamil,342,4.6,Crochet,Meesho,68
+VEN1459,Radha Devi,Jewelry,Varanasi,Rajasthan,4,English|Marathi,312,4.4,,Etsy,92
+VEN1460,Savitri Devi,Artisan Toys,Dharwad,Uttar Pradesh,14,Bengali|English|Telugu,270,4.6,,Meesho,70
+VEN1461,Priya Gowda,Wooden Crafts,Bellary,Karnataka,10,Hindi,423,4.5,,Etsy,79
+VEN1462,Rekha Nair,Home Decor,Jaipur,Rajasthan,17,Tamil|Bengali|English,132,4.5,Home Decor,Flipkart,60
+VEN1463,Usha Devi,Artisan Toys,Bagalkot,Tamil Nadu,13,English|Hindi,77,4.0,,Instagram,75
+VEN1464,Shanta Bai,Bamboo Crafts,Kalaburagi,Telangana,14,Bengali|English,143,4.5,,Instagram,66
+VEN1465,Kavitha Nair,Home Decor,Hyderabad,Karnataka,10,Telugu|Marathi|Kannada,53,4.6,,Meesho,81
+VEN1466,Radha Devi,Paintings,Kolkata,Tamil Nadu,12,Tamil|Marathi|Telugu,284,4.7,,Etsy,72
+VEN1467,Meera Kumari,Crochet,Gadag,Maharashtra,11,Hindi|Telugu,217,4.8,Crochet,Instagram,60
+VEN1468,Rekha Nair,Bags,Tumkur,Karnataka,26,English|Hindi,463,4.3,,Meesho,94
+VEN1469,Priya Gowda,Wooden Crafts,Bellary,Telangana,26,Bengali|English|Hindi,121,3.8,Wooden Crafts,Meesho,95
+VEN1470,Savitri Devi,Pottery,Mysore,Gujarat,18,Marathi|Tamil,457,4.0,Pottery,Etsy,65
+VEN1471,Manjula Reddy,Wooden Crafts,Jaipur,Karnataka,15,Kannada,335,4.5,,WhatsApp,72
+VEN1472,Sangeetha Rao,Crochet,Ahmedabad,Telangana,28,Bengali,473,4.5,,Amazon,97
+VEN1473,Parvati Yadav,Bags,Kalaburagi,West Bengal,18,English,434,4.5,,Amazon,81
+VEN1474,Kavitha Nair,Artisan Toys,Bidar,Madhya Pradesh,6,Tamil|Telugu,96,4.8,,Meesho,69
+VEN1475,Asha Kumari,Jewelry,Raichur,Maharashtra,27,Kannada|Telugu|Tamil,142,5.0,Jewelry,Instagram,77
+VEN1476,Radha Devi,Pottery,Lucknow,Karnataka,23,Hindi|Bengali|Marathi,360,4.9,,Meesho,97
+VEN1477,Shanta Bai,Bags,Hyderabad,Odisha,20,Marathi,216,4.9,Bags,Flipkart,82
+VEN1478,Sangeetha Rao,Wooden Crafts,Varanasi,Odisha,27,English|Tamil,356,5.0,,Amazon,99
+VEN1479,Rekha Nair,Pottery,Tumkur,Rajasthan,18,Marathi|Kannada,483,4.8,Pottery,Instagram,100
+VEN1480,Vijaya Lakshmi,Crochet,Mysore,Uttar Pradesh,19,Telugu|Bengali,292,4.9,,Meesho,60
+VEN1481,Asha Kumari,Crochet,Bagalkot,Odisha,27,Telugu,384,4.7,,Etsy,99
+VEN1482,Radha Devi,Pottery,Jaipur,Madhya Pradesh,25,Tamil|English,62,4.1,Pottery,Instagram,90
+VEN1483,Shanta Bai,Pottery,Gadag,Rajasthan,21,Kannada,428,4.7,Pottery,Etsy,79
+VEN1484,Anitha Kumar,Crochet,Bangalore,Odisha,27,Bengali|Tamil,275,4.1,Crochet,Amazon,97
+VEN1485,Anitha Kumar,Paintings,Bellary,Uttar Pradesh,20,Marathi,211,3.9,Paintings,Etsy,92
+VEN1486,Kavitha Nair,Wooden Crafts,Bagalkot,Rajasthan,24,Marathi|Bengali,263,3.8,,Local Market,82
+VEN1487,Shanta Bai,Home Decor,Bangalore,Karnataka,20,Telugu,353,4.0,Home Decor,Etsy,76
+VEN1488,Saraswati Patil,Bamboo Crafts,Chennai,Telangana,7,Telugu|Bengali,490,4.1,,Etsy,85
+VEN1489,Asha Kumari,Crochet,Hyderabad,Tamil Nadu,1,Hindi|Marathi,187,3.9,,Instagram,96
+VEN1490,Sangeetha Rao,Home Decor,Bhubaneswar,West Bengal,15,Hindi|Kannada|Bengali,136,4.5,,Meesho,83
+VEN1491,Meera Kumari,Bags,Hubli,West Bengal,28,English,277,4.1,,Instagram,95
+VEN1492,Savitri Devi,Crochet,Bhubaneswar,Karnataka,12,Kannada,122,3.8,,Flipkart,90
+VEN1493,Saraswati Patil,Crochet,Mysore,Odisha,20,Kannada|English|Marathi,155,4.1,Crochet,Local Market,68
+VEN1494,Savitri Devi,Jewelry,Jaipur,Karnataka,19,Kannada|English,499,4.7,Jewelry,Meesho,87
+VEN1495,Geeta Ben,Wooden Crafts,Raichur,West Bengal,21,Telugu,198,3.8,Wooden Crafts,Etsy,67
+VEN1496,Rekha Nair,Paintings,Dharwad,Telangana,28,English,204,4.4,,Amazon,68
+VEN1497,Rekha Nair,Paintings,Bangalore,Rajasthan,28,Bengali|Tamil|Marathi,279,4.5,,Meesho,86
+VEN1498,Vijaya Lakshmi,Home Decor,Lucknow,West Bengal,10,Telugu|English|Tamil,153,4.9,Home Decor,Etsy,84
+VEN1499,Usha Devi,Paintings,Ahmedabad,Gujarat,2,Kannada,46,4.7,Paintings,Instagram,89
+VEN1500,Savitri Devi,Textiles,Bellary,Tamil Nadu,17,Telugu|Tamil,77,4.4,Textiles,Meesho,61
+VEN1501,Geeta Ben,Bamboo Crafts,Bellary,Maharashtra,24,English,380,3.9,,Instagram,84
+VEN1502,Meera Kumari,Textiles,Varanasi,Karnataka,2,Bengali|Marathi,318,4.8,,Meesho,73
+VEN1503,Manjula Reddy,Artisan Toys,Hyderabad,West Bengal,5,English,295,3.8,Artisan Toys,Local Market,81
+VEN1504,Priya Gowda,Artisan Toys,Raichur,West Bengal,15,Marathi|Kannada|Telugu,39,4.3,Artisan Toys,Amazon,83
+VEN1505,Anitha Kumar,Bamboo Crafts,Gadag,West Bengal,16,Telugu|English,297,4.5,,Meesho,61
+VEN1506,Saraswati Patil,Artisan Toys,Mangalore,West Bengal,13,Hindi|Telugu,176,4.5,Artisan Toys,Amazon,94
+VEN1507,Lakshmi Bai,Wooden Crafts,Bagalkot,Odisha,4,Hindi|Telugu|Kannada,481,3.8,Wooden Crafts,Local Market,68
+VEN1508,Kamala Menon,Pottery,Dharwad,Telangana,7,Kannada|Telugu,371,4.4,,WhatsApp,82
+VEN1509,Lakshmi Bai,Jewelry,Mangalore,Karnataka,30,English|Bengali,461,4.7,,Etsy,85
+VEN1510,Vijaya Lakshmi,Bamboo Crafts,Kolkata,Gujarat,15,Kannada,43,4.8,,Flipkart,62
+VEN1511,Radha Devi,Textiles,Bhubaneswar,Rajasthan,20,Marathi,149,4.6,,Instagram,86
+VEN1512,Geeta Ben,Bags,Ahmedabad,Karnataka,20,Tamil,93,4.9,,WhatsApp,61
+VEN1513,Manjula Reddy,Artisan Toys,Kolkata,Gujarat,18,Marathi|English,455,4.8,,Instagram,100
+VEN1514,Manjula Reddy,Bags,Hubli,Maharashtra,14,Tamil,275,4.7,,Amazon,96
+VEN1515,Lakshmi Bai,Bags,Bellary,Telangana,1,Bengali|English,488,3.9,,Flipkart,74
+VEN1516,Sunita Sharma,Crochet,Bangalore,West Bengal,16,Tamil|Telugu,475,4.1,Crochet,WhatsApp,95
+VEN1517,Priya Gowda,Jewelry,Bidar,Rajasthan,30,Tamil,38,4.8,Jewelry,Instagram,69
+VEN1518,Rekha Nair,Wooden Crafts,Jaipur,West Bengal,5,Kannada|Telugu,329,4.4,Wooden Crafts,Meesho,92
+VEN1519,Shanta Bai,Crochet,Tumkur,Uttar Pradesh,14,Kannada|Bengali|Tamil,204,4.2,Crochet,Instagram,86
+VEN1520,Geeta Ben,Paintings,Mangalore,Telangana,21,Bengali|Marathi,459,3.9,Paintings,Local Market,75
+VEN1521,Bhavana Devi,Bamboo Crafts,Tumkur,Uttar Pradesh,6,Hindi,468,4.9,,WhatsApp,61
+VEN1522,Kamala Menon,Paintings,Varanasi,Madhya Pradesh,25,Tamil,492,3.9,,Meesho,61
+VEN1523,Usha Devi,Bamboo Crafts,Ahmedabad,Gujarat,12,Telugu|Marathi|Kannada,404,4.0,,Flipkart,100
+VEN1524,Radha Devi,Wooden Crafts,Mangalore,Telangana,23,English,157,4.8,,Amazon,100
+VEN1525,Vijaya Lakshmi,Crochet,Varanasi,Madhya Pradesh,23,Kannada,268,4.4,,Flipkart,83
+VEN1526,Kavitha Nair,Home Decor,Jaipur,Tamil Nadu,23,Kannada|Tamil|English,443,4.7,,WhatsApp,95
+VEN1527,Sangeetha Rao,Home Decor,Kalaburagi,Tamil Nadu,6,Marathi,179,3.9,,Instagram,88
+VEN1528,Meera Kumari,Artisan Toys,Hyderabad,Rajasthan,10,Hindi|Tamil|Marathi,45,4.7,,WhatsApp,92
+VEN1529,Sangeetha Rao,Bags,Bidar,Karnataka,13,Hindi,253,4.7,Bags,Amazon,77
+VEN1530,Bhavana Devi,Artisan Toys,Kolkata,Rajasthan,17,Tamil|Bengali|Kannada,378,4.5,,Instagram,90
+VEN1531,Anitha Kumar,Jewelry,Bangalore,Gujarat,20,Bengali|Marathi|Hindi,136,4.7,,WhatsApp,66
+VEN1532,Asha Kumari,Wooden Crafts,Dharwad,Madhya Pradesh,6,Bengali,169,4.8,Wooden Crafts,Local Market,72
+VEN1533,Anitha Kumar,Crochet,Bidar,Uttar Pradesh,18,Telugu|Kannada,207,4.7,,Local Market,63
+VEN1534,Shanta Bai,Jewelry,Gadag,Gujarat,14,Tamil,226,4.6,,WhatsApp,84
+VEN1535,Rekha Nair,Bamboo Crafts,Hyderabad,Odisha,14,Kannada|Marathi,477,4.0,,WhatsApp,87
+VEN1536,Priya Gowda,Home Decor,Chennai,Karnataka,30,Hindi|Tamil,189,4.2,Home Decor,Amazon,95
+VEN1537,Anitha Kumar,Jewelry,Ahmedabad,West Bengal,13,Bengali|Hindi,191,4.5,Jewelry,Amazon,65
+VEN1538,Lakshmi Bai,Textiles,Varanasi,West Bengal,21,Tamil|Hindi|Bengali,254,4.8,,Amazon,73
+VEN1539,Shanta Bai,Jewelry,Bidar,West Bengal,22,Marathi|English,187,3.8,,Amazon,79
+VEN1540,Shanta Bai,Wooden Crafts,Bhubaneswar,Rajasthan,22,Telugu|Bengali|Hindi,342,3.9,Wooden Crafts,Meesho,86
+VEN1541,Usha Devi,Wooden Crafts,Mysore,Maharashtra,19,Bengali|Telugu|Tamil,310,4.3,Wooden Crafts,Meesho,99
+VEN1542,Anitha Kumar,Artisan Toys,Dharwad,West Bengal,24,Telugu|Hindi|Tamil,401,4.6,,WhatsApp,100
+VEN1543,Savitri Devi,Jewelry,Kalaburagi,Karnataka,7,English,175,4.5,,Local Market,70
+VEN1544,Anitha Kumar,Artisan Toys,Bhubaneswar,Gujarat,29,Tamil,61,4.8,,Meesho,85
+VEN1545,Asha Kumari,Artisan Toys,Mangalore,Uttar Pradesh,14,Kannada,237,4.1,,Etsy,83
+VEN1546,Savitri Devi,Bags,Mangalore,Uttar Pradesh,22,Marathi,280,4.6,,Etsy,86
+VEN1547,Bhavana Devi,Home Decor,Raichur,Odisha,28,Marathi,85,4.9,Home Decor,WhatsApp,85
+VEN1548,Bhavana Devi,Artisan Toys,Kalaburagi,Gujarat,2,Hindi|Kannada,74,4.6,,Etsy,100
+VEN1549,Anitha Kumar,Artisan Toys,Hyderabad,Madhya Pradesh,26,Marathi|Telugu,184,4.8,,Meesho,63
+VEN1550,Shanta Bai,Paintings,Raichur,Gujarat,24,Hindi|Telugu,358,4.5,Paintings,WhatsApp,78
+VEN1551,Rekha Nair,Artisan Toys,Kolkata,Telangana,25,English|Bengali,381,3.8,,Amazon,77
+VEN1552,Usha Devi,Paintings,Jaipur,West Bengal,18,Bengali,370,4.0,Paintings,Meesho,94
+VEN1553,Kavitha Nair,Bags,Tumkur,Tamil Nadu,11,Bengali|Telugu|Hindi,123,4.5,,Local Market,64
+VEN1554,Asha Kumari,Home Decor,Bangalore,West Bengal,21,Tamil|Kannada,228,4.1,Home Decor,WhatsApp,66
+VEN1555,Savitri Devi,Artisan Toys,Bellary,Karnataka,27,Telugu,69,4.7,,Amazon,76
+VEN1556,Radha Devi,Textiles,Hyderabad,Telangana,23,Kannada|Telugu,219,4.8,,Local Market,76
+VEN1557,Kavitha Nair,Home Decor,Dharwad,West Bengal,2,Hindi,101,3.9,,Etsy,94
+VEN1558,Sunita Sharma,Paintings,Bagalkot,Madhya Pradesh,2,English,326,4.7,,Meesho,73
+VEN1559,Vijaya Lakshmi,Pottery,Lucknow,Uttar Pradesh,18,Tamil|Telugu|English,114,3.9,Pottery,Flipkart,88
+VEN1560,Meera Kumari,Jewelry,Bidar,West Bengal,20,English|Tamil,113,4.9,,WhatsApp,88
+VEN1561,Parvati Yadav,Textiles,Gadag,Odisha,20,Hindi,90,4.5,,Local Market,70
+VEN1562,Geeta Ben,Jewelry,Bellary,Maharashtra,26,English|Kannada,438,4.8,,Meesho,77
+VEN1563,Lakshmi Bai,Artisan Toys,Hyderabad,Uttar Pradesh,9,Marathi|Bengali,131,4.6,,WhatsApp,89
+VEN1564,Lakshmi Bai,Pottery,Hyderabad,Rajasthan,15,Tamil|Kannada,443,3.8,,Local Market,82
+VEN1565,Savitri Devi,Bamboo Crafts,Kolkata,Madhya Pradesh,23,Bengali|Marathi|Hindi,307,4.1,,Amazon,67
+VEN1566,Kamala Menon,Textiles,Kolkata,Rajasthan,17,Hindi,28,5.0,,WhatsApp,91
+VEN1567,Saraswati Patil,Crochet,Mangalore,Karnataka,21,Bengali,360,4.2,,Amazon,76
+VEN1568,Bhavana Devi,Artisan Toys,Varanasi,Rajasthan,8,Telugu|Tamil|Hindi,79,4.5,Artisan Toys,Flipkart,69
+VEN1569,Bhavana Devi,Artisan Toys,Mysore,Uttar Pradesh,12,Tamil,305,4.2,,WhatsApp,82
+VEN1570,Lakshmi Bai,Home Decor,Varanasi,Gujarat,12,Kannada,89,5.0,Home Decor,Etsy,75
+VEN1571,Usha Devi,Textiles,Hubli,Rajasthan,30,Telugu,110,3.9,,Flipkart,93
+VEN1572,Rekha Nair,Crochet,Bagalkot,West Bengal,28,Hindi|Bengali|Marathi,279,4.7,,Instagram,92
+VEN1573,Anitha Kumar,Wooden Crafts,Kolkata,West Bengal,3,Marathi,129,5.0,Wooden Crafts,Meesho,82
+VEN1574,Vijaya Lakshmi,Paintings,Ahmedabad,West Bengal,1,Marathi|Kannada|Telugu,425,4.7,,Meesho,82
+VEN1575,Priya Gowda,Home Decor,Lucknow,Rajasthan,11,Tamil,248,4.6,,Flipkart,84
+VEN1576,Bhavana Devi,Pottery,Kolkata,Uttar Pradesh,16,Kannada|Telugu,480,4.9,Pottery,Local Market,92
+VEN1577,Rekha Nair,Paintings,Bhubaneswar,Odisha,7,Hindi|Kannada|Telugu,320,4.4,Paintings,Etsy,63
+VEN1578,Rekha Nair,Crochet,Bhubaneswar,Telangana,7,English|Telugu,431,4.2,,Meesho,70
+VEN1579,Anitha Kumar,Paintings,Raichur,Rajasthan,4,Marathi|English|Tamil,358,4.4,Paintings,Amazon,83
+VEN1580,Kavitha Nair,Crochet,Hubli,Rajasthan,26,Marathi|Kannada|Telugu,227,4.2,Crochet,Flipkart,70
+VEN1581,Bhavana Devi,Artisan Toys,Bangalore,Karnataka,10,Hindi|Bengali|Kannada,274,4.6,Artisan Toys,Amazon,97
+VEN1582,Bhavana Devi,Wooden Crafts,Bidar,Madhya Pradesh,22,Bengali|Marathi|Telugu,339,4.3,,Meesho,73
+VEN1583,Sangeetha Rao,Bamboo Crafts,Dharwad,Telangana,29,Bengali,172,4.9,,WhatsApp,83
+VEN1584,Kavitha Nair,Paintings,Chennai,Uttar Pradesh,14,Tamil|Telugu,450,3.9,Paintings,Etsy,60
+VEN1585,Bhavana Devi,Wooden Crafts,Dharwad,West Bengal,10,Hindi|Bengali,164,3.9,,Etsy,88
+VEN1586,Sunita Sharma,Crochet,Kolkata,Gujarat,14,Kannada,312,4.4,Crochet,WhatsApp,61
+VEN1587,Radha Devi,Jewelry,Dharwad,Maharashtra,22,Marathi|Bengali,196,4.9,Jewelry,Meesho,97
+VEN1588,Rekha Nair,Crochet,Mangalore,Uttar Pradesh,28,Bengali,15,4.0,,Instagram,87
+VEN1589,Rekha Nair,Wooden Crafts,Raichur,Telangana,7,Bengali|Telugu,342,4.7,,Local Market,66
+VEN1590,Parvati Yadav,Paintings,Bagalkot,Tamil Nadu,13,Telugu|Bengali|Marathi,166,4.5,Paintings,Flipkart,61
+VEN1591,Rekha Nair,Paintings,Gadag,Maharashtra,3,Kannada|Tamil|Hindi,57,4.9,,Instagram,74
+VEN1592,Kavitha Nair,Crochet,Bellary,Rajasthan,30,Marathi|Bengali,384,4.0,,WhatsApp,84
+VEN1593,Sunita Sharma,Home Decor,Varanasi,Gujarat,11,Marathi,7,4.8,Home Decor,WhatsApp,83
+VEN1594,Anitha Kumar,Home Decor,Tumkur,Madhya Pradesh,12,English,245,4.0,Home Decor,Instagram,78
+VEN1595,Kavitha Nair,Crochet,Chennai,Madhya Pradesh,20,English|Bengali,351,4.3,,Flipkart,62
+VEN1596,Bhavana Devi,Home Decor,Tumkur,Maharashtra,27,Tamil|Marathi|Telugu,442,4.8,,WhatsApp,76
+VEN1597,Shanta Bai,Bamboo Crafts,Gadag,Maharashtra,2,Tamil|English|Hindi,351,3.9,,Local Market,74
+VEN1598,Radha Devi,Bags,Bellary,Madhya Pradesh,1,Telugu|Bengali|Marathi,149,4.5,,WhatsApp,67
+VEN1599,Radha Devi,Pottery,Hubli,Odisha,14,Marathi|Hindi,199,4.6,,Local Market,66
+VEN1600,Sangeetha Rao,Paintings,Tumkur,Madhya Pradesh,14,Kannada|Bengali,186,4.4,,Instagram,61
+VEN1601,Anitha Kumar,Home Decor,Varanasi,Gujarat,6,Bengali|English,337,4.8,,Flipkart,77
+VEN1602,Parvati Yadav,Bags,Hubli,Gujarat,2,Hindi,79,3.8,,Meesho,95
+VEN1603,Shanta Bai,Pottery,Gadag,West Bengal,25,Telugu,213,5.0,Pottery,Local Market,80
+VEN1604,Manjula Reddy,Bamboo Crafts,Jaipur,Uttar Pradesh,28,English|Hindi,300,4.4,,WhatsApp,88
+VEN1605,Usha Devi,Bamboo Crafts,Kalaburagi,Gujarat,9,Tamil,100,4.4,,Instagram,62
+VEN1606,Priya Gowda,Bamboo Crafts,Bagalkot,Uttar Pradesh,26,Telugu,100,4.2,,Etsy,94
+VEN1607,Savitri Devi,Pottery,Mysore,Maharashtra,15,English,401,4.5,Pottery,Meesho,75
+VEN1608,Savitri Devi,Paintings,Varanasi,Karnataka,15,Hindi|Bengali|English,15,4.0,,Instagram,73
+VEN1609,Sunita Sharma,Artisan Toys,Jaipur,Maharashtra,5,Hindi|Marathi|Tamil,172,4.2,,Instagram,69
+VEN1610,Manjula Reddy,Wooden Crafts,Dharwad,Uttar Pradesh,20,Tamil|Telugu|Marathi,404,4.8,Wooden Crafts,WhatsApp,80
+VEN1611,Parvati Yadav,Textiles,Tumkur,West Bengal,1,Kannada|Tamil|Telugu,276,4.5,Textiles,Local Market,64
+VEN1612,Savitri Devi,Jewelry,Bellary,Rajasthan,10,Marathi|Bengali|Hindi,145,4.8,,Local Market,64
+VEN1613,Radha Devi,Jewelry,Lucknow,Madhya Pradesh,3,Marathi|Kannada|English,367,4.3,,WhatsApp,82
+VEN1614,Lakshmi Bai,Jewelry,Gadag,Madhya Pradesh,30,Bengali|Hindi|Kannada,449,4.9,,Flipkart,86
+VEN1615,Savitri Devi,Wooden Crafts,Mangalore,Uttar Pradesh,30,Telugu|Marathi|English,112,4.4,Wooden Crafts,Local Market,79
+VEN1616,Rekha Nair,Pottery,Bagalkot,Uttar Pradesh,24,Telugu|Marathi,46,4.5,,Etsy,66
+VEN1617,Asha Kumari,Textiles,Bhubaneswar,Madhya Pradesh,9,Marathi,358,4.2,,Etsy,66
+VEN1618,Kavitha Nair,Paintings,Bhubaneswar,Uttar Pradesh,25,Hindi|Marathi,323,4.9,Paintings,Local Market,69
+VEN1619,Manjula Reddy,Crochet,Mysore,Rajasthan,5,Telugu|Hindi|Marathi,258,4.0,,WhatsApp,61
+VEN1620,Kavitha Nair,Artisan Toys,Hyderabad,Telangana,24,Hindi|English,51,5.0,Artisan Toys,Local Market,62
+VEN1621,Radha Devi,Textiles,Bangalore,Maharashtra,8,English|Marathi|Telugu,305,3.9,Textiles,Amazon,72
+VEN1622,Meera Kumari,Pottery,Kolkata,Odisha,2,Marathi,350,4.8,,Etsy,94
+VEN1623,Radha Devi,Paintings,Raichur,West Bengal,30,English|Marathi|Hindi,157,3.8,,Instagram,97
+VEN1624,Anitha Kumar,Textiles,Dharwad,Rajasthan,20,Kannada|Tamil,120,4.1,,Etsy,83
+VEN1625,Meera Kumari,Bags,Tumkur,Maharashtra,14,English|Telugu|Bengali,42,4.8,Bags,Flipkart,82
+VEN1626,Kavitha Nair,Textiles,Mysore,Odisha,1,Kannada,10,4.2,,Instagram,87
+VEN1627,Sangeetha Rao,Pottery,Lucknow,Gujarat,13,Bengali|Hindi,106,4.3,Pottery,Instagram,75
+VEN1628,Radha Devi,Artisan Toys,Lucknow,Rajasthan,13,Marathi|Bengali|Telugu,377,4.1,,WhatsApp,91
+VEN1629,Shanta Bai,Paintings,Bidar,Rajasthan,20,Tamil|English,220,4.7,Paintings,Instagram,65
+VEN1630,Radha Devi,Artisan Toys,Jaipur,Odisha,1,Kannada|Tamil|English,283,4.0,,WhatsApp,66
+VEN1631,Geeta Ben,Artisan Toys,Dharwad,Madhya Pradesh,3,Hindi|Marathi|English,76,4.4,Artisan Toys,Flipkart,66
+VEN1632,Anitha Kumar,Bamboo Crafts,Mysore,Karnataka,16,Hindi|English|Kannada,347,4.3,,Local Market,66
+VEN1633,Kavitha Nair,Textiles,Gadag,Tamil Nadu,26,Telugu|English|Bengali,140,4.3,,Meesho,84
+VEN1634,Anitha Kumar,Home Decor,Gadag,Uttar Pradesh,4,Bengali|English|Tamil,120,3.8,Home Decor,Instagram,61
+VEN1635,Anitha Kumar,Paintings,Bhubaneswar,Uttar Pradesh,2,Tamil,23,4.3,,Amazon,83
+VEN1636,Parvati Yadav,Paintings,Hyderabad,Odisha,10,Bengali|Marathi|Telugu,443,4.3,,WhatsApp,63
+VEN1637,Saraswati Patil,Wooden Crafts,Mysore,Tamil Nadu,16,Marathi|Tamil,289,4.7,,Local Market,80
+VEN1638,Asha Kumari,Pottery,Ahmedabad,Gujarat,26,Kannada|Marathi,478,4.6,,Instagram,98
+VEN1639,Geeta Ben,Crochet,Varanasi,Madhya Pradesh,3,Telugu|Bengali,26,4.1,,Amazon,73
+VEN1640,Priya Gowda,Paintings,Mangalore,Gujarat,8,Kannada,323,4.8,Paintings,WhatsApp,72
+VEN1641,Usha Devi,Bamboo Crafts,Bagalkot,West Bengal,20,Tamil,161,3.9,,Flipkart,78
+VEN1642,Parvati Yadav,Crochet,Varanasi,Telangana,7,Telugu,295,4.3,,Instagram,87
+VEN1643,Sunita Sharma,Artisan Toys,Hyderabad,Tamil Nadu,5,Hindi|Telugu|English,482,4.9,,Instagram,61
+VEN1644,Manjula Reddy,Jewelry,Chennai,Maharashtra,6,English|Telugu,426,4.2,,Meesho,74
+VEN1645,Kamala Menon,Paintings,Chennai,Maharashtra,9,Hindi|Kannada|Marathi,85,4.4,,Local Market,62
+VEN1646,Parvati Yadav,Paintings,Tumkur,Karnataka,2,Tamil|Hindi,140,4.7,,WhatsApp,70
+VEN1647,Priya Gowda,Textiles,Ahmedabad,Maharashtra,11,Hindi|English,92,4.8,,Local Market,77
+VEN1648,Usha Devi,Crochet,Ahmedabad,Uttar Pradesh,24,Hindi,408,4.8,,Flipkart,98
+VEN1649,Bhavana Devi,Artisan Toys,Dharwad,West Bengal,24,Telugu,376,4.4,,WhatsApp,94
+VEN1650,Usha Devi,Wooden Crafts,Kalaburagi,Madhya Pradesh,11,English|Hindi|Kannada,339,4.4,Wooden Crafts,Flipkart,74
+VEN1651,Anitha Kumar,Textiles,Chennai,Madhya Pradesh,16,Telugu,233,4.9,,Etsy,90
+VEN1652,Lakshmi Bai,Paintings,Mangalore,Odisha,10,English,24,4.5,Paintings,Local Market,76
+VEN1653,Rekha Nair,Crochet,Bagalkot,Telangana,17,Hindi|English|Marathi,184,3.9,,Flipkart,87
+VEN1654,Shanta Bai,Textiles,Ahmedabad,Maharashtra,29,Hindi|Marathi,147,4.2,Textiles,Etsy,85
+VEN1655,Kamala Menon,Bamboo Crafts,Bagalkot,Tamil Nadu,12,Hindi|Kannada,170,4.9,,Local Market,92
+VEN1656,Meera Kumari,Wooden Crafts,Bellary,Telangana,25,Marathi|Hindi|Kannada,389,4.8,,Instagram,71
+VEN1657,Kamala Menon,Home Decor,Bagalkot,Odisha,12,Marathi,147,4.8,,Flipkart,90
+VEN1658,Anitha Kumar,Artisan Toys,Gadag,Gujarat,11,Telugu|Hindi,376,4.6,,Instagram,100
+VEN1659,Savitri Devi,Artisan Toys,Jaipur,Madhya Pradesh,13,Hindi,484,4.3,,Local Market,61
+VEN1660,Saraswati Patil,Jewelry,Dharwad,Telangana,15,English|Tamil|Marathi,175,4.5,Jewelry,Local Market,81
+VEN1661,Manjula Reddy,Artisan Toys,Bidar,Madhya Pradesh,11,Kannada,452,4.9,,Meesho,84
+VEN1662,Sangeetha Rao,Pottery,Dharwad,Madhya Pradesh,21,Bengali|Tamil|Kannada,24,4.5,Pottery,Amazon,66
+VEN1663,Savitri Devi,Pottery,Bangalore,Karnataka,17,Kannada|Bengali,275,4.5,Pottery,Instagram,62
+VEN1664,Priya Gowda,Bamboo Crafts,Gadag,West Bengal,20,Kannada,124,4.4,Bamboo Crafts,Etsy,84
+VEN1665,Meera Kumari,Crochet,Jaipur,Maharashtra,13,Marathi|Bengali|Hindi,54,4.6,Crochet,WhatsApp,93
+VEN1666,Meera Kumari,Paintings,Chennai,Karnataka,19,Bengali,343,4.2,,Local Market,100
+VEN1667,Kamala Menon,Crochet,Ahmedabad,Telangana,27,Hindi,331,4.9,,Meesho,94
+VEN1668,Saraswati Patil,Paintings,Kolkata,Odisha,14,Kannada,86,4.6,Paintings,Instagram,66
+VEN1669,Asha Kumari,Artisan Toys,Lucknow,Gujarat,22,Marathi,285,4.0,,WhatsApp,61
+VEN1670,Savitri Devi,Crochet,Kalaburagi,Uttar Pradesh,18,Telugu|Kannada,443,4.6,Crochet,Flipkart,92
+VEN1671,Shanta Bai,Jewelry,Jaipur,Odisha,5,Telugu|Bengali,456,4.5,Jewelry,Meesho,77
+VEN1672,Shanta Bai,Jewelry,Bagalkot,Gujarat,24,Hindi,82,4.4,,Etsy,63
+VEN1673,Rekha Nair,Crochet,Hubli,Telangana,6,Hindi|Kannada,100,4.5,,Meesho,71
+VEN1674,Shanta Bai,Bamboo Crafts,Bhubaneswar,Karnataka,2,Kannada|Bengali,318,4.6,,Local Market,72
+VEN1675,Meera Kumari,Bamboo Crafts,Tumkur,Uttar Pradesh,4,Kannada,73,5.0,,Local Market,92
+VEN1676,Radha Devi,Home Decor,Ahmedabad,Telangana,18,Hindi,178,4.1,,Instagram,91
+VEN1677,Sangeetha Rao,Jewelry,Dharwad,Telangana,20,English|Marathi,107,4.5,,Meesho,85
+VEN1678,Saraswati Patil,Bamboo Crafts,Ahmedabad,Gujarat,17,Kannada|Marathi,244,4.7,Bamboo Crafts,Etsy,90
+VEN1679,Sunita Sharma,Bamboo Crafts,Bellary,Karnataka,30,English|Telugu|Marathi,326,4.3,,Instagram,88
+VEN1680,Vijaya Lakshmi,Bags,Mangalore,Madhya Pradesh,1,Marathi|Tamil|Bengali,235,5.0,,Meesho,92
+VEN1681,Usha Devi,Bags,Mangalore,Odisha,14,English,110,4.6,Bags,Meesho,79
+VEN1682,Lakshmi Bai,Crochet,Mangalore,Karnataka,20,Tamil|Hindi|Bengali,30,5.0,Crochet,Meesho,86
+VEN1683,Parvati Yadav,Bags,Gadag,Maharashtra,14,Hindi|Marathi|Kannada,348,3.8,,WhatsApp,80
+VEN1684,Manjula Reddy,Home Decor,Varanasi,Rajasthan,12,Hindi|Marathi,273,4.0,Home Decor,Instagram,82
+VEN1685,Anitha Kumar,Crochet,Gadag,Maharashtra,27,Telugu|Kannada,412,4.0,,Etsy,85
+VEN1686,Meera Kumari,Paintings,Tumkur,Telangana,3,Bengali,336,4.0,,Amazon,68
+VEN1687,Kavitha Nair,Jewelry,Bidar,Uttar Pradesh,7,Hindi|Bengali,30,4.7,Jewelry,Flipkart,74
+VEN1688,Manjula Reddy,Bamboo Crafts,Raichur,Madhya Pradesh,6,Kannada|Telugu|Hindi,418,4.9,Bamboo Crafts,Amazon,71
+VEN1689,Manjula Reddy,Paintings,Jaipur,Rajasthan,24,Telugu|Tamil,32,4.5,,WhatsApp,70
+VEN1690,Savitri Devi,Bamboo Crafts,Kalaburagi,Rajasthan,29,Telugu|English|Bengali,411,3.9,,Amazon,73
+VEN1691,Rekha Nair,Wooden Crafts,Varanasi,Madhya Pradesh,11,Marathi,28,4.0,Wooden Crafts,WhatsApp,97
+VEN1692,Asha Kumari,Crochet,Kolkata,Telangana,15,Marathi|Bengali|Hindi,403,4.4,,WhatsApp,77
+VEN1693,Radha Devi,Paintings,Jaipur,Maharashtra,20,Hindi|Bengali|Tamil,221,4.6,,Meesho,81
+VEN1694,Vijaya Lakshmi,Wooden Crafts,Jaipur,Uttar Pradesh,12,Hindi|Tamil|Kannada,354,4.5,,Meesho,76
+VEN1695,Manjula Reddy,Wooden Crafts,Varanasi,Odisha,4,Marathi|Telugu|Kannada,248,4.5,,Etsy,73
+VEN1696,Kavitha Nair,Bags,Bidar,Tamil Nadu,28,Tamil|Bengali,187,4.2,,WhatsApp,69
+VEN1697,Anitha Kumar,Artisan Toys,Chennai,Madhya Pradesh,5,Tamil|Marathi|Telugu,195,4.3,,Flipkart,70
+VEN1698,Manjula Reddy,Crochet,Chennai,Madhya Pradesh,25,Telugu,302,4.0,,Flipkart,69
+VEN1699,Lakshmi Bai,Bamboo Crafts,Mysore,Madhya Pradesh,23,Hindi|Marathi,45,4.2,,Etsy,61
+VEN1700,Kamala Menon,Wooden Crafts,Bellary,Odisha,14,Kannada|Hindi|Marathi,15,3.8,Wooden Crafts,WhatsApp,84
+VEN1701,Sunita Sharma,Wooden Crafts,Raichur,Tamil Nadu,9,Hindi|Tamil|Kannada,334,4.2,,Meesho,94
+VEN1702,Manjula Reddy,Artisan Toys,Bellary,Madhya Pradesh,19,Hindi|English|Telugu,127,4.9,,Instagram,68
+VEN1703,Asha Kumari,Wooden Crafts,Mysore,West Bengal,14,Marathi|Telugu,299,4.6,,Local Market,89
+VEN1704,Priya Gowda,Paintings,Ahmedabad,Madhya Pradesh,22,Bengali,168,4.9,,Instagram,88
+VEN1705,Asha Kumari,Paintings,Chennai,Uttar Pradesh,30,Telugu|Marathi,394,3.8,,WhatsApp,80
+VEN1706,Bhavana Devi,Artisan Toys,Hyderabad,Maharashtra,25,Marathi,175,4.4,,Meesho,68
+VEN1707,Usha Devi,Wooden Crafts,Bidar,Gujarat,2,English|Kannada|Marathi,154,4.7,Wooden Crafts,Etsy,69
+VEN1708,Vijaya Lakshmi,Wooden Crafts,Bidar,Gujarat,11,Tamil|English,366,4.3,,Local Market,60
+VEN1709,Anitha Kumar,Textiles,Hubli,Gujarat,23,English,103,4.8,,WhatsApp,90
+VEN1710,Kavitha Nair,Home Decor,Hyderabad,Tamil Nadu,12,Marathi|Bengali|Hindi,346,4.1,,Etsy,62
+VEN1711,Priya Gowda,Jewelry,Ahmedabad,Telangana,24,Bengali|Kannada,206,4.0,Jewelry,WhatsApp,65
+VEN1712,Kavitha Nair,Paintings,Bangalore,Rajasthan,10,Hindi|Kannada,422,4.6,,Flipkart,97
+VEN1713,Saraswati Patil,Textiles,Raichur,Telangana,23,Bengali|Telugu|Kannada,285,4.6,,WhatsApp,84
+VEN1714,Saraswati Patil,Wooden Crafts,Kalaburagi,Tamil Nadu,2,English|Bengali,44,3.9,,Etsy,60
+VEN1715,Meera Kumari,Artisan Toys,Bangalore,Tamil Nadu,21,Telugu|Hindi,467,4.3,Artisan Toys,Instagram,79
+VEN1716,Rekha Nair,Bamboo Crafts,Mangalore,Gujarat,8,Telugu|English|Bengali,391,4.3,Bamboo Crafts,Amazon,97
+VEN1717,Sangeetha Rao,Textiles,Kolkata,Odisha,28,Kannada,483,4.8,,Amazon,72
+VEN1718,Geeta Ben,Home Decor,Kolkata,Maharashtra,22,Hindi|Tamil|English,417,4.8,Home Decor,WhatsApp,61
+VEN1719,Radha Devi,Textiles,Mangalore,Madhya Pradesh,12,English|Marathi|Telugu,350,4.0,Textiles,Instagram,68
+VEN1720,Manjula Reddy,Paintings,Chennai,Madhya Pradesh,26,Bengali,76,4.6,,Etsy,91
+VEN1721,Vijaya Lakshmi,Jewelry,Varanasi,West Bengal,9,Hindi,216,4.9,,Meesho,85
+VEN1722,Anitha Kumar,Textiles,Bellary,West Bengal,1,Tamil|Marathi,139,4.0,Textiles,Local Market,100
+VEN1723,Usha Devi,Crochet,Chennai,Uttar Pradesh,9,Tamil,497,4.8,Crochet,Flipkart,70
+VEN1724,Sangeetha Rao,Artisan Toys,Bhubaneswar,Madhya Pradesh,25,Telugu|Hindi,96,4.2,Artisan Toys,Local Market,91
+VEN1725,Asha Kumari,Wooden Crafts,Hubli,Rajasthan,27,Tamil|Marathi,395,4.4,Wooden Crafts,Meesho,84
+VEN1726,Anitha Kumar,Crochet,Bellary,Gujarat,19,English,164,4.2,Crochet,Instagram,76
+VEN1727,Saraswati Patil,Pottery,Ahmedabad,Odisha,3,Marathi,299,3.9,,Flipkart,62
+VEN1728,Geeta Ben,Artisan Toys,Lucknow,Madhya Pradesh,11,Telugu,167,3.9,Artisan Toys,Flipkart,66
+VEN1729,Shanta Bai,Crochet,Bangalore,Odisha,3,Hindi|Telugu,255,4.6,,Local Market,76
+VEN1730,Saraswati Patil,Bags,Raichur,Rajasthan,17,English,79,4.8,,WhatsApp,70
+VEN1731,Kamala Menon,Artisan Toys,Bidar,Tamil Nadu,22,Bengali,127,4.6,Artisan Toys,Instagram,64
+VEN1732,Geeta Ben,Artisan Toys,Kalaburagi,Uttar Pradesh,25,Hindi|Tamil,176,4.1,,WhatsApp,83
+VEN1733,Vijaya Lakshmi,Jewelry,Bellary,Gujarat,30,Kannada|Hindi|Bengali,297,4.0,Jewelry,WhatsApp,94
+VEN1734,Sunita Sharma,Pottery,Gadag,West Bengal,13,English|Hindi,100,4.3,,Instagram,92
+VEN1735,Bhavana Devi,Textiles,Ahmedabad,Uttar Pradesh,8,Marathi|Tamil,117,4.3,Textiles,Etsy,85
+VEN1736,Lakshmi Bai,Bags,Mysore,Karnataka,8,Telugu|Marathi,37,4.3,Bags,WhatsApp,72
+VEN1737,Rekha Nair,Crochet,Bidar,West Bengal,10,Marathi,451,4.2,,Flipkart,62
+VEN1738,Rekha Nair,Home Decor,Lucknow,West Bengal,14,Kannada|Marathi|English,44,4.9,,Local Market,95
+VEN1739,Rekha Nair,Paintings,Jaipur,Gujarat,4,Telugu|Bengali,91,4.8,Paintings,Meesho,69
+VEN1740,Meera Kumari,Paintings,Chennai,Uttar Pradesh,15,Tamil|Bengali|Kannada,20,4.5,,Meesho,62
+VEN1741,Lakshmi Bai,Bags,Dharwad,Uttar Pradesh,11,Hindi|Tamil|Telugu,487,4.6,,Amazon,65
+VEN1742,Kamala Menon,Textiles,Varanasi,Tamil Nadu,17,Tamil|English,166,4.4,Textiles,Flipkart,64
+VEN1743,Priya Gowda,Home Decor,Bangalore,Karnataka,12,Marathi|Bengali|Telugu,169,4.3,Home Decor,WhatsApp,89
+VEN1744,Parvati Yadav,Paintings,Hyderabad,Rajasthan,12,Bengali|Tamil|Kannada,392,4.5,Paintings,Flipkart,91
+VEN1745,Usha Devi,Home Decor,Bellary,Uttar Pradesh,12,Kannada|Bengali,75,4.0,,WhatsApp,67
+VEN1746,Kavitha Nair,Paintings,Varanasi,Uttar Pradesh,26,Bengali|Kannada,201,4.4,Paintings,Flipkart,94
+VEN1747,Sangeetha Rao,Crochet,Varanasi,Rajasthan,3,Hindi|Kannada|Bengali,113,4.4,,Local Market,69
+VEN1748,Geeta Ben,Wooden Crafts,Lucknow,Gujarat,26,Hindi,456,4.7,,Local Market,65
+VEN1749,Asha Kumari,Jewelry,Ahmedabad,Gujarat,17,English|Kannada|Telugu,278,4.8,,Flipkart,98
+VEN1750,Savitri Devi,Bags,Tumkur,Karnataka,29,Kannada,430,4.7,,Meesho,84
+VEN1751,Kamala Menon,Paintings,Mangalore,Rajasthan,27,Marathi,430,3.9,,Etsy,97
+VEN1752,Manjula Reddy,Bags,Gadag,Gujarat,9,Kannada|Bengali|Hindi,39,4.6,,Etsy,82
+VEN1753,Geeta Ben,Textiles,Bangalore,Rajasthan,7,English,381,3.9,,WhatsApp,64
+VEN1754,Asha Kumari,Bags,Hyderabad,Rajasthan,27,English,193,4.3,Bags,Meesho,90
+VEN1755,Usha Devi,Textiles,Kalaburagi,Telangana,23,English,448,4.0,Textiles,Flipkart,79
+VEN1756,Saraswati Patil,Crochet,Gadag,Tamil Nadu,12,Kannada,203,4.0,Crochet,Instagram,72
+VEN1757,Sunita Sharma,Bamboo Crafts,Kalaburagi,Karnataka,22,Kannada,210,4.1,Bamboo Crafts,Meesho,91
+VEN1758,Bhavana Devi,Paintings,Varanasi,Telangana,27,Marathi|Hindi|English,152,4.1,,Local Market,61
+VEN1759,Shanta Bai,Textiles,Chennai,Maharashtra,9,Marathi|Kannada,402,3.9,,Flipkart,90
+VEN1760,Sangeetha Rao,Textiles,Ahmedabad,Maharashtra,17,Marathi|Tamil|English,456,4.8,Textiles,WhatsApp,63
+VEN1761,Rekha Nair,Paintings,Chennai,Maharashtra,11,Kannada|English|Marathi,333,4.0,,Etsy,93
+VEN1762,Meera Kumari,Home Decor,Bangalore,Gujarat,13,Marathi|Telugu,232,4.6,,Instagram,83
+VEN1763,Meera Kumari,Textiles,Bhubaneswar,West Bengal,2,Tamil|Hindi,198,4.6,Textiles,Etsy,67
+VEN1764,Lakshmi Bai,Wooden Crafts,Bellary,Karnataka,29,Hindi|English,274,4.0,Wooden Crafts,Etsy,72
+VEN1765,Lakshmi Bai,Bamboo Crafts,Bagalkot,Karnataka,20,Hindi|Tamil|English,330,5.0,Bamboo Crafts,Flipkart,85
+VEN1766,Kavitha Nair,Pottery,Jaipur,Telangana,2,Tamil,437,4.5,,Flipkart,77
+VEN1767,Vijaya Lakshmi,Wooden Crafts,Tumkur,Rajasthan,5,Hindi|English,191,4.4,Wooden Crafts,Local Market,93
+VEN1768,Saraswati Patil,Textiles,Kolkata,Rajasthan,23,Hindi,142,4.1,,Meesho,98
+VEN1769,Priya Gowda,Jewelry,Lucknow,Tamil Nadu,10,Tamil|Telugu,443,4.7,Jewelry,Instagram,75
+VEN1770,Vijaya Lakshmi,Jewelry,Jaipur,Maharashtra,16,Telugu|Bengali|English,127,4.0,,WhatsApp,77
+VEN1771,Lakshmi Bai,Artisan Toys,Raichur,Madhya Pradesh,3,Hindi|Bengali,153,4.3,,Etsy,94
+VEN1772,Anitha Kumar,Home Decor,Bellary,Madhya Pradesh,9,English,355,4.1,,Local Market,84
+VEN1773,Bhavana Devi,Textiles,Chennai,Telangana,18,Kannada,32,4.0,Textiles,Amazon,77
+VEN1774,Asha Kumari,Home Decor,Tumkur,Tamil Nadu,17,English|Bengali,136,4.5,Home Decor,WhatsApp,75
+VEN1775,Radha Devi,Textiles,Hyderabad,Gujarat,27,Marathi|Tamil|Telugu,400,4.9,,Local Market,71
+VEN1776,Saraswati Patil,Crochet,Kolkata,Karnataka,11,Bengali|Marathi|English,6,4.9,Crochet,Flipkart,62
+VEN1777,Lakshmi Bai,Bags,Bhubaneswar,Telangana,26,Hindi|Tamil,313,3.9,,Instagram,63
+VEN1778,Vijaya Lakshmi,Bamboo Crafts,Bellary,Gujarat,11,Hindi,483,3.8,Bamboo Crafts,Flipkart,84
+VEN1779,Asha Kumari,Bags,Bagalkot,Gujarat,13,Telugu,223,4.0,,Flipkart,87
+VEN1780,Geeta Ben,Artisan Toys,Lucknow,Odisha,12,Kannada,447,4.5,,Etsy,72
+VEN1781,Parvati Yadav,Textiles,Hubli,West Bengal,23,Tamil,421,4.8,Textiles,WhatsApp,99
+VEN1782,Vijaya Lakshmi,Bags,Bhubaneswar,Tamil Nadu,1,Marathi|Kannada|Bengali,361,4.4,,Meesho,66
+VEN1783,Priya Gowda,Artisan Toys,Ahmedabad,Uttar Pradesh,8,Marathi|Tamil,217,4.0,,Amazon,97
+VEN1784,Vijaya Lakshmi,Wooden Crafts,Tumkur,Uttar Pradesh,27,Hindi|Tamil|Marathi,477,4.6,Wooden Crafts,Local Market,83
+VEN1785,Priya Gowda,Crochet,Raichur,West Bengal,22,English|Tamil|Bengali,443,3.9,,WhatsApp,100
+VEN1786,Asha Kumari,Bamboo Crafts,Chennai,Gujarat,5,Marathi,416,4.9,Bamboo Crafts,Meesho,86
+VEN1787,Bhavana Devi,Pottery,Kalaburagi,Karnataka,1,Kannada|Marathi,225,4.4,Pottery,Meesho,95
+VEN1788,Asha Kumari,Textiles,Hubli,Gujarat,6,Kannada,266,4.9,Textiles,Flipkart,61
+VEN1789,Savitri Devi,Paintings,Ahmedabad,Telangana,30,Hindi,404,4.5,,Etsy,85
+VEN1790,Geeta Ben,Textiles,Varanasi,West Bengal,26,Telugu|Kannada,6,4.3,,WhatsApp,74
+VEN1791,Kavitha Nair,Bamboo Crafts,Dharwad,Gujarat,21,Tamil|Bengali,410,4.1,,WhatsApp,72
+VEN1792,Kamala Menon,Wooden Crafts,Ahmedabad,Madhya Pradesh,2,Marathi,61,4.6,,Etsy,70
+VEN1793,Asha Kumari,Crochet,Tumkur,Madhya Pradesh,28,Kannada|English|Hindi,162,4.9,Crochet,Flipkart,98
+VEN1794,Radha Devi,Textiles,Dharwad,Telangana,4,Bengali|Telugu,329,4.6,,Meesho,86
+VEN1795,Asha Kumari,Pottery,Jaipur,Gujarat,9,Tamil|Marathi|Telugu,71,3.9,Pottery,Instagram,77
+VEN1796,Lakshmi Bai,Pottery,Tumkur,Karnataka,4,Telugu,355,5.0,,Amazon,64
+VEN1797,Parvati Yadav,Jewelry,Lucknow,Odisha,13,Telugu|Marathi,208,4.8,,WhatsApp,72
+VEN1798,Priya Gowda,Home Decor,Hubli,West Bengal,25,Hindi|Telugu|Kannada,59,4.9,,Meesho,76
+VEN1799,Radha Devi,Wooden Crafts,Bellary,Odisha,19,Kannada|Bengali,422,4.8,Wooden Crafts,Meesho,72
+VEN1800,Sunita Sharma,Textiles,Lucknow,Karnataka,3,Bengali,315,4.7,,Etsy,79
+VEN1801,Kavitha Nair,Bamboo Crafts,Bellary,Tamil Nadu,7,Kannada,188,4.9,,Instagram,88
+VEN1802,Bhavana Devi,Bags,Varanasi,Odisha,5,Kannada|Hindi,438,4.7,,Instagram,76
+VEN1803,Sangeetha Rao,Crochet,Chennai,Tamil Nadu,15,Telugu,298,4.5,,Local Market,73
+VEN1804,Anitha Kumar,Pottery,Jaipur,Gujarat,25,English|Telugu|Bengali,266,4.3,,Etsy,77
+VEN1805,Parvati Yadav,Bags,Bidar,West Bengal,8,English,79,4.8,Bags,Instagram,60
+VEN1806,Bhavana Devi,Textiles,Varanasi,Rajasthan,30,Kannada|Tamil,31,4.2,,Flipkart,82
+VEN1807,Parvati Yadav,Pottery,Bhubaneswar,Karnataka,26,Bengali,265,4.2,,Meesho,85
+VEN1808,Sangeetha Rao,Pottery,Tumkur,Karnataka,11,Hindi|Kannada,398,4.7,,Flipkart,70
+VEN1809,Lakshmi Bai,Bamboo Crafts,Raichur,Gujarat,22,Bengali|Marathi,21,4.8,Bamboo Crafts,Amazon,97
+VEN1810,Saraswati Patil,Artisan Toys,Bidar,Rajasthan,1,Bengali|Tamil,73,4.5,,WhatsApp,93
+VEN1811,Parvati Yadav,Wooden Crafts,Mangalore,Gujarat,27,Telugu|Kannada,482,4.3,Wooden Crafts,Amazon,84
+VEN1812,Sunita Sharma,Crochet,Dharwad,Tamil Nadu,17,Hindi|English,189,4.5,Crochet,Meesho,77
+VEN1813,Radha Devi,Wooden Crafts,Mangalore,Gujarat,18,English,296,3.8,Wooden Crafts,Local Market,71
+VEN1814,Kavitha Nair,Home Decor,Mangalore,West Bengal,14,Telugu|Marathi,110,4.8,,WhatsApp,66
+VEN1815,Usha Devi,Home Decor,Mangalore,Rajasthan,27,Marathi|Telugu|Bengali,127,4.0,,Local Market,67
+VEN1816,Savitri Devi,Home Decor,Mysore,Telangana,10,Marathi|Tamil|English,495,4.5,,Flipkart,82
+VEN1817,Sunita Sharma,Home Decor,Kalaburagi,Uttar Pradesh,7,Bengali|Kannada,234,4.7,,Meesho,85
+VEN1818,Saraswati Patil,Jewelry,Lucknow,Rajasthan,16,Hindi|Tamil|English,142,4.7,,WhatsApp,73
+VEN1819,Radha Devi,Crochet,Bangalore,Karnataka,24,English,339,4.3,Crochet,Local Market,98
+VEN1820,Asha Kumari,Bamboo Crafts,Ahmedabad,Telangana,29,Marathi|Telugu,329,4.1,Bamboo Crafts,Meesho,74
+VEN1821,Radha Devi,Home Decor,Bhubaneswar,Uttar Pradesh,15,Kannada,238,4.8,,Amazon,79
+VEN1822,Asha Kumari,Bamboo Crafts,Bidar,Uttar Pradesh,17,Hindi|Tamil|Bengali,117,4.0,,Amazon,84
+VEN1823,Sunita Sharma,Paintings,Tumkur,Rajasthan,19,Kannada|English,168,4.0,,WhatsApp,82
+VEN1824,Saraswati Patil,Crochet,Bangalore,Karnataka,19,Tamil,367,4.5,Crochet,WhatsApp,74
+VEN1825,Vijaya Lakshmi,Crochet,Varanasi,Gujarat,28,Bengali,145,4.5,,Flipkart,63
+VEN1826,Geeta Ben,Artisan Toys,Tumkur,Uttar Pradesh,27,Hindi,60,3.9,,WhatsApp,96
+VEN1827,Geeta Ben,Bamboo Crafts,Bidar,Uttar Pradesh,30,Kannada|Bengali|Tamil,132,4.2,,Meesho,93
+VEN1828,Priya Gowda,Paintings,Chennai,Karnataka,21,Telugu|Bengali,417,4.8,,Etsy,100
+VEN1829,Parvati Yadav,Artisan Toys,Bangalore,West Bengal,19,Marathi,43,4.5,Artisan Toys,Amazon,68
+VEN1830,Radha Devi,Bamboo Crafts,Bangalore,Uttar Pradesh,25,Telugu,243,4.5,Bamboo Crafts,Flipkart,75
+VEN1831,Sangeetha Rao,Jewelry,Mysore,Karnataka,23,Tamil|Bengali|Kannada,15,4.7,,Instagram,65
+VEN1832,Sangeetha Rao,Bags,Mangalore,Uttar Pradesh,24,Telugu,100,4.6,,Local Market,86
+VEN1833,Shanta Bai,Jewelry,Bidar,Gujarat,26,Tamil|Kannada|English,277,4.5,Jewelry,Instagram,80
+VEN1834,Priya Gowda,Jewelry,Bagalkot,Telangana,12,Telugu,64,4.1,,Meesho,65
+VEN1835,Radha Devi,Textiles,Tumkur,Gujarat,10,English|Telugu|Bengali,145,4.0,Textiles,WhatsApp,89
+VEN1836,Saraswati Patil,Jewelry,Mysore,Karnataka,18,Kannada,378,4.4,Jewelry,Amazon,99
+VEN1837,Kavitha Nair,Artisan Toys,Ahmedabad,Rajasthan,27,English|Hindi,334,3.8,,WhatsApp,98
+VEN1838,Parvati Yadav,Jewelry,Bagalkot,Tamil Nadu,3,Bengali|Kannada|Telugu,287,5.0,Jewelry,WhatsApp,81
+VEN1839,Geeta Ben,Bags,Jaipur,Madhya Pradesh,9,Hindi,129,3.8,,Etsy,90
+VEN1840,Saraswati Patil,Pottery,Bangalore,Madhya Pradesh,18,Hindi|Marathi,306,3.9,,Flipkart,69
+VEN1841,Kamala Menon,Pottery,Dharwad,Telangana,13,English|Hindi,47,4.0,Pottery,Meesho,80
+VEN1842,Radha Devi,Textiles,Gadag,Telangana,12,Kannada|Tamil|Hindi,231,4.9,,Instagram,77
+VEN1843,Vijaya Lakshmi,Artisan Toys,Kalaburagi,Madhya Pradesh,24,Marathi,145,4.4,,Instagram,87
+VEN1844,Vijaya Lakshmi,Crochet,Gadag,Madhya Pradesh,6,Telugu|Bengali|English,409,4.1,,Flipkart,84
+VEN1845,Kamala Menon,Crochet,Varanasi,Gujarat,20,Hindi|Telugu,15,4.0,Crochet,Instagram,61
+VEN1846,Meera Kumari,Pottery,Mangalore,Telangana,21,Marathi|Bengali|Kannada,253,4.0,,Etsy,99
+VEN1847,Shanta Bai,Jewelry,Gadag,Madhya Pradesh,4,Kannada,165,3.9,Jewelry,WhatsApp,75
+VEN1848,Geeta Ben,Paintings,Raichur,Maharashtra,2,Kannada,26,3.9,,Meesho,63
+VEN1849,Meera Kumari,Textiles,Jaipur,Telangana,15,Bengali|Tamil,380,4.3,,Local Market,90
+VEN1850,Savitri Devi,Bags,Bhubaneswar,Rajasthan,1,English|Marathi|Kannada,474,4.3,Bags,Instagram,79
+VEN1851,Radha Devi,Crochet,Chennai,Maharashtra,17,Marathi,119,3.9,Crochet,Local Market,71
+VEN1852,Rekha Nair,Artisan Toys,Hyderabad,Madhya Pradesh,15,Telugu,208,4.6,,WhatsApp,63
+VEN1853,Usha Devi,Bags,Chennai,Karnataka,17,Hindi|Telugu|Bengali,407,4.1,,Amazon,78
+VEN1854,Anitha Kumar,Bags,Raichur,Telangana,29,English,354,4.9,,Meesho,69
+VEN1855,Sangeetha Rao,Pottery,Kolkata,Gujarat,4,Bengali|Tamil,326,4.4,,Flipkart,93
+VEN1856,Sunita Sharma,Wooden Crafts,Lucknow,Maharashtra,8,Hindi|Marathi|Tamil,403,4.0,,Etsy,69
+VEN1857,Saraswati Patil,Bags,Jaipur,Karnataka,28,Hindi|Marathi,458,4.9,,Amazon,84
+VEN1858,Rekha Nair,Crochet,Mysore,West Bengal,27,Bengali|Telugu,198,5.0,,Etsy,95
+VEN1859,Bhavana Devi,Paintings,Bagalkot,Rajasthan,19,Bengali,202,4.5,,Local Market,78
+VEN1860,Kavitha Nair,Paintings,Bhubaneswar,Odisha,10,Telugu,311,4.8,,Local Market,99
+VEN1861,Saraswati Patil,Artisan Toys,Hyderabad,Madhya Pradesh,18,Telugu,274,3.9,,WhatsApp,68
+VEN1862,Priya Gowda,Jewelry,Raichur,West Bengal,8,Marathi|Telugu|English,48,4.0,Jewelry,Meesho,65
+VEN1863,Lakshmi Bai,Bamboo Crafts,Tumkur,Odisha,9,Telugu|Bengali,223,4.0,,Local Market,82
+VEN1864,Saraswati Patil,Textiles,Varanasi,Odisha,2,Marathi|Kannada,130,4.5,Textiles,Local Market,89
+VEN1865,Radha Devi,Wooden Crafts,Hyderabad,Maharashtra,9,Bengali,241,4.8,,Amazon,66
+VEN1866,Geeta Ben,Jewelry,Bangalore,Telangana,10,Telugu,316,4.0,Jewelry,Amazon,100
+VEN1867,Saraswati Patil,Artisan Toys,Raichur,West Bengal,1,Hindi|Tamil|Bengali,472,4.2,Artisan Toys,Local Market,98
+VEN1868,Asha Kumari,Textiles,Bangalore,Karnataka,16,Hindi|Marathi|Kannada,343,4.2,,Amazon,75
+VEN1869,Asha Kumari,Paintings,Kalaburagi,Madhya Pradesh,5,English,421,4.8,,Flipkart,72
+VEN1870,Bhavana Devi,Wooden Crafts,Ahmedabad,Maharashtra,22,Kannada,361,4.8,,Amazon,100
+VEN1871,Sangeetha Rao,Paintings,Tumkur,Maharashtra,2,Telugu|Marathi|Kannada,156,4.1,,Etsy,96
+VEN1872,Sangeetha Rao,Wooden Crafts,Hyderabad,Telangana,7,Hindi|Bengali,240,4.5,,Local Market,83
+VEN1873,Sunita Sharma,Textiles,Tumkur,Gujarat,19,Marathi|Telugu,469,4.7,,Meesho,91
+VEN1874,Radha Devi,Textiles,Raichur,Maharashtra,19,English|Hindi|Telugu,11,4.0,Textiles,Local Market,91
+VEN1875,Radha Devi,Jewelry,Dharwad,West Bengal,29,Tamil|English,361,4.4,,Flipkart,80
+VEN1876,Geeta Ben,Pottery,Bagalkot,Maharashtra,21,Kannada|Hindi|English,449,4.9,Pottery,Amazon,82
+VEN1877,Kavitha Nair,Textiles,Jaipur,West Bengal,26,Hindi|Kannada,368,4.1,Textiles,Etsy,67
+VEN1878,Lakshmi Bai,Bags,Ahmedabad,West Bengal,7,Kannada|Hindi,10,4.8,,Local Market,61
+VEN1879,Lakshmi Bai,Paintings,Mangalore,Madhya Pradesh,16,English|Marathi,266,4.1,,Instagram,63
+VEN1880,Vijaya Lakshmi,Crochet,Bangalore,Telangana,12,Tamil|Hindi|Telugu,166,4.2,,Meesho,74
+VEN1881,Savitri Devi,Home Decor,Varanasi,Telangana,10,Tamil,60,4.2,,Meesho,96
+VEN1882,Sangeetha Rao,Jewelry,Mangalore,Maharashtra,21,Hindi|Bengali|Kannada,235,4.4,,Instagram,85
+VEN1883,Usha Devi,Pottery,Ahmedabad,Uttar Pradesh,23,Kannada|Marathi,282,4.4,,Meesho,91
+VEN1884,Vijaya Lakshmi,Bags,Bellary,Odisha,17,Tamil|Bengali,364,4.9,,Instagram,75
+VEN1885,Manjula Reddy,Pottery,Varanasi,West Bengal,7,Hindi|Bengali|Marathi,417,3.8,,Instagram,93
+VEN1886,Bhavana Devi,Bags,Jaipur,Odisha,10,Telugu|Bengali,454,4.0,,Etsy,66
+VEN1887,Usha Devi,Pottery,Raichur,Uttar Pradesh,14,Marathi|Kannada|Bengali,178,4.7,Pottery,Amazon,82
+VEN1888,Parvati Yadav,Artisan Toys,Varanasi,Madhya Pradesh,24,English|Hindi,28,4.1,,Meesho,78
+VEN1889,Rekha Nair,Bamboo Crafts,Ahmedabad,Karnataka,14,English|Tamil,132,4.8,,Amazon,89
+VEN1890,Usha Devi,Textiles,Ahmedabad,Gujarat,15,Kannada|Bengali|Hindi,170,4.7,Textiles,Meesho,95
+VEN1891,Priya Gowda,Paintings,Gadag,Telangana,30,Marathi,215,3.9,Paintings,Amazon,66
+VEN1892,Priya Gowda,Crochet,Kalaburagi,Telangana,11,Hindi,255,4.8,,Instagram,98
+VEN1893,Shanta Bai,Home Decor,Bhubaneswar,Karnataka,14,Bengali|Tamil|Marathi,314,4.8,,Meesho,78
+VEN1894,Shanta Bai,Artisan Toys,Ahmedabad,Rajasthan,26,Kannada|Hindi|Tamil,352,4.2,,Amazon,61
+VEN1895,Rekha Nair,Bamboo Crafts,Tumkur,Gujarat,15,Telugu|Kannada|Marathi,442,4.4,,Local Market,92
+VEN1896,Savitri Devi,Paintings,Kalaburagi,Rajasthan,21,Telugu|Hindi,269,4.3,Paintings,Flipkart,98
+VEN1897,Lakshmi Bai,Artisan Toys,Bidar,Karnataka,22,Marathi|Telugu|Hindi,209,4.1,,Etsy,72
+VEN1898,Manjula Reddy,Wooden Crafts,Dharwad,Karnataka,5,Kannada|Marathi,86,4.0,,WhatsApp,96
+VEN1899,Sunita Sharma,Bamboo Crafts,Mysore,Madhya Pradesh,13,English|Telugu|Bengali,171,5.0,Bamboo Crafts,WhatsApp,62
+VEN1900,Sangeetha Rao,Paintings,Jaipur,Telangana,4,Marathi|Tamil|Telugu,400,4.4,Paintings,Etsy,85
+VEN1901,Saraswati Patil,Home Decor,Bagalkot,Odisha,19,Bengali,500,4.1,,Etsy,80
+VEN1902,Priya Gowda,Artisan Toys,Hubli,Tamil Nadu,3,Hindi,183,3.8,Artisan Toys,Local Market,76
+VEN1903,Anitha Kumar,Textiles,Mangalore,Uttar Pradesh,14,Hindi,112,4.8,Textiles,Meesho,71
+VEN1904,Kamala Menon,Wooden Crafts,Mangalore,Tamil Nadu,18,Tamil|Kannada|English,286,4.4,,WhatsApp,65
+VEN1905,Usha Devi,Wooden Crafts,Bellary,West Bengal,20,Marathi,30,3.9,Wooden Crafts,Local Market,88
+VEN1906,Saraswati Patil,Textiles,Ahmedabad,Maharashtra,29,Kannada|Marathi|Bengali,107,4.6,,Flipkart,82
+VEN1907,Anitha Kumar,Textiles,Mangalore,Madhya Pradesh,19,English,364,4.8,,Instagram,83
+VEN1908,Geeta Ben,Pottery,Mangalore,West Bengal,13,Tamil|Marathi,97,4.0,Pottery,WhatsApp,74
+VEN1909,Shanta Bai,Bamboo Crafts,Mangalore,Tamil Nadu,19,Marathi,302,4.8,,Meesho,66
+VEN1910,Anitha Kumar,Wooden Crafts,Mysore,West Bengal,23,Bengali,124,4.5,,Local Market,85
+VEN1911,Radha Devi,Artisan Toys,Mangalore,Gujarat,2,Bengali|English,88,4.6,,Etsy,79
+VEN1912,Shanta Bai,Home Decor,Ahmedabad,Madhya Pradesh,23,Hindi|English,246,4.8,,Local Market,60
+VEN1913,Asha Kumari,Home Decor,Bidar,Rajasthan,13,Marathi,291,4.0,,Flipkart,90
+VEN1914,Parvati Yadav,Pottery,Bidar,Rajasthan,4,Hindi|Marathi,48,4.5,Pottery,Instagram,66
+VEN1915,Saraswati Patil,Home Decor,Lucknow,Uttar Pradesh,18,Tamil|English|Bengali,153,4.2,,Local Market,99
+VEN1916,Radha Devi,Artisan Toys,Bagalkot,Odisha,7,Tamil|English|Telugu,159,4.1,Artisan Toys,Amazon,78
+VEN1917,Priya Gowda,Pottery,Mangalore,Odisha,22,Bengali|Tamil,79,4.1,,Flipkart,97
+VEN1918,Sangeetha Rao,Textiles,Bellary,Gujarat,22,Kannada,399,4.3,Textiles,Meesho,76
+VEN1919,Sunita Sharma,Paintings,Kalaburagi,Odisha,20,English|Marathi,181,4.4,,Flipkart,67
+VEN1920,Radha Devi,Bamboo Crafts,Bellary,Madhya Pradesh,9,Hindi|Telugu|Bengali,212,4.1,,Meesho,100
+VEN1921,Vijaya Lakshmi,Artisan Toys,Jaipur,Karnataka,6,English|Telugu,394,4.6,,Etsy,86
+VEN1922,Rekha Nair,Bags,Hyderabad,Madhya Pradesh,8,Tamil|Marathi,155,4.8,,WhatsApp,77
+VEN1923,Saraswati Patil,Paintings,Jaipur,Gujarat,7,Bengali|English|Kannada,226,4.7,Paintings,Amazon,94
+VEN1924,Shanta Bai,Artisan Toys,Chennai,Tamil Nadu,26,Kannada,220,4.5,Artisan Toys,Local Market,97
+VEN1925,Usha Devi,Crochet,Kolkata,Telangana,13,Telugu|Kannada|English,278,4.8,,Meesho,72
+VEN1926,Geeta Ben,Artisan Toys,Hyderabad,Telangana,20,Marathi|Bengali,75,4.7,,Instagram,73
+VEN1927,Shanta Bai,Home Decor,Kalaburagi,Karnataka,17,Kannada|Hindi,280,4.7,,WhatsApp,76
+VEN1928,Usha Devi,Home Decor,Bidar,Maharashtra,12,Tamil|Hindi|Telugu,204,5.0,,Local Market,74
+VEN1929,Sunita Sharma,Artisan Toys,Raichur,Uttar Pradesh,28,English|Tamil|Kannada,111,4.7,Artisan Toys,Flipkart,60
+VEN1930,Meera Kumari,Paintings,Hyderabad,Uttar Pradesh,16,Kannada|Telugu|Bengali,272,4.3,,Meesho,72
+VEN1931,Sangeetha Rao,Jewelry,Chennai,Tamil Nadu,1,Telugu|Marathi|Tamil,389,4.6,,Etsy,68
+VEN1932,Kavitha Nair,Bags,Lucknow,West Bengal,8,Hindi,192,4.9,,Instagram,68
+VEN1933,Meera Kumari,Home Decor,Jaipur,Madhya Pradesh,23,Telugu|English|Hindi,426,3.8,Home Decor,Flipkart,60
+VEN1934,Savitri Devi,Jewelry,Raichur,Odisha,12,Tamil|English,145,4.6,,Instagram,73
+VEN1935,Parvati Yadav,Textiles,Ahmedabad,Uttar Pradesh,19,Hindi|English,158,3.9,Textiles,Local Market,82
+VEN1936,Asha Kumari,Home Decor,Gadag,Madhya Pradesh,5,Bengali|Telugu|Kannada,399,4.0,Home Decor,Etsy,87
+VEN1937,Sunita Sharma,Bamboo Crafts,Tumkur,Rajasthan,23,Marathi,31,4.7,,Etsy,76
+VEN1938,Lakshmi Bai,Textiles,Jaipur,Telangana,26,English,454,4.1,,Etsy,94
+VEN1939,Kavitha Nair,Wooden Crafts,Mangalore,Maharashtra,4,Tamil|Kannada|Hindi,83,4.0,Wooden Crafts,Local Market,87
+VEN1940,Parvati Yadav,Paintings,Bellary,Telangana,8,Kannada|Hindi,396,3.9,,Amazon,67
+VEN1941,Lakshmi Bai,Pottery,Tumkur,Telangana,1,Bengali|Hindi|Tamil,137,4.9,,Meesho,67
+VEN1942,Usha Devi,Jewelry,Bidar,Gujarat,13,Telugu,264,4.7,,Amazon,76
+VEN1943,Parvati Yadav,Home Decor,Jaipur,West Bengal,29,Tamil|English|Marathi,455,3.9,,Flipkart,86
+VEN1944,Lakshmi Bai,Home Decor,Tumkur,Rajasthan,1,Tamil|Marathi|Bengali,359,4.3,Home Decor,Etsy,64
+VEN1945,Kamala Menon,Crochet,Raichur,Maharashtra,27,Telugu,457,4.4,,Etsy,95
+VEN1946,Meera Kumari,Artisan Toys,Kalaburagi,Karnataka,19,Hindi,342,4.0,Artisan Toys,Etsy,76
+VEN1947,Kavitha Nair,Home Decor,Chennai,Uttar Pradesh,27,Marathi|English|Tamil,450,4.8,,Amazon,91
+VEN1948,Manjula Reddy,Artisan Toys,Mysore,Maharashtra,1,Marathi,409,3.8,Artisan Toys,Local Market,88
+VEN1949,Manjula Reddy,Textiles,Kalaburagi,Karnataka,22,Kannada|Marathi|Hindi,190,3.8,,Instagram,75
+VEN1950,Manjula Reddy,Crochet,Mysore,Gujarat,21,Tamil|Telugu|Kannada,424,4.8,Crochet,Local Market,92
+VEN1951,Usha Devi,Crochet,Bagalkot,Maharashtra,28,Marathi,268,4.7,Crochet,Instagram,82
+VEN1952,Priya Gowda,Wooden Crafts,Kolkata,Telangana,19,English|Kannada|Marathi,274,4.6,,WhatsApp,95
+VEN1953,Savitri Devi,Paintings,Mysore,Uttar Pradesh,16,Bengali,382,4.4,,Local Market,65
+VEN1954,Savitri Devi,Wooden Crafts,Hyderabad,Telangana,28,Tamil,26,4.2,,Amazon,61
+VEN1955,Savitri Devi,Jewelry,Tumkur,West Bengal,30,Marathi|Tamil,136,4.4,,Etsy,90
+VEN1956,Priya Gowda,Pottery,Ahmedabad,Tamil Nadu,19,English|Bengali|Hindi,126,4.3,,Instagram,86
+VEN1957,Vijaya Lakshmi,Bags,Varanasi,Telangana,19,Telugu|Hindi,404,4.3,,Instagram,86
+VEN1958,Kavitha Nair,Bamboo Crafts,Hyderabad,Tamil Nadu,22,Hindi,414,4.7,,Instagram,62
+VEN1959,Lakshmi Bai,Home Decor,Mysore,Gujarat,30,Telugu,377,4.4,,WhatsApp,95
+VEN1960,Manjula Reddy,Paintings,Varanasi,Odisha,12,Marathi|Tamil|Telugu,463,4.4,,Etsy,71
+VEN1961,Anitha Kumar,Wooden Crafts,Tumkur,Karnataka,1,Telugu|Tamil,9,4.1,,Amazon,76
+VEN1962,Asha Kumari,Paintings,Lucknow,Maharashtra,3,Hindi|Marathi,363,4.3,,Local Market,88
+VEN1963,Saraswati Patil,Bags,Jaipur,Maharashtra,7,Tamil,417,3.8,,Flipkart,100
+VEN1964,Sangeetha Rao,Bags,Mysore,Telangana,17,Hindi|Tamil|Bengali,200,4.8,Bags,Amazon,78
+VEN1965,Anitha Kumar,Artisan Toys,Kolkata,Gujarat,1,Bengali|Telugu|Kannada,339,4.0,Artisan Toys,Etsy,71
+VEN1966,Saraswati Patil,Bags,Raichur,Odisha,10,Tamil|Kannada|Bengali,14,3.9,,Meesho,76
+VEN1967,Vijaya Lakshmi,Artisan Toys,Gadag,Maharashtra,23,Marathi|Tamil,455,4.7,,Meesho,99
+VEN1968,Kamala Menon,Home Decor,Raichur,Telangana,27,Tamil|Kannada,410,3.9,,WhatsApp,96
+VEN1969,Sangeetha Rao,Crochet,Gadag,Odisha,24,Marathi|English,88,5.0,Crochet,Flipkart,83
+VEN1970,Usha Devi,Bags,Tumkur,Maharashtra,27,Telugu|Bengali|Tamil,32,4.7,,WhatsApp,88
+VEN1971,Lakshmi Bai,Paintings,Hubli,Uttar Pradesh,2,Hindi|Bengali|English,388,4.8,Paintings,Instagram,74
+VEN1972,Rekha Nair,Crochet,Tumkur,Telangana,17,Tamil,344,4.8,,Local Market,90
+VEN1973,Saraswati Patil,Textiles,Chennai,Tamil Nadu,15,English,92,4.6,Textiles,Meesho,100
+VEN1974,Saraswati Patil,Artisan Toys,Jaipur,Madhya Pradesh,25,Kannada|Tamil,291,4.2,,Amazon,74
+VEN1975,Parvati Yadav,Pottery,Mangalore,Gujarat,29,Bengali,376,4.2,,Instagram,60
+VEN1976,Rekha Nair,Bamboo Crafts,Raichur,Telangana,3,Marathi|English|Tamil,37,4.7,,Local Market,68
+VEN1977,Vijaya Lakshmi,Bamboo Crafts,Chennai,Telangana,15,Hindi|Telugu|Marathi,174,4.8,,WhatsApp,92
+VEN1978,Asha Kumari,Textiles,Ahmedabad,Tamil Nadu,2,Telugu|English|Bengali,87,3.9,Textiles,Amazon,80
+VEN1979,Lakshmi Bai,Crochet,Bagalkot,Gujarat,1,Tamil|English|Bengali,35,3.9,,Amazon,89
+VEN1980,Kamala Menon,Crochet,Kalaburagi,Telangana,12,Bengali,243,4.0,,Etsy,97
+VEN1981,Bhavana Devi,Bamboo Crafts,Bangalore,Odisha,2,Hindi|Tamil|Kannada,149,4.9,,Meesho,67
+VEN1982,Meera Kumari,Bags,Bhubaneswar,Karnataka,25,Marathi,237,4.8,,WhatsApp,65
+VEN1983,Kamala Menon,Bags,Tumkur,West Bengal,22,English,209,4.8,,WhatsApp,98
+VEN1984,Vijaya Lakshmi,Textiles,Tumkur,Karnataka,12,Tamil|Kannada|Hindi,499,4.8,,Local Market,96
+VEN1985,Asha Kumari,Wooden Crafts,Jaipur,Telangana,13,Kannada,495,5.0,,Meesho,98
+VEN1986,Saraswati Patil,Bags,Tumkur,Maharashtra,14,Telugu|English,118,4.4,Bags,WhatsApp,78
+VEN1987,Sunita Sharma,Home Decor,Ahmedabad,Maharashtra,16,Tamil|Marathi|Bengali,298,4.1,Home Decor,Instagram,93
+VEN1988,Priya Gowda,Bamboo Crafts,Dharwad,Karnataka,27,Hindi|Bengali,317,4.8,,Local Market,99
+VEN1989,Sangeetha Rao,Pottery,Mysore,Gujarat,13,Hindi,90,4.6,,Instagram,87
+VEN1990,Kamala Menon,Paintings,Ahmedabad,West Bengal,9,Marathi,391,4.3,,Flipkart,82
+VEN1991,Parvati Yadav,Bamboo Crafts,Gadag,Tamil Nadu,3,English,177,4.5,,WhatsApp,73
+VEN1992,Radha Devi,Bags,Ahmedabad,Gujarat,7,Telugu,447,4.8,,Instagram,98
+VEN1993,Saraswati Patil,Jewelry,Bellary,Madhya Pradesh,14,Hindi|Marathi,264,4.8,Jewelry,Local Market,87
+VEN1994,Asha Kumari,Textiles,Bhubaneswar,Odisha,25,English|Bengali|Hindi,456,4.1,,Instagram,86
+VEN1995,Geeta Ben,Artisan Toys,Raichur,Maharashtra,25,Telugu|English,245,4.4,,Flipkart,98
+VEN1996,Priya Gowda,Pottery,Raichur,Madhya Pradesh,23,Marathi|Tamil|Hindi,75,4.3,Pottery,Local Market,80
+VEN1997,Vijaya Lakshmi,Wooden Crafts,Kolkata,Gujarat,23,Hindi|English,216,5.0,,Instagram,85
+VEN1998,Kamala Menon,Wooden Crafts,Chennai,Uttar Pradesh,7,Marathi|Tamil|Bengali,214,4.4,Wooden Crafts,Amazon,84
+VEN1999,Asha Kumari,Home Decor,Hubli,Tamil Nadu,24,English|Bengali|Hindi,50,3.9,,Etsy,82
+VEN2000,Priya Gowda,Textiles,Bangalore,Madhya Pradesh,17,Telugu,347,4.8,,Local Market,60

@@ -1,0 +1,778 @@
+{
+  "Bags": {
+    "subcategories": {
+      "Tote Bags": {
+        "tags": [
+          "jute",
+          "cotton",
+          "leather",
+          "wool",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "tote bags"
+        ]
+      },
+      "Clutch Bags": {
+        "tags": [
+          "jute",
+          "cotton",
+          "leather",
+          "wool",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "clutch bags"
+        ]
+      },
+      "Shoulder Bags": {
+        "tags": [
+          "jute",
+          "cotton",
+          "leather",
+          "wool",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "shoulder bags"
+        ]
+      },
+      "Jhola Bags": {
+        "tags": [
+          "jute",
+          "cotton",
+          "leather",
+          "wool",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "jhola bags"
+        ]
+      },
+      "Potli Bags": {
+        "tags": [
+          "jute",
+          "cotton",
+          "leather",
+          "wool",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "potli bags"
+        ]
+      }
+    },
+    "materials": [
+      "Jute",
+      "Cotton",
+      "Leather",
+      "Wool",
+      "Bamboo"
+    ],
+    "eco_rate": 0.75,
+    "price_range": [
+      250,
+      1800
+    ]
+  },
+  "Jewelry": {
+    "subcategories": {
+      "Necklaces": {
+        "tags": [
+          "metal",
+          "terracotta",
+          "wool",
+          "cotton",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "necklaces"
+        ]
+      },
+      "Earrings": {
+        "tags": [
+          "metal",
+          "terracotta",
+          "wool",
+          "cotton",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "earrings"
+        ]
+      },
+      "Bangles": {
+        "tags": [
+          "metal",
+          "terracotta",
+          "wool",
+          "cotton",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "bangles"
+        ]
+      },
+      "Anklets": {
+        "tags": [
+          "metal",
+          "terracotta",
+          "wool",
+          "cotton",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "anklets"
+        ]
+      },
+      "Rings": {
+        "tags": [
+          "metal",
+          "terracotta",
+          "wool",
+          "cotton",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "rings"
+        ]
+      }
+    },
+    "materials": [
+      "Metal",
+      "Terracotta",
+      "Wool",
+      "Cotton",
+      "Wood"
+    ],
+    "eco_rate": 0.45,
+    "price_range": [
+      150,
+      3500
+    ]
+  },
+  "Pottery": {
+    "subcategories": {
+      "Vases": {
+        "tags": [
+          "clay",
+          "terracotta",
+          "stoneware",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "vases"
+        ]
+      },
+      "Bowls": {
+        "tags": [
+          "clay",
+          "terracotta",
+          "stoneware",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "bowls"
+        ]
+      },
+      "Cups": {
+        "tags": [
+          "clay",
+          "terracotta",
+          "stoneware",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "cups"
+        ]
+      },
+      "Planters": {
+        "tags": [
+          "clay",
+          "terracotta",
+          "stoneware",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "planters"
+        ]
+      },
+      "Decorative Pots": {
+        "tags": [
+          "clay",
+          "terracotta",
+          "stoneware",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "decorative pots"
+        ]
+      }
+    },
+    "materials": [
+      "Clay",
+      "Terracotta",
+      "Stoneware"
+    ],
+    "eco_rate": 0.85,
+    "price_range": [
+      200,
+      2000
+    ]
+  },
+  "Crochet": {
+    "subcategories": {
+      "Table Runners": {
+        "tags": [
+          "cotton",
+          "wool",
+          "linen",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "table runners"
+        ]
+      },
+      "Wall Hangings": {
+        "tags": [
+          "cotton",
+          "wool",
+          "linen",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "wall hangings"
+        ]
+      },
+      "Baby Items": {
+        "tags": [
+          "cotton",
+          "wool",
+          "linen",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "baby items"
+        ]
+      },
+      "Bags": {
+        "tags": [
+          "cotton",
+          "wool",
+          "linen",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "bags"
+        ]
+      },
+      "Doilies": {
+        "tags": [
+          "cotton",
+          "wool",
+          "linen",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "doilies"
+        ]
+      }
+    },
+    "materials": [
+      "Cotton",
+      "Wool",
+      "Linen"
+    ],
+    "eco_rate": 0.7,
+    "price_range": [
+      150,
+      1200
+    ]
+  },
+  "Textiles": {
+    "subcategories": {
+      "Sarees": {
+        "tags": [
+          "silk",
+          "cotton",
+          "linen",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "sarees"
+        ]
+      },
+      "Dupattas": {
+        "tags": [
+          "silk",
+          "cotton",
+          "linen",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "dupattas"
+        ]
+      },
+      "Stoles": {
+        "tags": [
+          "silk",
+          "cotton",
+          "linen",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "stoles"
+        ]
+      },
+      "Bed Covers": {
+        "tags": [
+          "silk",
+          "cotton",
+          "linen",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "bed covers"
+        ]
+      },
+      "Table Cloths": {
+        "tags": [
+          "silk",
+          "cotton",
+          "linen",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "table cloths"
+        ]
+      }
+    },
+    "materials": [
+      "Silk",
+      "Cotton",
+      "Linen",
+      "Wool"
+    ],
+    "eco_rate": 0.6,
+    "price_range": [
+      400,
+      8000
+    ]
+  },
+  "Wooden Crafts": {
+    "subcategories": {
+      "Toys": {
+        "tags": [
+          "wood",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "toys"
+        ]
+      },
+      "Bowls": {
+        "tags": [
+          "wood",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "bowls"
+        ]
+      },
+      "Photo Frames": {
+        "tags": [
+          "wood",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "photo frames"
+        ]
+      },
+      "Wall Art": {
+        "tags": [
+          "wood",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "wall art"
+        ]
+      },
+      "Kitchen Items": {
+        "tags": [
+          "wood",
+          "bamboo",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "kitchen items"
+        ]
+      }
+    },
+    "materials": [
+      "Wood",
+      "Bamboo"
+    ],
+    "eco_rate": 0.65,
+    "price_range": [
+      300,
+      3000
+    ]
+  },
+  "Home Decor": {
+    "subcategories": {
+      "Wall Hangings": {
+        "tags": [
+          "wood",
+          "metal",
+          "cotton",
+          "jute",
+          "clay",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "wall hangings"
+        ]
+      },
+      "Candle Holders": {
+        "tags": [
+          "wood",
+          "metal",
+          "cotton",
+          "jute",
+          "clay",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "candle holders"
+        ]
+      },
+      "Trays": {
+        "tags": [
+          "wood",
+          "metal",
+          "cotton",
+          "jute",
+          "clay",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "trays"
+        ]
+      },
+      "Coasters": {
+        "tags": [
+          "wood",
+          "metal",
+          "cotton",
+          "jute",
+          "clay",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "coasters"
+        ]
+      },
+      "Mirrors": {
+        "tags": [
+          "wood",
+          "metal",
+          "cotton",
+          "jute",
+          "clay",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "mirrors"
+        ]
+      }
+    },
+    "materials": [
+      "Wood",
+      "Metal",
+      "Cotton",
+      "Jute",
+      "Clay"
+    ],
+    "eco_rate": 0.55,
+    "price_range": [
+      200,
+      2500
+    ]
+  },
+  "Bamboo Crafts": {
+    "subcategories": {
+      "Baskets": {
+        "tags": [
+          "bamboo",
+          "cane",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "baskets"
+        ]
+      },
+      "Lamps": {
+        "tags": [
+          "bamboo",
+          "cane",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "lamps"
+        ]
+      },
+      "Trays": {
+        "tags": [
+          "bamboo",
+          "cane",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "trays"
+        ]
+      },
+      "Furniture": {
+        "tags": [
+          "bamboo",
+          "cane",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "furniture"
+        ]
+      },
+      "Decorative Items": {
+        "tags": [
+          "bamboo",
+          "cane",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "decorative items"
+        ]
+      }
+    },
+    "materials": [
+      "Bamboo",
+      "Cane"
+    ],
+    "eco_rate": 0.92,
+    "price_range": [
+      150,
+      1500
+    ]
+  },
+  "Paintings": {
+    "subcategories": {
+      "Madhubani": {
+        "tags": [
+          "cotton",
+          "linen",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "madhubani"
+        ]
+      },
+      "Warli": {
+        "tags": [
+          "cotton",
+          "linen",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "warli"
+        ]
+      },
+      "Kalamkari": {
+        "tags": [
+          "cotton",
+          "linen",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "kalamkari"
+        ]
+      },
+      "Pattachitra": {
+        "tags": [
+          "cotton",
+          "linen",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "pattachitra"
+        ]
+      },
+      "Oil Paintings": {
+        "tags": [
+          "cotton",
+          "linen",
+          "wood",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "oil paintings"
+        ]
+      }
+    },
+    "materials": [
+      "Cotton",
+      "Linen",
+      "Wood"
+    ],
+    "eco_rate": 0.5,
+    "price_range": [
+      500,
+      12000
+    ]
+  },
+  "Artisan Toys": {
+    "subcategories": {
+      "Wooden Toys": {
+        "tags": [
+          "wood",
+          "cotton",
+          "clay",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "wooden toys"
+        ]
+      },
+      "Cloth Dolls": {
+        "tags": [
+          "wood",
+          "cotton",
+          "clay",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "cloth dolls"
+        ]
+      },
+      "Clay Figurines": {
+        "tags": [
+          "wood",
+          "cotton",
+          "clay",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "clay figurines"
+        ]
+      },
+      "Puzzle Sets": {
+        "tags": [
+          "wood",
+          "cotton",
+          "clay",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "puzzle sets"
+        ]
+      },
+      "Rattles": {
+        "tags": [
+          "wood",
+          "cotton",
+          "clay",
+          "wool",
+          "handmade",
+          "artisan",
+          "eco-friendly",
+          "indian craft",
+          "rattles"
+        ]
+      }
+    },
+    "materials": [
+      "Wood",
+      "Cotton",
+      "Clay",
+      "Wool"
+    ],
+    "eco_rate": 0.72,
+    "price_range": [
+      100,
+      800
+    ]
+  }
+}
